@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-28T13:08:26.503075+00:00",
-  "total_events": 9979,
+  "generated_at": "2026-11-28T23:06:01.244423+00:00",
+  "total_events": 9980,
   "total_burned": 8203149095,
-  "total_minted": 12250491259,
+  "total_minted": 12250496039,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9980,
+      "event_title": "Journalists Could Be Forced to Out Their Sources Unless the Supreme Court Steps In",
+      "event_url": "https://theintercept.com/2026/11/28/journalist-source-subpoena-herridge/",
+      "event_source": "The Intercept",
+      "decision": "MINT",
+      "amount_crbn": 4780,
+      "final_score": -2.72,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] A private subpoena seeking to force a journalist to reveal sources threatens press freedom; the positive response depends on a pending, uncertain Supreme Court review. | The subpoena is a concrete legal action that, if enforced, would compel disclosure of confidential sources and undermine press freedom. The positive elements are real but mostly depend on a possible future Supreme Court intervention that has not occurred. Net judg",
+      "tx_hash": "5yF132Z2nFu93rQbYgH1Aa1vox5j671NX2PthMEKcWYYnXGpM7pzs1QFudZvZz2V4Ng2djnDJpysNzvBoUFu1cFs",
+      "created_at": "2026-11-28T23:05:57.919766+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"The Intercept's reporting and public scrutiny of the subpoena raise awareness of source-protection risks and press freedom.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"A possible Supreme Court review could clarify and reinforce journalists' protection against compelled source disclosure.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"A private party's subpoena seeks to compel a journalist to reveal confidential sources, threatening the confidentiality that investigative reporting depends on.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 19\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Compelled source disclosure creates a chilling effect that may deter whistleblowers and sources from speaking to journalists, weakening public accountability.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 19\", \"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 9979,
       "event_title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
@@ -230264,8 +230287,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 7,
-        "total_amount": 3006610
+        "count": 8,
+        "total_amount": 3011390
       },
       {
         "country": "United Kingdom",
@@ -230283,9 +230306,9 @@
         "total_amount": 40610
       },
       {
-        "country": "France",
-        "count": 2,
-        "total_amount": 956000
+        "country": "Ireland",
+        "count": 1,
+        "total_amount": 478000
       }
     ],
     "top_countries_burn": [
@@ -230297,19 +230320,19 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "North America",
+        "burn_ratio": 0.0,
+        "events": 9
+      },
+      {
         "region": "Europe",
         "burn_ratio": 0.0,
-        "events": 13
+        "events": 12
       },
       {
         "region": "Africa",
         "burn_ratio": 0.0,
         "events": 3
-      },
-      {
-        "region": "North America",
-        "burn_ratio": 0.0,
-        "events": 8
       },
       {
         "region": "Oceania",
@@ -230324,19 +230347,19 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "North America",
+        "mint_ratio": 1.0,
+        "events": 9
+      },
+      {
         "region": "Europe",
         "mint_ratio": 1.0,
-        "events": 13
+        "events": 12
       },
       {
         "region": "Africa",
         "mint_ratio": 1.0,
         "events": 3
-      },
-      {
-        "region": "North America",
-        "mint_ratio": 1.0,
-        "events": 8
       },
       {
         "region": "Oceania",
@@ -230382,7 +230405,7 @@
       },
       {
         "date": "2026-11-28",
-        "net_minted": 1686000,
+        "net_minted": 1690780,
         "net_burned": 1321000
       }
     ],
@@ -230400,11 +230423,12 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 1,
-        "negative": 47,
+        "negative": 44,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9980,
           9979,
           9977,
           9976,
@@ -230447,18 +230471,15 @@
           9938,
           9937,
           9936,
-          9935,
-          9930,
-          9929,
-          9928,
-          9927
+          9935
         ]
       },
       "UDHR": {
         "positive": 0,
-        "negative": 40,
+        "negative": 38,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9980,
           9979,
           9977,
           9976,
@@ -230495,10 +230516,7 @@
           9939,
           9938,
           9937,
-          9936,
-          9930,
-          9929,
-          9928
+          9936
         ]
       },
       "ILO": {
@@ -230578,40 +230596,23 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.1,
-      "mainstream_pct": 2.9,
-      "total_sources_used": 35,
-      "articles_processed": 53
+      "niche_pct": 93.5,
+      "mainstream_pct": 6.5,
+      "total_sources_used": 31,
+      "articles_processed": 46
     },
     "cache_hit_rate_7d": {
-      "hits": 5,
-      "total_events": 53,
-      "pct": 9.4
+      "hits": 1,
+      "total_events": 46,
+      "pct": 2.2
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
-        "name": "EU",
-        "count": 9,
-        "burn_count": 0,
-        "mint_count": 9,
-        "event_ids": [
-          9967,
-          9954,
-          9943,
-          9934,
-          9933,
-          9932,
-          9931,
-          9928,
-          9927
-        ]
-      },
-      {
         "name": "COP",
-        "count": 8,
+        "count": 7,
         "burn_count": 0,
-        "mint_count": 8,
+        "mint_count": 7,
         "event_ids": [
           9962,
           9956,
@@ -230619,8 +230620,18 @@
           9946,
           9943,
           9939,
-          9935,
-          9927
+          9935
+        ]
+      },
+      {
+        "name": "EU",
+        "count": 3,
+        "burn_count": 0,
+        "mint_count": 3,
+        "event_ids": [
+          9967,
+          9954,
+          9943
         ]
       }
     ],
@@ -230654,19 +230665,6 @@
         ]
       },
       {
-        "name": "Tech",
-        "count": 5,
-        "burn_count": 0,
-        "mint_count": 5,
-        "event_ids": [
-          9934,
-          9933,
-          9932,
-          9931,
-          9928
-        ]
-      },
-      {
         "name": "Water",
         "count": 3,
         "burn_count": 0,
@@ -230689,16 +230687,6 @@
         ]
       },
       {
-        "name": "Defense",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
-        "event_ids": [
-          9958,
-          9930
-        ]
-      },
-      {
         "name": "Agriculture",
         "count": 2,
         "burn_count": 0,
@@ -230706,6 +230694,15 @@
         "event_ids": [
           9948,
           9941
+        ]
+      },
+      {
+        "name": "Defense",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9958
         ]
       },
       {
@@ -230749,24 +230746,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 52,
+      "total_mint": 45,
       "direct_action": {
-        "count": 47,
-        "pct": 90.4
+        "count": 44,
+        "pct": 97.8
       },
       "editorial_alarm": {
         "count": 0,
         "pct": 0.0
       },
       "untyped": {
-        "count": 5,
-        "pct": 9.6
+        "count": 1,
+        "pct": 2.2
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7688,
+      "total_mint": 7689,
       "direct_action": {
-        "count": 7044,
+        "count": 7045,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230780,8 +230777,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 11,
-      "institutional": 42,
-      "citizen_ratio": 0.208,
+      "institutional": 35,
+      "citizen_ratio": 0.239,
       "daily": [
         {
           "date": "2026-11-22",
@@ -230816,7 +230813,7 @@
         {
           "date": "2026-11-28",
           "citizen": 1,
-          "institutional": 3
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -230833,6 +230830,7 @@
         9936
       ],
       "event_ids_institutional": [
+        9980,
         9979,
         9977,
         9976,
@@ -230866,15 +230864,7 @@
         9939,
         9938,
         9937,
-        9935,
-        9934,
-        9933,
-        9932,
-        9931,
-        9930,
-        9929,
-        9928,
-        9927
+        9935
       ]
     }
   }
