@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-29T00:11:26.410107+00:00",
-  "total_events": 9981,
+  "generated_at": "2026-11-29T04:05:42.001196+00:00",
+  "total_events": 9982,
   "total_burned": 8203149095,
-  "total_minted": 12250596039,
+  "total_minted": 12251137039,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9982,
+      "event_title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+      "event_url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-world-4025-rdf",
+      "event_source": "Deutsche Welle World",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -2.42,
+      "confidence": 7,
+      "justification": "Detaining an opposition leader harms democratic rights and violates human rights, meriting a negative token action. | The imprisonment of a political opponent undermines democratic participation and breaches multiple human rights, outweighing any claimed legal justification. This action is ethically negative.",
+      "tx_hash": "3pNZhCQ5cPuBkcqQovimzzZxHUWeQcdJJhTLN3pijoAa1Mdp1otfArffJA2teBrqseghMJhnG2A4oraUYUTgUzDW",
+      "created_at": "2026-11-29T04:05:38.167779+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Azerbaijan",
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Detention of opposition leader Ali Karimli suppresses political dissent and violates fundamental human rights.\", \"affected_sdgs\": [16, 10], \"violated_rights\": [\"UDHR Article 19\", \"UDHR Article 20\", \"UDHR Article 21\", \"UDHR Article 9\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 9981,
       "event_title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
@@ -230329,9 +230352,9 @@
         "total_amount": 40610
       },
       {
-        "country": "Ireland",
+        "country": "Azerbaijan",
         "count": 1,
-        "total_amount": 478000
+        "total_amount": 541000
       }
     ],
     "top_countries_burn": [
@@ -230350,7 +230373,7 @@
       {
         "region": "Europe",
         "burn_ratio": 0.0,
-        "events": 12
+        "events": 11
       },
       {
         "region": "Africa",
@@ -230365,7 +230388,7 @@
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 4
+        "events": 3
       }
     ],
     "top_regions_destructive": [
@@ -230377,7 +230400,7 @@
       {
         "region": "Europe",
         "mint_ratio": 1.0,
-        "events": 12
+        "events": 11
       },
       {
         "region": "Africa",
@@ -230392,7 +230415,7 @@
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 4
+        "events": 3
       }
     ],
     "supply_trend_7d": [
@@ -230428,7 +230451,7 @@
       },
       {
         "date": "2026-11-29",
-        "net_minted": 100000,
+        "net_minted": 641000,
         "net_burned": 0
       }
     ],
@@ -230446,11 +230469,12 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 1,
-        "negative": 44,
+        "negative": 43,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9982,
           9981,
           9980,
           9979,
@@ -230492,16 +230516,15 @@
           9941,
           9940,
           9939,
-          9938,
-          9937,
-          9936
+          9938
         ]
       },
       "UDHR": {
         "positive": 0,
-        "negative": 39,
+        "negative": 38,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9982,
           9981,
           9980,
           9979,
@@ -230538,9 +230561,7 @@
           9942,
           9940,
           9939,
-          9938,
-          9937,
-          9936
+          9938
         ]
       },
       "ILO": {
@@ -230569,30 +230590,28 @@
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 3,
+        "negative": 2,
         "event_ids_positive": [],
         "event_ids_negative": [
           9958,
-          9945,
-          9936
+          9945
         ]
       },
       "Animal": {
         "positive": 1,
-        "negative": 4,
+        "negative": 3,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
           9972,
           9951,
-          9941,
-          9936
+          9941
         ]
       },
       "PB": {
         "positive": 1,
-        "negative": 18,
+        "negative": 17,
         "event_ids_positive": [
           9978
         ],
@@ -230613,20 +230632,19 @@
           9951,
           9949,
           9946,
-          9943,
-          9936
+          9943
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 93.8,
-      "mainstream_pct": 6.2,
-      "total_sources_used": 32,
-      "articles_processed": 46
+      "niche_pct": 93.5,
+      "mainstream_pct": 6.5,
+      "total_sources_used": 31,
+      "articles_processed": 45
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 46,
+      "total_events": 45,
       "pct": 2.2
     },
     "active_partners_7d": [],
@@ -230735,15 +230753,6 @@
         "event_ids": [
           9958
         ]
-      },
-      {
-        "name": "Forestry",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9936
-        ]
       }
     ],
     "burn_composition_7d": {
@@ -230777,10 +230786,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 45,
+      "total_mint": 44,
       "direct_action": {
-        "count": 44,
-        "pct": 97.8
+        "count": 43,
+        "pct": 97.7
       },
       "editorial_alarm": {
         "count": 0,
@@ -230788,13 +230797,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.2
+        "pct": 2.3
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7690,
+      "total_mint": 7691,
       "direct_action": {
-        "count": 7046,
+        "count": 7047,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230807,9 +230816,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
+      "citizen": 10,
       "institutional": 35,
-      "citizen_ratio": 0.239,
+      "citizen_ratio": 0.222,
       "daily": [
         {
           "date": "2026-11-23",
@@ -230844,7 +230853,7 @@
         {
           "date": "2026-11-29",
           "citizen": 0,
-          "institutional": 1
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -230857,10 +230866,10 @@
         9957,
         9956,
         9948,
-        9945,
-        9936
+        9945
       ],
       "event_ids_institutional": [
+        9982,
         9981,
         9980,
         9979,
@@ -230894,8 +230903,7 @@
         9941,
         9940,
         9939,
-        9938,
-        9937
+        9938
       ]
     }
   }
