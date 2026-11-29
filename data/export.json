@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-29T18:08:33.430174+00:00",
-  "total_events": 9984,
+  "generated_at": "2026-11-29T20:14:19.329297+00:00",
+  "total_events": 9985,
   "total_burned": 8203149095,
-  "total_minted": 12251752239,
+  "total_minted": 12253992239,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9985,
+      "event_title": "Making Waves: 25 Years of Oceana's Victories",
+      "event_url": "https://oceana.org/blog/making-waves-25-years-of-oceanas-victories/",
+      "event_source": "Oceana Blog",
+      "decision": "MINT",
+      "amount_crbn": 2240000,
+      "final_score": 2.63,
+      "confidence": 5,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Awareness boost is positive but limited, yielding a low net score and a MINT decision. | The publication positively contributes to ocean awareness and aligns with several SDGs, but its direct impact is limited, resulting in a modest overall benefit.",
+      "tx_hash": "ukDJzrQZ1LRF9WwV31FenuK3b94fgPsdrcVZjMLCCubSX4QcNnQuAkvrch4QYXfhBALwwXJjE3Sv9kCxHQUZpyt",
+      "created_at": "2026-11-29T20:14:15.977436+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Oceana's blog post raises global awareness of ocean conservation successes, encouraging responsible consumption and climate action.\", \"affected_sdgs\": [12, 13, 14], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 32500
+    },
     {
       "id": 9984,
       "event_title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
@@ -230388,11 +230411,6 @@
         "total_amount": 1506200
       },
       {
-        "country": "Spain",
-        "count": 2,
-        "total_amount": 40610
-      },
-      {
         "country": "Australia",
         "count": 2,
         "total_amount": 595100
@@ -230401,6 +230419,11 @@
         "country": "Azerbaijan",
         "count": 1,
         "total_amount": 541000
+      },
+      {
+        "country": "Ireland",
+        "count": 1,
+        "total_amount": 478000
       }
     ],
     "top_countries_burn": [
@@ -230419,7 +230442,7 @@
       {
         "region": "Europe",
         "burn_ratio": 0.0,
-        "events": 10
+        "events": 9
       },
       {
         "region": "Africa",
@@ -230446,7 +230469,7 @@
       {
         "region": "Europe",
         "mint_ratio": 1.0,
-        "events": 10
+        "events": 9
       },
       {
         "region": "Africa",
@@ -230497,7 +230520,7 @@
       },
       {
         "date": "2026-11-29",
-        "net_minted": 1256200,
+        "net_minted": 3496200,
         "net_burned": 0
       }
     ],
@@ -230520,6 +230543,7 @@
           9978
         ],
         "event_ids_negative": [
+          9985,
           9984,
           9983,
           9982,
@@ -230560,8 +230584,7 @@
           9945,
           9944,
           9943,
-          9942,
-          9941
+          9942
         ]
       },
       "UDHR": {
@@ -230651,18 +230674,19 @@
           9978
         ],
         "event_ids_negative": [
+          9985,
           9972,
-          9951,
-          9941
+          9951
         ]
       },
       "PB": {
         "positive": 1,
-        "negative": 18,
+        "negative": 19,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9985,
           9983,
           9979,
           9977,
@@ -230772,16 +230796,6 @@
         ]
       },
       {
-        "name": "Agriculture",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
-        "event_ids": [
-          9948,
-          9941
-        ]
-      },
-      {
         "name": "Pharma",
         "count": 1,
         "burn_count": 0,
@@ -230797,6 +230811,15 @@
         "mint_count": 1,
         "event_ids": [
           9958
+        ]
+      },
+      {
+        "name": "Agriculture",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9948
         ]
       }
     ],
@@ -230846,9 +230869,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7693,
+      "total_mint": 7694,
       "direct_action": {
-        "count": 7049,
+        "count": 7050,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230861,9 +230884,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 12,
-      "institutional": 32,
-      "citizen_ratio": 0.273,
+      "citizen": 13,
+      "institutional": 31,
+      "citizen_ratio": 0.295,
       "daily": [
         {
           "date": "2026-11-23",
@@ -230897,11 +230920,12 @@
         },
         {
           "date": "2026-11-29",
-          "citizen": 2,
+          "citizen": 3,
           "institutional": 2
         }
       ],
       "event_ids_citizen": [
+        9985,
         9984,
         9983,
         9978,
@@ -230946,8 +230970,7 @@
         9946,
         9944,
         9943,
-        9942,
-        9941
+        9942
       ]
     }
   }
