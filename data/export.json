@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-29T09:07:12.658525+00:00",
-  "total_events": 9983,
+  "generated_at": "2026-11-29T18:08:33.430174+00:00",
+  "total_events": 9984,
   "total_burned": 8203149095,
-  "total_minted": 12251148239,
+  "total_minted": 12251752239,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9984,
+      "event_title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "event_url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "event_source": "The Guardian Climate",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.4,
+      "confidence": 7,
+      "justification": "Deportation crackdown harms climate migrants and breaches multiple rights, yielding a negative net impact. | The deportation crackdown inflicts severe harm on climate‑displaced people, breaching fundamental human, child, and indigenous rights and undermining several SDGs. No compensating positive impact is evident, leading to a clearly negative ethical balance.",
+      "tx_hash": "5xTqzWwsjSzoeDJgW4DoMUX6nz9zJBpgxvXvz9uMPWHn3awF2aeSPKT5ykudMLe7gv9MsjZg2C5SExnsbqQy9TQF",
+      "created_at": "2026-11-29T18:08:30.140372+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"US deportation crackdown forces climate‑displaced Guatemalan migrants back to drought‑stricken areas, violating their rights to safety, health, and adequate living standards.\", \"affected_sdgs\": [1, 2, 3, 10, 13, 16], \"violated_rights\": [\"UDHR Article 13\", \"UDHR Article 25\", \"CRC Article 24\", \"UNDRIP Article 10\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"UNDRIP\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 9983,
       "event_title": "Faulty UK supermarket returns found at toxic megadump in Ghana",
@@ -230356,8 +230379,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 9,
-        "total_amount": 3111390
+        "count": 10,
+        "total_amount": 3715390
       },
       {
         "country": "United Kingdom",
@@ -230365,14 +230388,14 @@
         "total_amount": 1506200
       },
       {
-        "country": "Australia",
-        "count": 3,
-        "total_amount": 700100
-      },
-      {
         "country": "Spain",
         "count": 2,
         "total_amount": 40610
+      },
+      {
+        "country": "Australia",
+        "count": 2,
+        "total_amount": 595100
       },
       {
         "country": "Azerbaijan",
@@ -230389,12 +230412,12 @@
     ],
     "top_regions_sustainable": [
       {
-        "region": "Europe",
+        "region": "North America",
         "burn_ratio": 0.0,
         "events": 11
       },
       {
-        "region": "North America",
+        "region": "Europe",
         "burn_ratio": 0.0,
         "events": 10
       },
@@ -230404,24 +230427,24 @@
         "events": 3
       },
       {
-        "region": "Oceania",
+        "region": "Asia",
         "burn_ratio": 0.0,
         "events": 3
       },
       {
-        "region": "Asia",
+        "region": "MENA",
         "burn_ratio": 0.0,
         "events": 3
       }
     ],
     "top_regions_destructive": [
       {
-        "region": "Europe",
+        "region": "North America",
         "mint_ratio": 1.0,
         "events": 11
       },
       {
-        "region": "North America",
+        "region": "Europe",
         "mint_ratio": 1.0,
         "events": 10
       },
@@ -230431,12 +230454,12 @@
         "events": 3
       },
       {
-        "region": "Oceania",
+        "region": "Asia",
         "mint_ratio": 1.0,
         "events": 3
       },
       {
-        "region": "Asia",
+        "region": "MENA",
         "mint_ratio": 1.0,
         "events": 3
       }
@@ -230474,29 +230497,30 @@
       },
       {
         "date": "2026-11-29",
-        "net_minted": 652200,
+        "net_minted": 1256200,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 9978,
-      "event_title": "Rainforest Trust Announces $15 Million Commitment to Advance Conservation in Colombia",
-      "decision": "BURN",
-      "amount_crbn": 1321000,
-      "final_score": 6.29,
-      "confidence": 5,
-      "country": "Colombia",
-      "region": "Latin America",
-      "created_at": "2026-11-28T09:10:55.580457+00:00"
+      "id": 9984,
+      "event_title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.4,
+      "confidence": 7,
+      "country": "United States",
+      "region": "North America",
+      "created_at": "2026-11-29T18:08:30.140372+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 1,
-        "negative": 43,
+        "negative": 42,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9984,
           9983,
           9982,
           9981,
@@ -230537,16 +230561,15 @@
           9944,
           9943,
           9942,
-          9941,
-          9940,
-          9939
+          9941
         ]
       },
       "UDHR": {
         "positive": 0,
-        "negative": 38,
+        "negative": 37,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9984,
           9983,
           9982,
           9981,
@@ -230582,9 +230605,7 @@
           9945,
           9944,
           9943,
-          9942,
-          9940,
-          9939
+          9942
         ]
       },
       "ILO": {
@@ -230599,9 +230620,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 8,
+        "negative": 9,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9984,
           9983,
           9976,
           9965,
@@ -230614,9 +230636,10 @@
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 2,
+        "negative": 3,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9984,
           9958,
           9945
         ]
@@ -230662,30 +230685,29 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 93.5,
-      "mainstream_pct": 6.5,
-      "total_sources_used": 31,
-      "articles_processed": 45
+      "niche_pct": 93.3,
+      "mainstream_pct": 6.7,
+      "total_sources_used": 30,
+      "articles_processed": 44
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 45,
-      "pct": 2.2
+      "total_events": 44,
+      "pct": 2.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "COP",
-        "count": 6,
+        "count": 5,
         "burn_count": 0,
-        "mint_count": 6,
+        "mint_count": 5,
         "event_ids": [
           9962,
           9956,
           9952,
           9946,
-          9943,
-          9939
+          9943
         ]
       },
       {
@@ -230703,17 +230725,16 @@
     "top_sectors_7d": [
       {
         "name": "Finance",
-        "count": 7,
+        "count": 6,
         "burn_count": 1,
-        "mint_count": 6,
+        "mint_count": 5,
         "event_ids": [
           9978,
           9977,
           9964,
           9956,
           9954,
-          9952,
-          9939
+          9952
         ]
       },
       {
@@ -230742,13 +230763,12 @@
       },
       {
         "name": "Construction",
-        "count": 3,
+        "count": 2,
         "burn_count": 0,
-        "mint_count": 3,
+        "mint_count": 2,
         "event_ids": [
           9955,
-          9945,
-          9940
+          9945
         ]
       },
       {
@@ -230811,9 +230831,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 44,
+      "total_mint": 43,
       "direct_action": {
-        "count": 43,
+        "count": 42,
         "pct": 97.7
       },
       "editorial_alarm": {
@@ -230826,9 +230846,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7692,
+      "total_mint": 7693,
       "direct_action": {
-        "count": 7048,
+        "count": 7049,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230841,9 +230861,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
-      "institutional": 34,
-      "citizen_ratio": 0.244,
+      "citizen": 12,
+      "institutional": 32,
+      "citizen_ratio": 0.273,
       "daily": [
         {
           "date": "2026-11-23",
@@ -230877,11 +230897,12 @@
         },
         {
           "date": "2026-11-29",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 2
         }
       ],
       "event_ids_citizen": [
+        9984,
         9983,
         9978,
         9975,
@@ -230926,9 +230947,7 @@
         9944,
         9943,
         9942,
-        9941,
-        9940,
-        9939
+        9941
       ]
     }
   }
