@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-28T23:06:01.244423+00:00",
-  "total_events": 9980,
+  "generated_at": "2026-11-29T00:11:26.410107+00:00",
+  "total_events": 9981,
   "total_burned": 8203149095,
-  "total_minted": 12250496039,
+  "total_minted": 12250596039,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9981,
+      "event_title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
+      "event_url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+      "event_source": "STAT News (medicine)",
+      "decision": "MINT",
+      "amount_crbn": 100000,
+      "final_score": 0.75,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] FDA's extension safeguards patients by preventing possible unsafe drug use, outweighing delayed access. | The FDA’s precautionary extension protects public health but also delays access to a promising therapy, leading to a net negative impact on patients.",
+      "tx_hash": "4bfFmQZ8vjTMD2CxXHJAx5Y9X3MrBnQS3sMtkfURmyYu9BXCWMuYsu5YQPxXUkyQxx4W4Xo5ADPm7faVXM7ZPhKY",
+      "created_at": "2026-11-29T00:11:22.559783+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"FDA extends review to ensure safety of investigational kidney drug\", \"affected_sdgs\": [3], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Delay postpones patient access to a potentially life‑saving treatment\", \"affected_sdgs\": [3, 10], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 38800
+    },
     {
       "id": 9980,
       "event_title": "Journalists Could Be Forced to Out Their Sources Unless the Supreme Court Steps In",
@@ -230287,8 +230310,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 8,
-        "total_amount": 3011390
+        "count": 9,
+        "total_amount": 3111390
       },
       {
         "country": "United Kingdom",
@@ -230322,7 +230345,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 9
+        "events": 10
       },
       {
         "region": "Europe",
@@ -230349,7 +230372,7 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 9
+        "events": 10
       },
       {
         "region": "Europe",
@@ -230373,11 +230396,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-11-22",
-        "net_minted": 6329190,
-        "net_burned": 0
-      },
       {
         "date": "2026-11-23",
         "net_minted": 19171410,
@@ -230407,6 +230425,11 @@
         "date": "2026-11-28",
         "net_minted": 1690780,
         "net_burned": 1321000
+      },
+      {
+        "date": "2026-11-29",
+        "net_minted": 100000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -230428,6 +230451,7 @@
           9978
         ],
         "event_ids_negative": [
+          9981,
           9980,
           9979,
           9977,
@@ -230470,15 +230494,15 @@
           9939,
           9938,
           9937,
-          9936,
-          9935
+          9936
         ]
       },
       "UDHR": {
         "positive": 0,
-        "negative": 38,
+        "negative": 39,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9981,
           9980,
           9979,
           9977,
@@ -230568,7 +230592,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 19,
+        "negative": 18,
         "event_ids_positive": [
           9978
         ],
@@ -230590,15 +230614,14 @@
           9949,
           9946,
           9943,
-          9936,
-          9935
+          9936
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 93.5,
-      "mainstream_pct": 6.5,
-      "total_sources_used": 31,
+      "niche_pct": 93.8,
+      "mainstream_pct": 6.2,
+      "total_sources_used": 32,
       "articles_processed": 46
     },
     "cache_hit_rate_7d": {
@@ -230610,17 +230633,16 @@
     "top_institutions_7d": [
       {
         "name": "COP",
-        "count": 7,
+        "count": 6,
         "burn_count": 0,
-        "mint_count": 7,
+        "mint_count": 6,
         "event_ids": [
           9962,
           9956,
           9952,
           9946,
           9943,
-          9939,
-          9935
+          9939
         ]
       },
       {
@@ -230697,6 +230719,15 @@
         ]
       },
       {
+        "name": "Pharma",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9981
+        ]
+      },
+      {
         "name": "Defense",
         "count": 1,
         "burn_count": 0,
@@ -230761,9 +230792,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7689,
+      "total_mint": 7690,
       "direct_action": {
-        "count": 7045,
+        "count": 7046,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230780,11 +230811,6 @@
       "institutional": 35,
       "citizen_ratio": 0.239,
       "daily": [
-        {
-          "date": "2026-11-22",
-          "citizen": 1,
-          "institutional": 6
-        },
         {
           "date": "2026-11-23",
           "citizen": 1,
@@ -230814,6 +230840,11 @@
           "date": "2026-11-28",
           "citizen": 1,
           "institutional": 4
+        },
+        {
+          "date": "2026-11-29",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -230830,6 +230861,7 @@
         9936
       ],
       "event_ids_institutional": [
+        9981,
         9980,
         9979,
         9977,
@@ -230863,8 +230895,7 @@
         9940,
         9939,
         9938,
-        9937,
-        9935
+        9937
       ]
     }
   }
