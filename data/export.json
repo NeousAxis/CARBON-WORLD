@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-29T04:05:42.001196+00:00",
-  "total_events": 9982,
+  "generated_at": "2026-11-29T09:07:12.658525+00:00",
+  "total_events": 9983,
   "total_burned": 8203149095,
-  "total_minted": 12251137039,
+  "total_minted": 12251148239,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9983,
+      "event_title": "Faulty UK supermarket returns found at toxic megadump in Ghana",
+      "event_url": "https://www.greenpeace.org.uk/news/faulty-uk-supermarket-returns-found-at-toxic-megadump-in-ghana/",
+      "event_source": "Greenpeace UK",
+      "decision": "MINT",
+      "amount_crbn": 11200,
+      "final_score": -3.2,
+      "confidence": 5,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] The harmful e‑waste dumping outweighs awareness benefits, leading to a negative net impact. | While the Greenpeace expose creates valuable awareness, the direct dumping of hazardous e‑waste inflicts severe environmental and health damage, resulting in a net negative ethical outcome.",
+      "tx_hash": "5vDYhaRqMWp3iN8fmP12dGrHEdPDEwTLea1soc6QXgmt72WCuNhVvXvL7KPwsAK2VYJNZYji2KF1q7kMBY1J5HZP",
+      "created_at": "2026-11-29T09:07:09.434480+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United Kingdom",
+      "region": "Europe",
+      "administration": "UK-Labour",
+      "positive_aspects_json": "[{\"description\": \"Greenpeace investigation and publication raises global awareness of illegal e‑waste dumping\", \"affected_sdgs\": [12, 13, 14, 15, 3], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"UK supermarkets shipped faulty appliances to a toxic Ghanaian e‑waste dump, causing pollution and health hazards\", \"affected_sdgs\": [3, 6, 12, 13, 14, 15], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 25\", \"CRC Article 24\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 460000
+    },
     {
       "id": 9982,
       "event_title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
@@ -230338,8 +230361,8 @@
       },
       {
         "country": "United Kingdom",
-        "count": 3,
-        "total_amount": 1495000
+        "count": 4,
+        "total_amount": 1506200
       },
       {
         "country": "Australia",
@@ -230366,14 +230389,14 @@
     ],
     "top_regions_sustainable": [
       {
-        "region": "North America",
-        "burn_ratio": 0.0,
-        "events": 10
-      },
-      {
         "region": "Europe",
         "burn_ratio": 0.0,
         "events": 11
+      },
+      {
+        "region": "North America",
+        "burn_ratio": 0.0,
+        "events": 10
       },
       {
         "region": "Africa",
@@ -230393,14 +230416,14 @@
     ],
     "top_regions_destructive": [
       {
-        "region": "North America",
-        "mint_ratio": 1.0,
-        "events": 10
-      },
-      {
         "region": "Europe",
         "mint_ratio": 1.0,
         "events": 11
+      },
+      {
+        "region": "North America",
+        "mint_ratio": 1.0,
+        "events": 10
       },
       {
         "region": "Africa",
@@ -230451,7 +230474,7 @@
       },
       {
         "date": "2026-11-29",
-        "net_minted": 641000,
+        "net_minted": 652200,
         "net_burned": 0
       }
     ],
@@ -230474,6 +230497,7 @@
           9978
         ],
         "event_ids_negative": [
+          9983,
           9982,
           9981,
           9980,
@@ -230515,8 +230539,7 @@
           9942,
           9941,
           9940,
-          9939,
-          9938
+          9939
         ]
       },
       "UDHR": {
@@ -230524,6 +230547,7 @@
         "negative": 38,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9983,
           9982,
           9981,
           9980,
@@ -230560,8 +230584,7 @@
           9943,
           9942,
           9940,
-          9939,
-          9938
+          9939
         ]
       },
       "ILO": {
@@ -230576,9 +230599,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 7,
+        "negative": 8,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9983,
           9976,
           9965,
           9959,
@@ -230611,11 +230635,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 17,
+        "negative": 18,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9983,
           9979,
           9977,
           9972,
@@ -230801,9 +230826,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7691,
+      "total_mint": 7692,
       "direct_action": {
-        "count": 7047,
+        "count": 7048,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230816,9 +230841,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 10,
-      "institutional": 35,
-      "citizen_ratio": 0.222,
+      "citizen": 11,
+      "institutional": 34,
+      "citizen_ratio": 0.244,
       "daily": [
         {
           "date": "2026-11-23",
@@ -230852,11 +230877,12 @@
         },
         {
           "date": "2026-11-29",
-          "citizen": 0,
+          "citizen": 1,
           "institutional": 2
         }
       ],
       "event_ids_citizen": [
+        9983,
         9978,
         9975,
         9974,
@@ -230902,8 +230928,7 @@
         9942,
         9941,
         9940,
-        9939,
-        9938
+        9939
       ]
     }
   }
