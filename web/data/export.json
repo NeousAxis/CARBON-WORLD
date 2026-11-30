@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T00:09:32.190282+00:00",
-  "total_events": 9987,
+  "generated_at": "2026-11-30T12:12:25.163603+00:00",
+  "total_events": 9988,
   "total_burned": 8203149095,
-  "total_minted": 12254885239,
+  "total_minted": 12255489239,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9988,
+      "event_title": "Nepal's first United Nations climate loss and damage payout falls short",
+      "event_url": "https://www.rfi.fr/en/environment/20261122-nepal-first-climate-loss-and-damage-payout-falls-far-short-of-needs",
+      "event_source": "RFI EN Environment",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": 0.12,
+      "confidence": 7,
+      "justification": "Insufficient funding outweighs modest aid, leading to net negative impact. | While the payout marks a historic step in climate finance, its size is far too small to meet urgent needs, resulting in a net negative ethical balance.",
+      "tx_hash": "3z6yNHFEXiBgoc77v1J1W3mcu7nNG59J5MHEUMHH3bY43Gwa7wqeZanFVjQariW1Kv1Z1o2LXrfP6HBLmzSaGNDQ",
+      "created_at": "2026-11-30T12:12:21.929935+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Nepal",
+      "region": "Asia",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"UN Loss and Damage Fund allocated €19 million to Nepal for flood recovery\", \"affected_sdgs\": [1, 3, 11, 13], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Allocation covers less than 1 % of total damage, leaving most survivors without assistance\", \"affected_sdgs\": [1, 3, 11, 13], \"violated_rights\": [\"UDHR Article 25\", \"UDHR Article 22\", \"CRC Article 24\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 9987,
       "event_title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
@@ -230448,8 +230471,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 10,
-        "total_amount": 3715390
+        "count": 9,
+        "total_amount": 3183390
       },
       {
         "country": "United Kingdom",
@@ -230462,14 +230485,14 @@
         "total_amount": 595100
       },
       {
+        "country": "Nepal",
+        "count": 1,
+        "total_amount": 604000
+      },
+      {
         "country": "Azerbaijan",
         "count": 1,
         "total_amount": 541000
-      },
-      {
-        "country": "Ireland",
-        "count": 1,
-        "total_amount": 478000
       }
     ],
     "top_countries_burn": [
@@ -230481,6 +230504,11 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "Asia",
+        "burn_ratio": 0.0,
+        "events": 4
+      },
+      {
         "region": "Europe",
         "burn_ratio": 0.0,
         "events": 10
@@ -230488,15 +230516,10 @@
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 11
+        "events": 10
       },
       {
         "region": "Africa",
-        "burn_ratio": 0.0,
-        "events": 3
-      },
-      {
-        "region": "Asia",
         "burn_ratio": 0.0,
         "events": 3
       },
@@ -230508,6 +230531,11 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 4
+      },
+      {
         "region": "Europe",
         "mint_ratio": 1.0,
         "events": 10
@@ -230515,15 +230543,10 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 11
+        "events": 10
       },
       {
         "region": "Africa",
-        "mint_ratio": 1.0,
-        "events": 3
-      },
-      {
-        "region": "Asia",
         "mint_ratio": 1.0,
         "events": 3
       },
@@ -230566,7 +230589,7 @@
       },
       {
         "date": "2026-11-30",
-        "net_minted": 604000,
+        "net_minted": 1208000,
         "net_burned": 0
       }
     ],
@@ -230584,11 +230607,12 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 1,
-        "negative": 44,
+        "negative": 42,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9988,
           9987,
           9986,
           9985,
@@ -230629,17 +230653,15 @@
           9948,
           9947,
           9946,
-          9945,
-          9944,
-          9943,
-          9942
+          9945
         ]
       },
       "UDHR": {
         "positive": 0,
-        "negative": 38,
+        "negative": 36,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9988,
           9986,
           9984,
           9983,
@@ -230674,10 +230696,7 @@
           9948,
           9947,
           9946,
-          9945,
-          9944,
-          9943,
-          9942
+          9945
         ]
       },
       "ILO": {
@@ -230692,9 +230711,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 9,
+        "negative": 10,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9988,
           9984,
           9983,
           9976,
@@ -230730,7 +230750,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 20,
+        "negative": 19,
         "event_ids_positive": [
           9978
         ],
@@ -230753,56 +230773,63 @@
           9952,
           9951,
           9949,
-          9946,
-          9943
+          9946
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 93.5,
-      "mainstream_pct": 6.5,
+      "niche_pct": 96.8,
+      "mainstream_pct": 3.2,
       "total_sources_used": 31,
-      "articles_processed": 46
+      "articles_processed": 44
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 46,
-      "pct": 2.2
+      "total_events": 44,
+      "pct": 2.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "COP",
-        "count": 5,
+        "count": 4,
         "burn_count": 0,
-        "mint_count": 5,
+        "mint_count": 4,
         "event_ids": [
           9962,
           9956,
           9952,
-          9946,
-          9943
+          9946
         ]
       },
       {
         "name": "EU",
-        "count": 3,
+        "count": 2,
         "burn_count": 0,
-        "mint_count": 3,
+        "mint_count": 2,
         "event_ids": [
           9967,
-          9954,
-          9943
+          9954
+        ]
+      },
+      {
+        "name": "UN",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9988
         ]
       }
     ],
     "top_sectors_7d": [
       {
         "name": "Finance",
-        "count": 7,
+        "count": 8,
         "burn_count": 1,
-        "mint_count": 6,
+        "mint_count": 7,
         "event_ids": [
+          9988,
           9987,
           9978,
           9977,
@@ -230905,10 +230932,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 45,
+      "total_mint": 43,
       "direct_action": {
-        "count": 44,
-        "pct": 97.8
+        "count": 42,
+        "pct": 97.7
       },
       "editorial_alarm": {
         "count": 0,
@@ -230916,13 +230943,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.2
+        "pct": 2.3
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7696,
+      "total_mint": 7697,
       "direct_action": {
-        "count": 7052,
+        "count": 7053,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230936,8 +230963,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 13,
-      "institutional": 33,
-      "citizen_ratio": 0.283,
+      "institutional": 31,
+      "citizen_ratio": 0.295,
       "daily": [
         {
           "date": "2026-11-24",
@@ -230972,7 +230999,7 @@
         {
           "date": "2026-11-30",
           "citizen": 0,
-          "institutional": 1
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -230991,6 +231018,7 @@
         9945
       ],
       "event_ids_institutional": [
+        9988,
         9987,
         9986,
         9982,
@@ -231020,10 +231048,7 @@
         9950,
         9949,
         9947,
-        9946,
-        9944,
-        9943,
-        9942
+        9946
       ]
     }
   }
