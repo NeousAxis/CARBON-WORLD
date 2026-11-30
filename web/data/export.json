@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T13:17:03.794454+00:00",
-  "total_events": 9988,
+  "generated_at": "2026-11-30T14:15:03.479437+00:00",
+  "total_events": 9989,
   "total_burned": 8203149095,
-  "total_minted": 12255489239,
+  "total_minted": 12255495549,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9989,
+      "event_title": "Belgian authorities order Google to halt datacentre construction over lack of permits",
+      "event_url": "https://mastodon.social/@greenpeace/117705558534700337",
+      "event_source": "Mastodon @greenpeace@mastodon.social",
+      "decision": "MINT",
+      "amount_crbn": 6310,
+      "final_score": 1.17,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Local halt yields modest net benefit, but limited scope leads to a MINT rating. | The enforcement action protects environmental and governance goals, but its limited local scope and short‑term economic drawbacks keep the overall impact modest.",
+      "tx_hash": "5wxCnk2t8tZKFWPQBBGNTGsfR5Czjia68e4TTL6r8Hq9Sd1oDMAetV74P71t5yCWQuZwkjuUYWHrcE51sinSgmfw",
+      "created_at": "2026-11-30T14:14:59.396165+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Belgium",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Belgian authorities enforce environmental permitting, preventing unregulated datacentre construction and associated emissions.\", \"affected_sdgs\": [13, 11, 15], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"PB\"]}, {\"description\": \"The order upholds rule of law and procedural fairness, reinforcing good governance and accountability.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Halting the project delays potential job creation and economic benefits from the datacentre.\", \"affected_sdgs\": [8, 9], \"violated_rights\": [\"UDHR Article 23\"], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 26200
+    },
     {
       "id": 9988,
       "event_title": "Nepal's first United Nations climate loss and damage payout falls short",
@@ -230471,8 +230494,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 9,
-        "total_amount": 3183390
+        "count": 8,
+        "total_amount": 3177980
       },
       {
         "country": "United Kingdom",
@@ -230485,14 +230508,14 @@
         "total_amount": 595100
       },
       {
+        "country": "Belgium",
+        "count": 1,
+        "total_amount": 6310
+      },
+      {
         "country": "Nepal",
         "count": 1,
         "total_amount": 604000
-      },
-      {
-        "country": "Azerbaijan",
-        "count": 1,
-        "total_amount": 541000
       }
     ],
     "top_countries_burn": [
@@ -230504,19 +230527,19 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "Europe",
+        "burn_ratio": 0.0,
+        "events": 11
+      },
+      {
         "region": "Asia",
         "burn_ratio": 0.0,
         "events": 4
       },
       {
-        "region": "Europe",
-        "burn_ratio": 0.0,
-        "events": 10
-      },
-      {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 10
+        "events": 9
       },
       {
         "region": "Africa",
@@ -230531,19 +230554,19 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "Europe",
+        "mint_ratio": 1.0,
+        "events": 11
+      },
+      {
         "region": "Asia",
         "mint_ratio": 1.0,
         "events": 4
       },
       {
-        "region": "Europe",
-        "mint_ratio": 1.0,
-        "events": 10
-      },
-      {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 10
+        "events": 9
       },
       {
         "region": "Africa",
@@ -230589,7 +230612,7 @@
       },
       {
         "date": "2026-11-30",
-        "net_minted": 1208000,
+        "net_minted": 1214310,
         "net_burned": 0
       }
     ],
@@ -230612,6 +230635,7 @@
           9978
         ],
         "event_ids_negative": [
+          9989,
           9988,
           9987,
           9986,
@@ -230652,8 +230676,7 @@
           9949,
           9948,
           9947,
-          9946,
-          9945
+          9946
         ]
       },
       "UDHR": {
@@ -230661,6 +230684,7 @@
         "negative": 36,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9989,
           9988,
           9986,
           9984,
@@ -230695,8 +230719,7 @@
           9949,
           9948,
           9947,
-          9946,
-          9945
+          9946
         ]
       },
       "ILO": {
@@ -230711,7 +230734,7 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 10,
+        "negative": 9,
         "event_ids_positive": [],
         "event_ids_negative": [
           9988,
@@ -230722,18 +230745,16 @@
           9959,
           9958,
           9957,
-          9953,
-          9945
+          9953
         ]
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 3,
+        "negative": 2,
         "event_ids_positive": [],
         "event_ids_negative": [
           9984,
-          9958,
-          9945
+          9958
         ]
       },
       "Animal": {
@@ -230750,11 +230771,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 19,
+        "negative": 20,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9989,
           9986,
           9985,
           9983,
@@ -230778,9 +230800,9 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 96.8,
-      "mainstream_pct": 3.2,
-      "total_sources_used": 31,
+      "niche_pct": 96.9,
+      "mainstream_pct": 3.1,
+      "total_sources_used": 32,
       "articles_processed": 44
     },
     "cache_hit_rate_7d": {
@@ -230869,8 +230891,17 @@
         "burn_count": 0,
         "mint_count": 2,
         "event_ids": [
-          9955,
-          9945
+          9989,
+          9955
+        ]
+      },
+      {
+        "name": "Tech",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9989
         ]
       },
       {
@@ -230947,9 +230978,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7697,
+      "total_mint": 7698,
       "direct_action": {
-        "count": 7053,
+        "count": 7054,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230962,9 +230993,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 13,
-      "institutional": 31,
-      "citizen_ratio": 0.295,
+      "citizen": 12,
+      "institutional": 32,
+      "citizen_ratio": 0.273,
       "daily": [
         {
           "date": "2026-11-24",
@@ -230999,7 +231030,7 @@
         {
           "date": "2026-11-30",
           "citizen": 0,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -231014,10 +231045,10 @@
         9958,
         9957,
         9956,
-        9948,
-        9945
+        9948
       ],
       "event_ids_institutional": [
+        9989,
         9988,
         9987,
         9986,
