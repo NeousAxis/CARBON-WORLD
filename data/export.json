@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T15:09:10.904945+00:00",
-  "total_events": 9990,
-  "total_burned": 8203149095,
+  "generated_at": "2026-11-30T16:06:43.758802+00:00",
+  "total_events": 9991,
+  "total_burned": 8204176295,
   "total_minted": 12255498439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9991,
+      "event_title": "Libyan financing appeal trial: Nicolas Sarkozy sentenced to five years in prison, will appeal to cassation",
+      "event_url": "https://www.ici.fr/infos/faits-divers-justice/proces-en-appel-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-2316339?at_medium=lien_RSS&at_locale=56",
+      "event_source": "France Bleu",
+      "decision": "BURN",
+      "amount_crbn": 1027200,
+      "final_score": 6.42,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=BURN/B=NEUTRAL -> BURN (human chose this in 89% of 85 past reviews)] Judicial sentencing punishes corruption and upholds rule‑of‑law, protecting societal rights. | The sentencing strengthens justice and accountability, aligning with SDG 16 and UDHR principles, while posing minimal negative side‑effects. Overall the action is ethically positive.",
+      "tx_hash": "2PsNW6HKGn329P1JViZn6siFCALodSSGmH2k9kB3zmGYUxavw9LnzwJtLvbqaC3XsiTduyrUWoQnnQ9pnN6usZ3Z",
+      "created_at": "2026-11-30T16:06:40.621245+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "France",
+      "region": "Europe",
+      "administration": "France-Renaissance",
+      "positive_aspects_json": "[{\"description\": \"French court sentenced former president Sarkozy for illegal foreign financing, reinforcing rule of law and anti‑corruption.\", \"affected_sdgs\": [16], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": "direct_action",
+      "mint_subtype": null,
+      "amount_index": 604000
+    },
     {
       "id": 9990,
       "event_title": "Finger-pointing in every direction at tense Far North District Council code of conduct hearing",
@@ -230543,6 +230566,11 @@
     ],
     "top_countries_burn": [
       {
+        "country": "France",
+        "count": 1,
+        "total_amount": 1027200
+      },
+      {
         "country": "Colombia",
         "count": 1,
         "total_amount": 1321000
@@ -230550,14 +230578,14 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "Europe",
+        "burn_ratio": 0.083,
+        "events": 12
+      },
+      {
         "region": "Oceania",
         "burn_ratio": 0.0,
         "events": 3
-      },
-      {
-        "region": "Europe",
-        "burn_ratio": 0.0,
-        "events": 11
       },
       {
         "region": "Asia",
@@ -230582,11 +230610,6 @@
         "events": 3
       },
       {
-        "region": "Europe",
-        "mint_ratio": 1.0,
-        "events": 11
-      },
-      {
         "region": "Asia",
         "mint_ratio": 1.0,
         "events": 4
@@ -230598,6 +230621,11 @@
       },
       {
         "region": "Africa",
+        "mint_ratio": 1.0,
+        "events": 3
+      },
+      {
+        "region": "MENA",
         "mint_ratio": 1.0,
         "events": 3
       }
@@ -230636,25 +230664,26 @@
       {
         "date": "2026-11-30",
         "net_minted": 1217200,
-        "net_burned": 0
+        "net_burned": 1027200
       }
     ],
     "event_of_the_day": {
-      "id": 9984,
-      "event_title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-      "decision": "MINT",
-      "amount_crbn": 604000,
-      "final_score": -3.4,
-      "confidence": 7,
-      "country": "United States",
-      "region": "North America",
-      "created_at": "2026-11-29T18:08:30.140372+00:00"
+      "id": 9991,
+      "event_title": "Libyan financing appeal trial: Nicolas Sarkozy sentenced to five years in prison, will appeal to cassation",
+      "decision": "BURN",
+      "amount_crbn": 1027200,
+      "final_score": 6.42,
+      "confidence": 8,
+      "country": "France",
+      "region": "Europe",
+      "created_at": "2026-11-30T16:06:40.621245+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 1,
+        "positive": 2,
         "negative": 43,
         "event_ids_positive": [
+          9991,
           9978
         ],
         "event_ids_negative": [
@@ -230704,9 +230733,11 @@
         ]
       },
       "UDHR": {
-        "positive": 0,
+        "positive": 1,
         "negative": 37,
-        "event_ids_positive": [],
+        "event_ids_positive": [
+          9991
+        ],
         "event_ids_negative": [
           9990,
           9989,
@@ -230825,14 +230856,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.0,
-      "mainstream_pct": 3.0,
-      "total_sources_used": 33,
-      "articles_processed": 45
+      "niche_pct": 97.1,
+      "mainstream_pct": 2.9,
+      "total_sources_used": 34,
+      "articles_processed": 46
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 45,
+      "total_events": 46,
       "pct": 2.2
     },
     "active_partners_7d": [],
@@ -230958,9 +230989,9 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 1,
+      "total_burn": 2,
       "direct_action": {
-        "count": 1,
+        "count": 2,
         "pct": 100.0
       },
       "editorial_consciousness": {
@@ -230973,9 +231004,9 @@
       }
     },
     "burn_composition_all_time": {
-      "total_burn": 2283,
+      "total_burn": 2284,
       "direct_action": {
-        "count": 2035,
+        "count": 2036,
         "pct": 89.1
       },
       "editorial_consciousness": {
@@ -231019,8 +231050,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 12,
-      "institutional": 33,
-      "citizen_ratio": 0.267,
+      "institutional": 34,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-11-24",
@@ -231055,7 +231086,7 @@
         {
           "date": "2026-11-30",
           "citizen": 0,
-          "institutional": 4
+          "institutional": 5
         }
       ],
       "event_ids_citizen": [
@@ -231073,6 +231104,7 @@
         9948
       ],
       "event_ids_institutional": [
+        9991,
         9990,
         9989,
         9988,
