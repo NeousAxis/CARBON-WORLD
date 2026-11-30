@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T21:07:30.850975+00:00",
-  "total_events": 9993,
+  "generated_at": "2026-11-30T23:09:45.543579+00:00",
+  "total_events": 9994,
   "total_burned": 8204176295,
-  "total_minted": 12256694639,
+  "total_minted": 12257361639,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9994,
+      "event_title": "In Iran, a blogger sentenced to death for sharing a missile impact photo",
+      "event_url": "https://www.france24.com/fr/moyen-orient/20261130-iran-blogueuse-iranienne-condamnee-a-mort-partage-photo-missile",
+      "event_source": "France 24 FR",
+      "decision": "MINT",
+      "amount_crbn": 667000,
+      "final_score": -5.04,
+      "confidence": 7,
+      "justification": "The action severely violates human rights with no offsetting benefits, warranting a MINT decision. | The sentencing represents a severe breach of fundamental human rights and undermines justice and equality. No compensating positive outcomes are evident, leading to a strongly negative ethical balance.",
+      "tx_hash": "vjAtvYvsQhsxTcnTFxkWXJu6uyoaVfAQ2qGJDXJfv3XGndBKCgfLy5RPgazTjyYmLycE6raQsFfL6gcrqzDGQ3T",
+      "created_at": "2026-11-30T23:09:42.500538+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Iran",
+      "region": "MENA",
+      "administration": "Iran-reformist",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Death sentence imposed on a blogger for sharing a missile impact photo, violating freedom of expression and the right to life.\", \"affected_sdgs\": [16, 10], \"violated_rights\": [\"UDHR Article 19\", \"UDHR Article 3\"], \"magnitude\": 9, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 6670000
+    },
     {
       "id": 9993,
       "event_title": "What is the US permitting bill and would it actually help the climate?",
@@ -230600,14 +230623,14 @@
         "total_amount": 595100
       },
       {
+        "country": "Iran",
+        "count": 1,
+        "total_amount": 667000
+      },
+      {
         "country": "New Zealand",
         "count": 1,
         "total_amount": 2890
-      },
-      {
-        "country": "Belgium",
-        "count": 1,
-        "total_amount": 6310
       }
     ],
     "top_countries_burn": [
@@ -230629,6 +230652,11 @@
         "events": 12
       },
       {
+        "region": "MENA",
+        "burn_ratio": 0.0,
+        "events": 3
+      },
+      {
         "region": "North America",
         "burn_ratio": 0.0,
         "events": 11
@@ -230640,17 +230668,17 @@
       },
       {
         "region": "Asia",
-        "burn_ratio": 0.0,
-        "events": 3
-      },
-      {
-        "region": "Africa",
         "burn_ratio": 0.0,
         "events": 3
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "MENA",
+        "mint_ratio": 1.0,
+        "events": 3
+      },
+      {
         "region": "North America",
         "mint_ratio": 1.0,
         "events": 11
@@ -230669,11 +230697,6 @@
         "region": "Africa",
         "mint_ratio": 1.0,
         "events": 3
-      },
-      {
-        "region": "Europe",
-        "mint_ratio": 0.917,
-        "events": 12
       }
     ],
     "supply_trend_7d": [
@@ -230709,7 +230732,7 @@
       },
       {
         "date": "2026-11-30",
-        "net_minted": 2413400,
+        "net_minted": 3080400,
         "net_burned": 1027200
       }
     ],
@@ -230727,12 +230750,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 43,
+        "negative": 44,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          9994,
           9993,
           9992,
           9990,
@@ -230780,11 +230804,12 @@
       },
       "UDHR": {
         "positive": 1,
-        "negative": 37,
+        "negative": 38,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          9994,
           9993,
           9992,
           9990,
@@ -230902,15 +230927,15 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.1,
-      "mainstream_pct": 2.9,
-      "total_sources_used": 35,
-      "articles_processed": 46
+      "niche_pct": 97.2,
+      "mainstream_pct": 2.8,
+      "total_sources_used": 36,
+      "articles_processed": 47
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 46,
-      "pct": 2.2
+      "total_events": 47,
+      "pct": 2.1
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -230988,6 +231013,16 @@
         ]
       },
       {
+        "name": "Defense",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          9994,
+          9958
+        ]
+      },
+      {
         "name": "Construction",
         "count": 2,
         "burn_count": 0,
@@ -231013,15 +231048,6 @@
         "mint_count": 1,
         "event_ids": [
           9981
-        ]
-      },
-      {
-        "name": "Defense",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9958
         ]
       },
       {
@@ -231065,10 +231091,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 44,
+      "total_mint": 45,
       "direct_action": {
-        "count": 43,
-        "pct": 97.7
+        "count": 44,
+        "pct": 97.8
       },
       "editorial_alarm": {
         "count": 0,
@@ -231076,13 +231102,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.3
+        "pct": 2.2
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7701,
+      "total_mint": 7702,
       "direct_action": {
-        "count": 7057,
+        "count": 7058,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231096,8 +231122,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 13,
-      "institutional": 33,
-      "citizen_ratio": 0.283,
+      "institutional": 34,
+      "citizen_ratio": 0.277,
       "daily": [
         {
           "date": "2026-11-24",
@@ -231132,7 +231158,7 @@
         {
           "date": "2026-11-30",
           "citizen": 1,
-          "institutional": 6
+          "institutional": 7
         }
       ],
       "event_ids_citizen": [
@@ -231151,6 +231177,7 @@
         9948
       ],
       "event_ids_institutional": [
+        9994,
         9993,
         9991,
         9990,
