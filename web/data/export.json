@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-29T22:06:30.476743+00:00",
-  "total_events": 9986,
+  "generated_at": "2026-11-30T00:09:32.190282+00:00",
+  "total_events": 9987,
   "total_burned": 8203149095,
-  "total_minted": 12254281239,
+  "total_minted": 12254885239,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9987,
+      "event_title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+      "event_url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+      "event_source": "The Guardian Environment",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.33,
+      "confidence": 7,
+      "justification": "Significant national funding cut harms marine protection and climate goals. | The funding cut undermines marine conservation and climate action, harming several SDGs and weakening the UK's 30% protection goal. No compensating benefits are evident, leading to a net negative ethical assessment.",
+      "tx_hash": "3tDQ81zJhvzXQBGt7TyA6DsJJkC4UWwgR9yiwnty1g1aBN7tmNbEGrKt96nwgDV1ntRgrU4JLseQ8yhG3eSiA6xD",
+      "created_at": "2026-11-30T00:09:29.081809+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United Kingdom",
+      "region": "Europe",
+      "administration": "UK-Labour",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"£200 million cut to the Blue Planet Fund reduces UK climate finance, jeopardising marine protection targets for 2030.\", \"affected_sdgs\": [13, 14, 15], \"violated_rights\": [], \"magnitude\": 8, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 9986,
       "event_title": "Frequent co-occurring atmospheric phenomena amplify precipitation extremes",
@@ -230430,8 +230453,8 @@
       },
       {
         "country": "United Kingdom",
-        "count": 4,
-        "total_amount": 1506200
+        "count": 5,
+        "total_amount": 2110200
       },
       {
         "country": "Australia",
@@ -230458,14 +230481,14 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "Europe",
+        "burn_ratio": 0.0,
+        "events": 10
+      },
+      {
         "region": "North America",
         "burn_ratio": 0.0,
         "events": 11
-      },
-      {
-        "region": "Europe",
-        "burn_ratio": 0.0,
-        "events": 9
       },
       {
         "region": "Africa",
@@ -230485,14 +230508,14 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "Europe",
+        "mint_ratio": 1.0,
+        "events": 10
+      },
+      {
         "region": "North America",
         "mint_ratio": 1.0,
         "events": 11
-      },
-      {
-        "region": "Europe",
-        "mint_ratio": 1.0,
-        "events": 9
       },
       {
         "region": "Africa",
@@ -230511,11 +230534,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-11-23",
-        "net_minted": 19171410,
-        "net_burned": 0
-      },
       {
         "date": "2026-11-24",
         "net_minted": 20527300,
@@ -230545,6 +230563,11 @@
         "date": "2026-11-29",
         "net_minted": 3785200,
         "net_burned": 0
+      },
+      {
+        "date": "2026-11-30",
+        "net_minted": 604000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -230561,11 +230584,12 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 1,
-        "negative": 43,
+        "negative": 44,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          9987,
           9986,
           9985,
           9984,
@@ -230738,11 +230762,11 @@
       "niche_pct": 93.5,
       "mainstream_pct": 6.5,
       "total_sources_used": 31,
-      "articles_processed": 45
+      "articles_processed": 46
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 45,
+      "total_events": 46,
       "pct": 2.2
     },
     "active_partners_7d": [],
@@ -230775,10 +230799,11 @@
     "top_sectors_7d": [
       {
         "name": "Finance",
-        "count": 6,
+        "count": 7,
         "burn_count": 1,
-        "mint_count": 5,
+        "mint_count": 6,
         "event_ids": [
+          9987,
           9978,
           9977,
           9964,
@@ -230880,10 +230905,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 44,
+      "total_mint": 45,
       "direct_action": {
-        "count": 43,
-        "pct": 97.7
+        "count": 44,
+        "pct": 97.8
       },
       "editorial_alarm": {
         "count": 0,
@@ -230891,13 +230916,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.3
+        "pct": 2.2
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7695,
+      "total_mint": 7696,
       "direct_action": {
-        "count": 7051,
+        "count": 7052,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -230911,14 +230936,9 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 13,
-      "institutional": 32,
-      "citizen_ratio": 0.289,
+      "institutional": 33,
+      "citizen_ratio": 0.283,
       "daily": [
-        {
-          "date": "2026-11-23",
-          "citizen": 1,
-          "institutional": 5
-        },
         {
           "date": "2026-11-24",
           "citizen": 3,
@@ -230948,6 +230968,11 @@
           "date": "2026-11-29",
           "citizen": 3,
           "institutional": 3
+        },
+        {
+          "date": "2026-11-30",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -230966,6 +230991,7 @@
         9945
       ],
       "event_ids_institutional": [
+        9987,
         9986,
         9982,
         9981,
