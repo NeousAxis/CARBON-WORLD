@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T16:06:43.758802+00:00",
-  "total_events": 9991,
+  "generated_at": "2026-11-30T19:10:57.724620+00:00",
+  "total_events": 9992,
   "total_burned": 8204176295,
-  "total_minted": 12255498439,
+  "total_minted": 12256039439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9992,
+      "event_title": "Americans are mad at utilities, but public-power measures keep failing",
+      "event_url": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
+      "event_source": "Canary Media",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -1.31,
+      "confidence": 7,
+      "justification": "Failure of public‑power measures sustains fossil‑fuel‑dominated utilities, outweighing activist momentum. | While citizen activism boosted climate awareness, the systematic failure of public‑power initiatives sustains reliance on polluting utilities, resulting in a net negative ethical outcome.",
+      "tx_hash": "5yn7if3aNCmFjw3ZSpAr1bcTnLCcRHT57Wh3gY6xHS4vFtpWfAZJQz5zsngGY7m3T54sy4bsP4xu6ZdjqhkZ7ANx",
+      "created_at": "2026-11-30T19:10:52.655499+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Increased climate‑activist mobilization and voter engagement in the midterm elections raised public awareness of clean‑energy issues.\", \"affected_sdgs\": [13, 7, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Public‑power ballot measures were rejected, keeping private utilities—and often fossil‑fuel generation—in place.\", \"affected_sdgs\": [7, 13, 9, 11], \"violated_rights\": [\"UDHR Article 27\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 9991,
       "event_title": "Libyan financing appeal trial: Nicolas Sarkozy sentenced to five years in prison, will appeal to cassation",
@@ -230540,8 +230563,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 8,
-        "total_amount": 3177980
+        "count": 9,
+        "total_amount": 3718980
       },
       {
         "country": "United Kingdom",
@@ -230583,6 +230606,11 @@
         "events": 12
       },
       {
+        "region": "North America",
+        "burn_ratio": 0.0,
+        "events": 10
+      },
+      {
         "region": "Oceania",
         "burn_ratio": 0.0,
         "events": 3
@@ -230591,11 +230619,6 @@
         "region": "Asia",
         "burn_ratio": 0.0,
         "events": 4
-      },
-      {
-        "region": "North America",
-        "burn_ratio": 0.0,
-        "events": 9
       },
       {
         "region": "Africa",
@@ -230605,6 +230628,11 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "North America",
+        "mint_ratio": 1.0,
+        "events": 10
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 3
@@ -230615,19 +230643,14 @@
         "events": 4
       },
       {
-        "region": "North America",
-        "mint_ratio": 1.0,
-        "events": 9
-      },
-      {
         "region": "Africa",
         "mint_ratio": 1.0,
         "events": 3
       },
       {
-        "region": "MENA",
-        "mint_ratio": 1.0,
-        "events": 3
+        "region": "Europe",
+        "mint_ratio": 0.917,
+        "events": 12
       }
     ],
     "supply_trend_7d": [
@@ -230663,7 +230686,7 @@
       },
       {
         "date": "2026-11-30",
-        "net_minted": 1217200,
+        "net_minted": 1758200,
         "net_burned": 1027200
       }
     ],
@@ -230687,6 +230710,7 @@
           9978
         ],
         "event_ids_negative": [
+          9992,
           9990,
           9989,
           9988,
@@ -230728,8 +230752,7 @@
           9950,
           9949,
           9948,
-          9947,
-          9946
+          9947
         ]
       },
       "UDHR": {
@@ -230739,6 +230762,7 @@
           9991
         ],
         "event_ids_negative": [
+          9992,
           9990,
           9989,
           9988,
@@ -230774,8 +230798,7 @@
           9950,
           9949,
           9948,
-          9947,
-          9946
+          9947
         ]
       },
       "ILO": {
@@ -230827,7 +230850,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 20,
+        "negative": 19,
         "event_ids_positive": [
           9978
         ],
@@ -230850,8 +230873,7 @@
           9954,
           9952,
           9951,
-          9949,
-          9946
+          9949
         ]
       }
     },
@@ -230870,14 +230892,13 @@
     "top_institutions_7d": [
       {
         "name": "COP",
-        "count": 4,
+        "count": 3,
         "burn_count": 0,
-        "mint_count": 4,
+        "mint_count": 3,
         "event_ids": [
           9962,
           9956,
-          9952,
-          9946
+          9952
         ]
       },
       {
@@ -231034,9 +231055,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7699,
+      "total_mint": 7700,
       "direct_action": {
-        "count": 7055,
+        "count": 7056,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231049,9 +231070,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 12,
-      "institutional": 34,
-      "citizen_ratio": 0.261,
+      "citizen": 13,
+      "institutional": 33,
+      "citizen_ratio": 0.283,
       "daily": [
         {
           "date": "2026-11-24",
@@ -231085,11 +231106,12 @@
         },
         {
           "date": "2026-11-30",
-          "citizen": 0,
+          "citizen": 1,
           "institutional": 5
         }
       ],
       "event_ids_citizen": [
+        9992,
         9985,
         9984,
         9983,
@@ -231136,8 +231158,7 @@
         9951,
         9950,
         9949,
-        9947,
-        9946
+        9947
       ]
     }
   }
