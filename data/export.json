@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-11-30T23:09:45.543579+00:00",
-  "total_events": 9994,
+  "generated_at": "2026-12-01T00:10:58.329791+00:00",
+  "total_events": 9995,
   "total_burned": 8204176295,
-  "total_minted": 12257361639,
+  "total_minted": 12257414839,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9995,
+      "event_title": "Smoke from burning worsens air quality in Amazonas, which keeps classes suspended",
+      "event_url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/fumaca-de-queimadas-piora-qualidade-do-ar-no-amazonas-que-mantem-aulas-suspensas.shtml",
+      "event_source": "Folha Ambiente (BR)",
+      "decision": "MINT",
+      "amount_crbn": 53200,
+      "final_score": -1.4,
+      "confidence": 6,
+      "justification": "The educational disruption outweighs health protection, leading to a negative net impact. | While the government's precaution safeguards health amid severe air pollution, the indefinite school closures cause substantial educational loss and violate children's right to education, resulting in a net negative ethical balance.",
+      "tx_hash": "6Wuyv2SvuGTAM3Cvc6Sd5xkFA6yk5niEsLKi8ibnyDNpogZ5aoxZY8BGdtTwxTNi6wSsYkSVHzGV8FB7668Yyit",
+      "created_at": "2026-12-01T00:10:54.367403+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Brazil",
+      "region": "Latin America",
+      "administration": "Brazil-PT",
+      "positive_aspects_json": "[{\"description\": \"Suspension of classes protects children from hazardous air pollution\", \"affected_sdgs\": [3, 13], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Suspension disrupts the right to education for over 400,000 children\", \"affected_sdgs\": [4], \"violated_rights\": [\"UDHR Article 26\", \"CRC Article 28\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 532000
+    },
     {
       "id": 9994,
       "event_title": "In Iran, a blogger sentenced to death for sharing a missile impact photo",
@@ -230623,14 +230646,14 @@
         "total_amount": 595100
       },
       {
+        "country": "Brazil",
+        "count": 1,
+        "total_amount": 53200
+      },
+      {
         "country": "Iran",
         "count": 1,
         "total_amount": 667000
-      },
-      {
-        "country": "New Zealand",
-        "count": 1,
-        "total_amount": 2890
       }
     ],
     "top_countries_burn": [
@@ -230701,11 +230724,6 @@
     ],
     "supply_trend_7d": [
       {
-        "date": "2026-11-24",
-        "net_minted": 20527300,
-        "net_burned": 0
-      },
-      {
         "date": "2026-11-25",
         "net_minted": 316900,
         "net_burned": 0
@@ -230734,6 +230752,11 @@
         "date": "2026-11-30",
         "net_minted": 3080400,
         "net_burned": 1027200
+      },
+      {
+        "date": "2026-12-01",
+        "net_minted": 53200,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -230750,12 +230773,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 44,
+        "negative": 45,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          9995,
           9994,
           9993,
           9992,
@@ -230804,11 +230828,12 @@
       },
       "UDHR": {
         "positive": 1,
-        "negative": 38,
+        "negative": 39,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          9995,
           9994,
           9993,
           9992,
@@ -230861,9 +230886,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 9,
+        "negative": 10,
         "event_ids_positive": [],
         "event_ids_negative": [
+          9995,
           9988,
           9984,
           9983,
@@ -230927,14 +230953,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.2,
-      "mainstream_pct": 2.8,
-      "total_sources_used": 36,
-      "articles_processed": 47
+      "niche_pct": 97.3,
+      "mainstream_pct": 2.7,
+      "total_sources_used": 37,
+      "articles_processed": 48
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 47,
+      "total_events": 48,
       "pct": 2.1
     },
     "active_partners_7d": [],
@@ -231091,9 +231117,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 45,
+      "total_mint": 46,
       "direct_action": {
-        "count": 44,
+        "count": 45,
         "pct": 97.8
       },
       "editorial_alarm": {
@@ -231106,9 +231132,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7702,
+      "total_mint": 7703,
       "direct_action": {
-        "count": 7058,
+        "count": 7059,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231122,14 +231148,9 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 13,
-      "institutional": 34,
-      "citizen_ratio": 0.277,
+      "institutional": 35,
+      "citizen_ratio": 0.271,
       "daily": [
-        {
-          "date": "2026-11-24",
-          "citizen": 3,
-          "institutional": 7
-        },
         {
           "date": "2026-11-25",
           "citizen": 1,
@@ -231159,6 +231180,11 @@
           "date": "2026-11-30",
           "citizen": 1,
           "institutional": 7
+        },
+        {
+          "date": "2026-12-01",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -231177,6 +231203,7 @@
         9948
       ],
       "event_ids_institutional": [
+        9995,
         9994,
         9993,
         9991,
