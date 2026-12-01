@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-01T00:10:58.329791+00:00",
-  "total_events": 9995,
+  "generated_at": "2026-12-01T01:09:07.357481+00:00",
+  "total_events": 9996,
   "total_burned": 8204176295,
-  "total_minted": 12257414839,
+  "total_minted": 12257797339,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9996,
+      "event_title": "South Africa's shack dwellers face down dystopian surveillance",
+      "event_url": "https://wagingnonviolence.org/2026/11/surveillance-of-south-african-shack-dwellers/",
+      "event_source": "Waging Nonviolence",
+      "decision": "MINT",
+      "amount_crbn": 382500,
+      "final_score": -2.47,
+      "confidence": 4,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] State surveillance of vulnerable communities causes significant rights harms that outweigh modest local empowerment. | While grassroots self‑governance offers a modest positive shift for participation and equity, the state's expansive surveillance imposes serious human‑rights harms that outweigh the benefits, leading to a net negative ethical assessment.",
+      "tx_hash": "4LVYTavz2Ji6pWdQpFoz1zToTwEh5om6L78P1qs35e3fejG3dDfaWJZRdjeTPFEFg2qzFnQYRsT6JS74gLSFTULY",
+      "created_at": "2026-12-01T01:09:03.501031+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "South Africa",
+      "region": "Africa",
+      "administration": "South Africa-ANC",
+      "positive_aspects_json": "[{\"description\": \"Community-led radical self-governance in shack settlements enhances participation, safety and local resilience.\", \"affected_sdgs\": [1, 10, 11, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"State and corporate surveillance of shack dwellers infringes privacy and civil liberties, deepening inequality.\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 12\", \"UDHR Article 19\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 352000
+    },
     {
       "id": 9995,
       "event_title": "Smoke from burning worsens air quality in Amazonas, which keeps classes suspended",
@@ -230641,6 +230664,11 @@
         "total_amount": 2110200
       },
       {
+        "country": "South Africa",
+        "count": 2,
+        "total_amount": 436600
+      },
+      {
         "country": "Australia",
         "count": 2,
         "total_amount": 595100
@@ -230649,11 +230677,6 @@
         "country": "Brazil",
         "count": 1,
         "total_amount": 53200
-      },
-      {
-        "country": "Iran",
-        "count": 1,
-        "total_amount": 667000
       }
     ],
     "top_countries_burn": [
@@ -230675,6 +230698,11 @@
         "events": 12
       },
       {
+        "region": "Africa",
+        "burn_ratio": 0.0,
+        "events": 4
+      },
+      {
         "region": "MENA",
         "burn_ratio": 0.0,
         "events": 3
@@ -230686,17 +230714,17 @@
       },
       {
         "region": "Oceania",
-        "burn_ratio": 0.0,
-        "events": 3
-      },
-      {
-        "region": "Asia",
         "burn_ratio": 0.0,
         "events": 3
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Africa",
+        "mint_ratio": 1.0,
+        "events": 4
+      },
+      {
         "region": "MENA",
         "mint_ratio": 1.0,
         "events": 3
@@ -230713,11 +230741,6 @@
       },
       {
         "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 3
-      },
-      {
-        "region": "Africa",
         "mint_ratio": 1.0,
         "events": 3
       }
@@ -230755,7 +230778,7 @@
       },
       {
         "date": "2026-12-01",
-        "net_minted": 53200,
+        "net_minted": 435700,
         "net_burned": 0
       }
     ],
@@ -230773,12 +230796,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 45,
+        "negative": 46,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          9996,
           9995,
           9994,
           9993,
@@ -230828,11 +230852,12 @@
       },
       "UDHR": {
         "positive": 1,
-        "negative": 39,
+        "negative": 40,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          9996,
           9995,
           9994,
           9993,
@@ -230953,15 +230978,15 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.3,
-      "mainstream_pct": 2.7,
-      "total_sources_used": 37,
-      "articles_processed": 48
+      "niche_pct": 97.4,
+      "mainstream_pct": 2.6,
+      "total_sources_used": 38,
+      "articles_processed": 49
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 48,
-      "pct": 2.1
+      "total_events": 49,
+      "pct": 2.0
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -231117,10 +231142,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 46,
+      "total_mint": 47,
       "direct_action": {
-        "count": 45,
-        "pct": 97.8
+        "count": 46,
+        "pct": 97.9
       },
       "editorial_alarm": {
         "count": 0,
@@ -231128,13 +231153,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.2
+        "pct": 2.1
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7703,
+      "total_mint": 7704,
       "direct_action": {
-        "count": 7059,
+        "count": 7060,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231147,9 +231172,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 13,
+      "citizen": 14,
       "institutional": 35,
-      "citizen_ratio": 0.271,
+      "citizen_ratio": 0.286,
       "daily": [
         {
           "date": "2026-11-25",
@@ -231183,11 +231208,12 @@
         },
         {
           "date": "2026-12-01",
-          "citizen": 0,
+          "citizen": 1,
           "institutional": 1
         }
       ],
       "event_ids_citizen": [
+        9996,
         9992,
         9985,
         9984,
