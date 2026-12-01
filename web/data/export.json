@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-01T08:08:59.210220+00:00",
-  "total_events": 9999,
+  "generated_at": "2026-12-01T16:17:29.631886+00:00",
+  "total_events": 10000,
   "total_burned": 8204176295,
-  "total_minted": 12260076339,
+  "total_minted": 12260247439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10000,
+      "event_title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+      "event_url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+      "event_source": "STAT News (medicine)",
+      "decision": "MINT",
+      "amount_crbn": 171100,
+      "final_score": -0.67,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Appointment risks undermining evidence‑based health regulation. | While the appointment could bring positive governance changes, the high risk of undermining evidence‑based health policy outweighs the potential benefits, leading to a net negative ethical assessment.",
+      "tx_hash": "57dzFsCoLYQGRz4bvGmhqPdoYvZwyhWFmqunHNzReW8oXJdB8h8Scr6gusWjquva9eF6C4SBiukdmYwWUSjEZd66",
+      "created_at": "2026-12-01T16:17:26.316298+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Potential for refreshed FDA governance that could improve regulatory responsiveness and public health protection.\", \"affected_sdgs\": [3, 9, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Risk that new leadership aligned with anti‑science positions could weaken evidence‑based regulation, harming the right to health.\", \"affected_sdgs\": [3], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 9999,
       "event_title": "Why current global tax talks could fund a greener, fairer future",
@@ -230724,13 +230747,13 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 10,
-        "total_amount": 4248180
+        "count": 11,
+        "total_amount": 4419280
       },
       {
         "country": "United Kingdom",
-        "count": 4,
-        "total_amount": 1569200
+        "count": 3,
+        "total_amount": 1219200
       },
       {
         "country": "Indonesia",
@@ -230763,13 +230786,13 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.091,
-        "events": 11
+        "burn_ratio": 0.1,
+        "events": 10
       },
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 11
+        "events": 12
       },
       {
         "region": "Asia",
@@ -230791,7 +230814,7 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 11
+        "events": 12
       },
       {
         "region": "Asia",
@@ -230847,30 +230870,31 @@
       },
       {
         "date": "2026-12-01",
-        "net_minted": 2714700,
+        "net_minted": 2885800,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 9991,
-      "event_title": "Libyan financing appeal trial: Nicolas Sarkozy sentenced to five years in prison, will appeal to cassation",
-      "decision": "BURN",
-      "amount_crbn": 1027200,
-      "final_score": 6.42,
-      "confidence": 8,
-      "country": "France",
-      "region": "Europe",
-      "created_at": "2026-11-30T16:06:40.621245+00:00"
+      "id": 9994,
+      "event_title": "In Iran, a blogger sentenced to death for sharing a missile impact photo",
+      "decision": "MINT",
+      "amount_crbn": 667000,
+      "final_score": -5.04,
+      "confidence": 7,
+      "country": "Iran",
+      "region": "MENA",
+      "created_at": "2026-11-30T23:09:42.500538+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 45,
+        "negative": 43,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10000,
           9999,
           9998,
           9997,
@@ -230912,19 +230936,17 @@
           9958,
           9957,
           9956,
-          9955,
-          9954,
-          9953,
-          9952
+          9955
         ]
       },
       "UDHR": {
         "positive": 1,
-        "negative": 40,
+        "negative": 38,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          10000,
           9999,
           9998,
           9997,
@@ -230961,10 +230983,7 @@
           9958,
           9957,
           9956,
-          9955,
-          9954,
-          9953,
-          9952
+          9955
         ]
       },
       "ILO": {
@@ -230978,7 +230997,7 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 11,
+        "negative": 10,
         "event_ids_positive": [],
         "event_ids_negative": [
           9997,
@@ -230990,8 +231009,7 @@
           9965,
           9959,
           9958,
-          9957,
-          9953
+          9957
         ]
       },
       "UNDRIP": {
@@ -231016,7 +231034,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 19,
+        "negative": 17,
         "event_ids_positive": [
           9978
         ],
@@ -231037,44 +231055,31 @@
           9966,
           9962,
           9956,
-          9955,
-          9954,
-          9952
+          9955
         ]
       }
     },
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 37,
-      "articles_processed": 48
+      "total_sources_used": 36,
+      "articles_processed": 46
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 48,
-      "pct": 2.1
+      "total_events": 46,
+      "pct": 2.2
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "COP",
-        "count": 3,
-        "burn_count": 0,
-        "mint_count": 3,
-        "event_ids": [
-          9962,
-          9956,
-          9952
-        ]
-      },
-      {
-        "name": "EU",
         "count": 2,
         "burn_count": 0,
         "mint_count": 2,
         "event_ids": [
-          9967,
-          9954
+          9962,
+          9956
         ]
       },
       {
@@ -231085,14 +231090,23 @@
         "event_ids": [
           9988
         ]
+      },
+      {
+        "name": "EU",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9967
+        ]
       }
     ],
     "top_sectors_7d": [
       {
         "name": "Finance",
-        "count": 9,
+        "count": 7,
         "burn_count": 1,
-        "mint_count": 8,
+        "mint_count": 6,
         "event_ids": [
           9999,
           9988,
@@ -231100,9 +231114,7 @@
           9978,
           9977,
           9964,
-          9956,
-          9954,
-          9952
+          9956
         ]
       },
       {
@@ -231128,6 +231140,16 @@
           9971,
           9965,
           9960
+        ]
+      },
+      {
+        "name": "Pharma",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10000,
+          9981
         ]
       },
       {
@@ -231167,15 +231189,6 @@
         "event_ids": [
           9989
         ]
-      },
-      {
-        "name": "Pharma",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9981
-        ]
       }
     ],
     "burn_composition_7d": {
@@ -231209,10 +231222,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 46,
+      "total_mint": 44,
       "direct_action": {
-        "count": 45,
-        "pct": 97.8
+        "count": 43,
+        "pct": 97.7
       },
       "editorial_alarm": {
         "count": 0,
@@ -231220,13 +231233,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.2
+        "pct": 2.3
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7707,
+      "total_mint": 7708,
       "direct_action": {
-        "count": 7063,
+        "count": 7064,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231240,8 +231253,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 14,
-      "institutional": 34,
-      "citizen_ratio": 0.292,
+      "institutional": 32,
+      "citizen_ratio": 0.304,
       "daily": [
         {
           "date": "2026-11-25",
@@ -231276,7 +231289,7 @@
         {
           "date": "2026-12-01",
           "citizen": 2,
-          "institutional": 3
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -231296,6 +231309,7 @@
         9956
       ],
       "event_ids_institutional": [
+        10000,
         9998,
         9997,
         9995,
@@ -231326,10 +231340,7 @@
         9962,
         9960,
         9959,
-        9955,
-        9954,
-        9953,
-        9952
+        9955
       ]
     }
   }
