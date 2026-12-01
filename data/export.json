@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-01T03:08:07.069264+00:00",
-  "total_events": 9997,
+  "generated_at": "2026-12-01T06:07:35.394278+00:00",
+  "total_events": 9998,
   "total_burned": 8204176295,
-  "total_minted": 12258464339,
+  "total_minted": 12258942339,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9998,
+      "event_title": "Intelligence Committee excluded from Jensen Huang's Congress grilling",
+      "event_url": "https://www.abc.net.au/news/2026-12-01/nvidia-jensen-huang-committee-hearing-latest/107447468",
+      "event_source": "ABC News Australia",
+      "decision": "MINT",
+      "amount_crbn": 478000,
+      "final_score": -1.96,
+      "confidence": 7,
+      "justification": "Excluding oversight committee reduces transparency and accountability, posing security risk. | The exclusion undermines accountability and may allow security risks to go unchecked, outweighing any procedural convenience. Overall the action is ethically negative.",
+      "tx_hash": "29eE97gEzegdUqfrQKTXcruAVq1HmTTpwbA8AjvLQsjWGtJNPLWGskKt46R9WBRbU4YFScjbraEZ2duWDbBhPEGR",
+      "created_at": "2026-12-01T06:07:32.121113+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Excluding the House Intelligence Committee from the Nvidia CEO hearing reduces governmental oversight and transparency, increasing potential national security risk.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 9997,
       "event_title": "Anticipating Forest and Land Fires, Pushing Government to Strengthen Mitigation",
@@ -230679,12 +230702,12 @@
       {
         "country": "United States",
         "count": 10,
-        "total_amount": 4374180
+        "total_amount": 4248180
       },
       {
         "country": "United Kingdom",
-        "count": 5,
-        "total_amount": 2110200
+        "count": 4,
+        "total_amount": 1569200
       },
       {
         "country": "Indonesia",
@@ -230717,8 +230740,13 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.083,
-        "events": 12
+        "burn_ratio": 0.091,
+        "events": 11
+      },
+      {
+        "region": "North America",
+        "burn_ratio": 0.0,
+        "events": 11
       },
       {
         "region": "Asia",
@@ -230734,15 +230762,15 @@
         "region": "MENA",
         "burn_ratio": 0.0,
         "events": 3
-      },
-      {
-        "region": "North America",
-        "burn_ratio": 0.0,
-        "events": 11
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "North America",
+        "mint_ratio": 1.0,
+        "events": 11
+      },
+      {
         "region": "Asia",
         "mint_ratio": 1.0,
         "events": 4
@@ -230756,11 +230784,6 @@
         "region": "MENA",
         "mint_ratio": 1.0,
         "events": 3
-      },
-      {
-        "region": "North America",
-        "mint_ratio": 1.0,
-        "events": 11
       },
       {
         "region": "Oceania",
@@ -230801,7 +230824,7 @@
       },
       {
         "date": "2026-12-01",
-        "net_minted": 1102700,
+        "net_minted": 1580700,
         "net_burned": 0
       }
     ],
@@ -230819,12 +230842,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 47,
+        "negative": 46,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          9998,
           9997,
           9996,
           9995,
@@ -230869,18 +230893,17 @@
           9953,
           9952,
           9951,
-          9950,
-          9949,
-          9948
+          9950
         ]
       },
       "UDHR": {
         "positive": 1,
-        "negative": 41,
+        "negative": 40,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          9998,
           9997,
           9996,
           9995,
@@ -230919,19 +230942,16 @@
           9954,
           9953,
           9952,
-          9950,
-          9949,
-          9948
+          9950
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 3,
+        "negative": 2,
         "event_ids_positive": [],
         "event_ids_negative": [
           9967,
-          9964,
-          9948
+          9964
         ]
       },
       "CRC": {
@@ -230975,7 +230995,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 21,
+        "negative": 20,
         "event_ids_positive": [
           9978
         ],
@@ -230999,20 +231019,19 @@
           9955,
           9954,
           9952,
-          9951,
-          9949
+          9951
         ]
       }
     },
     "source_diversity_7d": {
       "niche_pct": 97.4,
       "mainstream_pct": 2.6,
-      "total_sources_used": 39,
-      "articles_processed": 50
+      "total_sources_used": 38,
+      "articles_processed": 49
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 50,
+      "total_events": 49,
       "pct": 2.0
     },
     "active_partners_7d": [],
@@ -231169,9 +231188,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 48,
+      "total_mint": 47,
       "direct_action": {
-        "count": 47,
+        "count": 46,
         "pct": 97.9
       },
       "editorial_alarm": {
@@ -231184,9 +231203,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7705,
+      "total_mint": 7706,
       "direct_action": {
-        "count": 7061,
+        "count": 7062,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231199,9 +231218,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 14,
+      "citizen": 13,
       "institutional": 36,
-      "citizen_ratio": 0.28,
+      "citizen_ratio": 0.265,
       "daily": [
         {
           "date": "2026-11-25",
@@ -231236,7 +231255,7 @@
         {
           "date": "2026-12-01",
           "citizen": 1,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -231252,10 +231271,10 @@
         9961,
         9958,
         9957,
-        9956,
-        9948
+        9956
       ],
       "event_ids_institutional": [
+        9998,
         9997,
         9995,
         9994,
@@ -231290,8 +231309,7 @@
         9953,
         9952,
         9951,
-        9950,
-        9949
+        9950
       ]
     }
   }
