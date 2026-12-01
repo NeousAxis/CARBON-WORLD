@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-01T16:17:29.631886+00:00",
-  "total_events": 10000,
+  "generated_at": "2026-12-01T20:06:19.589420+00:00",
+  "total_events": 10001,
   "total_burned": 8204176295,
-  "total_minted": 12260247439,
+  "total_minted": 12260293439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10001,
+      "event_title": "Orca monitoring in Cádiz finds new calves and human-caused injuries",
+      "event_url": "https://efeverde.com/seguimiento-orcas-cadiz/",
+      "event_source": "Efeverde (Spain eco)",
+      "decision": "MINT",
+      "amount_crbn": 46000,
+      "final_score": 0.79,
+      "confidence": 8,
+      "justification": "Ongoing human injuries outweigh the modest calf births, leading to a net negative impact. | The monitoring report highlights a hopeful sign of calf births but also reveals persistent human threats to the species, resulting in a net negative ethical balance.",
+      "tx_hash": "2sTmoAjtQoLN5hfDBrxzrktK36DvvH21zbnhuRXRnPNXpf9MBacrtxoFbEfxa266cmpuVfmZAtmSqi9yYrGR3kqr",
+      "created_at": "2026-12-01T20:06:16.405406+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Spain",
+      "region": "Europe",
+      "administration": "Spain-PSOE",
+      "positive_aspects_json": "[{\"description\": \"Discovery of three new Iberian orca calves indicating reproductive success\", \"affected_sdgs\": [14], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Detection of recent human-caused injuries in three orcas, showing ongoing harmful interactions\", \"affected_sdgs\": [14], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 46000
+    },
     {
       "id": 10000,
       "event_title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
@@ -230747,13 +230770,18 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 11,
-        "total_amount": 4419280
+        "count": 10,
+        "total_amount": 3815280
       },
       {
         "country": "United Kingdom",
         "count": 3,
         "total_amount": 1219200
+      },
+      {
+        "country": "Spain",
+        "count": 2,
+        "total_amount": 81200
       },
       {
         "country": "Indonesia",
@@ -230764,11 +230792,6 @@
         "country": "South Africa",
         "count": 2,
         "total_amount": 436600
-      },
-      {
-        "country": "Australia",
-        "count": 2,
-        "total_amount": 595100
       }
     ],
     "top_countries_burn": [
@@ -230786,13 +230809,13 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.1,
-        "events": 10
+        "burn_ratio": 0.091,
+        "events": 11
       },
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 12
+        "events": 11
       },
       {
         "region": "Asia",
@@ -230814,7 +230837,7 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 12
+        "events": 11
       },
       {
         "region": "Asia",
@@ -230870,7 +230893,7 @@
       },
       {
         "date": "2026-12-01",
-        "net_minted": 2885800,
+        "net_minted": 2931800,
         "net_burned": 0
       }
     ],
@@ -230894,6 +230917,7 @@
           9978
         ],
         "event_ids_negative": [
+          10001,
           10000,
           9999,
           9998,
@@ -230935,13 +230959,12 @@
           9959,
           9958,
           9957,
-          9956,
-          9955
+          9956
         ]
       },
       "UDHR": {
         "positive": 1,
-        "negative": 38,
+        "negative": 37,
         "event_ids_positive": [
           9991
         ],
@@ -230982,8 +231005,7 @@
           9959,
           9958,
           9957,
-          9956,
-          9955
+          9956
         ]
       },
       "ILO": {
@@ -231023,11 +231045,12 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 2,
+        "negative": 3,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10001,
           9985,
           9972
         ]
@@ -231039,6 +231062,7 @@
           9978
         ],
         "event_ids_negative": [
+          10001,
           9997,
           9993,
           9989,
@@ -231054,8 +231078,7 @@
           9967,
           9966,
           9962,
-          9956,
-          9955
+          9956
         ]
       }
     },
@@ -231163,16 +231186,6 @@
         ]
       },
       {
-        "name": "Construction",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
-        "event_ids": [
-          9989,
-          9955
-        ]
-      },
-      {
         "name": "Forestry",
         "count": 1,
         "burn_count": 0,
@@ -231183,6 +231196,15 @@
       },
       {
         "name": "Tech",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9989
+        ]
+      },
+      {
+        "name": "Construction",
         "count": 1,
         "burn_count": 0,
         "mint_count": 1,
@@ -231237,9 +231259,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7708,
+      "total_mint": 7709,
       "direct_action": {
-        "count": 7064,
+        "count": 7065,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231289,7 +231311,7 @@
         {
           "date": "2026-12-01",
           "citizen": 2,
-          "institutional": 4
+          "institutional": 5
         }
       ],
       "event_ids_citizen": [
@@ -231309,6 +231331,7 @@
         9956
       ],
       "event_ids_institutional": [
+        10001,
         10000,
         9998,
         9997,
@@ -231339,8 +231362,7 @@
         9963,
         9962,
         9960,
-        9959,
-        9955
+        9959
       ]
     }
   }
