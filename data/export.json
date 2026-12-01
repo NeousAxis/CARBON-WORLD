@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-01T06:07:35.394278+00:00",
-  "total_events": 9998,
+  "generated_at": "2026-12-01T08:08:59.210220+00:00",
+  "total_events": 9999,
   "total_burned": 8204176295,
-  "total_minted": 12258942339,
+  "total_minted": 12260076339,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 9999,
+      "event_title": "Why current global tax talks could fund a greener, fairer future",
+      "event_url": "https://www.greenpeace.org.uk/news/why-current-global-tax-talks-could-fund-a-greener-fairer-future/",
+      "event_source": "Greenpeace UK",
+      "decision": "MINT",
+      "amount_crbn": 1134000,
+      "final_score": 2.29,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Non‑binding tax negotiations risk delaying needed climate finance, enabling harm rather than protecting rights. | While the talks could unlock significant climate finance and enhance global cooperation, the lack of concrete commitments and possible delays in action introduce notable risks, leading to a modest net negative assessment.",
+      "tx_hash": "31EvkGJEf58Pos8Z35iXE8m8uvXkgbS9EZKKc5fnk8DaDgUJptHaf7uETsAYVD2zHcmrZoUmW3ffspcUhVRbV3Ki",
+      "created_at": "2026-12-01T08:08:55.868164+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"International negotiations on a Global Tax Treaty aim to generate new climate finance and promote fiscal fairness.\", \"affected_sdgs\": [13, 10, 17, 1], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The process fosters multilateral cooperation among governments, strengthening global partnerships for sustainable development.\", \"affected_sdgs\": [17, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Negotiations may delay immediate climate action and risk producing a weak treaty that provides insufficient funding.\", \"affected_sdgs\": [13, 1], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
     {
       "id": 9998,
       "event_title": "Intelligence Committee excluded from Jensen Huang's Congress grilling",
@@ -230756,7 +230779,7 @@
       {
         "region": "Africa",
         "burn_ratio": 0.0,
-        "events": 4
+        "events": 3
       },
       {
         "region": "MENA",
@@ -230778,7 +230801,7 @@
       {
         "region": "Africa",
         "mint_ratio": 1.0,
-        "events": 4
+        "events": 3
       },
       {
         "region": "MENA",
@@ -230824,7 +230847,7 @@
       },
       {
         "date": "2026-12-01",
-        "net_minted": 1580700,
+        "net_minted": 2714700,
         "net_burned": 0
       }
     ],
@@ -230842,12 +230865,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 46,
+        "negative": 45,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          9999,
           9998,
           9997,
           9996,
@@ -230891,9 +230915,7 @@
           9955,
           9954,
           9953,
-          9952,
-          9951,
-          9950
+          9952
         ]
       },
       "UDHR": {
@@ -230903,6 +230925,7 @@
           9991
         ],
         "event_ids_negative": [
+          9999,
           9998,
           9997,
           9996,
@@ -230941,8 +230964,7 @@
           9955,
           9954,
           9953,
-          9952,
-          9950
+          9952
         ]
       },
       "ILO": {
@@ -230983,19 +231005,18 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 3,
+        "negative": 2,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
           9985,
-          9972,
-          9951
+          9972
         ]
       },
       "PB": {
         "positive": 1,
-        "negative": 20,
+        "negative": 19,
         "event_ids_positive": [
           9978
         ],
@@ -231018,21 +231039,20 @@
           9956,
           9955,
           9954,
-          9952,
-          9951
+          9952
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 97.4,
-      "mainstream_pct": 2.6,
-      "total_sources_used": 38,
-      "articles_processed": 49
+      "niche_pct": 100.0,
+      "mainstream_pct": 0.0,
+      "total_sources_used": 37,
+      "articles_processed": 48
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 49,
-      "pct": 2.0
+      "total_events": 48,
+      "pct": 2.1
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -231070,10 +231090,11 @@
     "top_sectors_7d": [
       {
         "name": "Finance",
-        "count": 8,
+        "count": 9,
         "burn_count": 1,
-        "mint_count": 7,
+        "mint_count": 8,
         "event_ids": [
+          9999,
           9988,
           9987,
           9978,
@@ -231188,10 +231209,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 47,
+      "total_mint": 46,
       "direct_action": {
-        "count": 46,
-        "pct": 97.9
+        "count": 45,
+        "pct": 97.8
       },
       "editorial_alarm": {
         "count": 0,
@@ -231199,13 +231220,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.1
+        "pct": 2.2
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7706,
+      "total_mint": 7707,
       "direct_action": {
-        "count": 7062,
+        "count": 7063,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231218,9 +231239,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 13,
-      "institutional": 36,
-      "citizen_ratio": 0.265,
+      "citizen": 14,
+      "institutional": 34,
+      "citizen_ratio": 0.292,
       "daily": [
         {
           "date": "2026-11-25",
@@ -231254,11 +231275,12 @@
         },
         {
           "date": "2026-12-01",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 3
         }
       ],
       "event_ids_citizen": [
+        9999,
         9996,
         9992,
         9985,
@@ -231307,9 +231329,7 @@
         9955,
         9954,
         9953,
-        9952,
-        9951,
-        9950
+        9952
       ]
     }
   }
