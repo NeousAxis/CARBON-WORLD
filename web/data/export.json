@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-02T14:09:34.157105+00:00",
-  "total_events": 10004,
+  "generated_at": "2026-12-02T20:08:25.911883+00:00",
+  "total_events": 10005,
   "total_burned": 8204176295,
-  "total_minted": 12266949439,
+  "total_minted": 12266954849,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10005,
+      "event_title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
+      "event_url": "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
+      "event_source": "The Intercept",
+      "decision": "MINT",
+      "amount_crbn": 5410,
+      "final_score": -2.8,
+      "confidence": 7,
+      "justification": "Upgrade plan poses greater harm than benefit, leading to a MINT decision. | The planned upgrade primarily expands military capability with significant risks to human rights, indigenous peoples, and the environment, outweighing modest local economic benefits.",
+      "tx_hash": "3BFe23s9anJf1BUFJ9ykq4HyfXBmxZPCSnxaAgKwdsEKn26wLhYgZ2CgKKNCy5bprQ3By8vueFdpuhZYqrYymXSj",
+      "created_at": "2026-12-02T20:08:21.182748+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Construction work for the base upgrade may create local jobs and improve infrastructure.\", \"affected_sdgs\": [1, 8, 9], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Upgrade of the Ecuador air base expands U.S. military capacity, increasing risk of human‑rights violations, indigenous displacement, and environmental damage.\", \"affected_sdgs\": [11, 13, 15, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"UNDRIP Article 7\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"UNDRIP\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10004,
       "event_title": "EU abandons winter gas storage rules in energy security overhaul",
@@ -230839,8 +230862,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 11,
-        "total_amount": 4419280
+        "count": 12,
+        "total_amount": 4424690
       },
       {
         "country": "South Africa",
@@ -230884,7 +230907,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 11
+        "events": 12
       },
       {
         "region": "Africa",
@@ -230901,7 +230924,7 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 11
+        "events": 12
       },
       {
         "region": "Africa",
@@ -230952,7 +230975,7 @@
       },
       {
         "date": "2026-12-02",
-        "net_minted": 6656000,
+        "net_minted": 6661410,
         "net_burned": 0
       }
     ],
@@ -230970,12 +230993,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 41,
+        "negative": 42,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10005,
           10004,
           10003,
           10002,
@@ -231021,11 +231045,12 @@
       },
       "UDHR": {
         "positive": 1,
-        "negative": 33,
+        "negative": 34,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          10005,
           10003,
           10000,
           9999,
@@ -231086,9 +231111,10 @@
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 2,
+        "negative": 3,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10005,
           10003,
           9984
         ]
@@ -231107,11 +231133,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 18,
+        "negative": 19,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10005,
           10004,
           10002,
           10001,
@@ -231137,12 +231164,12 @@
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
       "total_sources_used": 35,
-      "articles_processed": 44
+      "articles_processed": 45
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 44,
-      "pct": 2.3
+      "total_events": 45,
+      "pct": 2.2
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -231207,6 +231234,16 @@
         ]
       },
       {
+        "name": "Defense",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10005,
+          9994
+        ]
+      },
+      {
         "name": "Pharma",
         "count": 2,
         "burn_count": 0,
@@ -231242,15 +231279,6 @@
         "mint_count": 1,
         "event_ids": [
           9997
-        ]
-      },
-      {
-        "name": "Defense",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9994
         ]
       },
       {
@@ -231294,10 +231322,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 42,
+      "total_mint": 43,
       "direct_action": {
-        "count": 41,
-        "pct": 97.6
+        "count": 42,
+        "pct": 97.7
       },
       "editorial_alarm": {
         "count": 0,
@@ -231305,14 +231333,14 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.4
+        "pct": 2.3
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7712,
+      "total_mint": 7713,
       "direct_action": {
-        "count": 7068,
-        "pct": 91.6
+        "count": 7069,
+        "pct": 91.7
       },
       "editorial_alarm": {
         "count": 542,
@@ -231324,9 +231352,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
+      "citizen": 12,
       "institutional": 33,
-      "citizen_ratio": 0.25,
+      "citizen_ratio": 0.267,
       "daily": [
         {
           "date": "2026-11-26",
@@ -231360,11 +231388,12 @@
         },
         {
           "date": "2026-12-02",
-          "citizen": 0,
+          "citizen": 1,
           "institutional": 3
         }
       ],
       "event_ids_citizen": [
+        10005,
         9999,
         9996,
         9992,
