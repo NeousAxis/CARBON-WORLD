@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-02T20:08:25.911883+00:00",
-  "total_events": 10005,
+  "generated_at": "2026-12-02T23:14:44.606702+00:00",
+  "total_events": 10006,
   "total_burned": 8204176295,
-  "total_minted": 12266954849,
+  "total_minted": 12267558849,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10006,
+      "event_title": "HHS proposal would shift ethical oversight of some human studies to investigators",
+      "event_url": "https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators",
+      "event_source": "Science (AAAS)",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -2.8,
+      "confidence": 7,
+      "justification": "The proposal weakens essential ethical safeguards, posing significant risks to participants and public trust. | While the proposal could speed beneficial research, it substantially weakens participant protection and public trust, violating fundamental human rights and SDG goals. The negative ethical costs outweigh the potential health gains, leading to a net negative judgment.",
+      "tx_hash": "36K62vTnhAoCQDxuQ1aBP8yaEzUx2vw4T1CtYeupzKhjYhHc8Mu3yt2qe5MLM6Z5fzMZNQrH1AUT5pipAeZPGRPv",
+      "created_at": "2026-12-02T23:14:41.361799+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Potential acceleration of medical research that could improve health outcomes\", \"affected_sdgs\": [3, 9], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Reduced external ethical review increases risk of harm to human research participants\", \"affected_sdgs\": [3, 10, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"UDHR Article 12\", \"CRC Article 3\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Erosion of public trust in research institutions, undermining accountability and justice\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 19\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10005,
       "event_title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
@@ -230862,8 +230885,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 12,
-        "total_amount": 4424690
+        "count": 13,
+        "total_amount": 5028690
       },
       {
         "country": "South Africa",
@@ -230907,7 +230930,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.0,
-        "events": 12
+        "events": 13
       },
       {
         "region": "Africa",
@@ -230924,7 +230947,7 @@
       {
         "region": "North America",
         "mint_ratio": 1.0,
-        "events": 12
+        "events": 13
       },
       {
         "region": "Africa",
@@ -230975,7 +230998,7 @@
       },
       {
         "date": "2026-12-02",
-        "net_minted": 6661410,
+        "net_minted": 7265410,
         "net_burned": 0
       }
     ],
@@ -230993,12 +231016,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 42,
+        "negative": 43,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10006,
           10005,
           10004,
           10003,
@@ -231045,11 +231069,12 @@
       },
       "UDHR": {
         "positive": 1,
-        "negative": 34,
+        "negative": 35,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          10006,
           10005,
           10003,
           10000,
@@ -231097,9 +231122,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 7,
+        "negative": 8,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10006,
           9997,
           9995,
           9988,
@@ -231164,11 +231190,11 @@
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
       "total_sources_used": 35,
-      "articles_processed": 45
+      "articles_processed": 46
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 45,
+      "total_events": 46,
       "pct": 2.2
     },
     "active_partners_7d": [],
@@ -231322,9 +231348,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 43,
+      "total_mint": 44,
       "direct_action": {
-        "count": 42,
+        "count": 43,
         "pct": 97.7
       },
       "editorial_alarm": {
@@ -231337,9 +231363,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7713,
+      "total_mint": 7714,
       "direct_action": {
-        "count": 7069,
+        "count": 7070,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231353,8 +231379,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 12,
-      "institutional": 33,
-      "citizen_ratio": 0.267,
+      "institutional": 34,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-11-26",
@@ -231389,7 +231415,7 @@
         {
           "date": "2026-12-02",
           "citizen": 1,
-          "institutional": 3
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -231407,6 +231433,7 @@
         9961
       ],
       "event_ids_institutional": [
+        10006,
         10004,
         10003,
         10002,
