@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-02T11:11:08.787447+00:00",
-  "total_events": 10003,
+  "generated_at": "2026-12-02T14:09:34.157105+00:00",
+  "total_events": 10004,
   "total_burned": 8204176295,
-  "total_minted": 12260909439,
+  "total_minted": 12266949439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10004,
+      "event_title": "EU abandons winter gas storage rules in energy security overhaul",
+      "event_url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "event_source": "Politico EU Energy",
+      "decision": "MINT",
+      "amount_crbn": 6040000,
+      "final_score": -2.45,
+      "confidence": 7,
+      "justification": "Policy weakens climate mitigation despite energy‑security gains, leading to a negative net impact. | While the policy improves short‑term energy security, it weakens climate mitigation by removing a key fossil‑fuel restraint, resulting in a net negative ethical balance.",
+      "tx_hash": "2KKweDthcixmD6PtoxBjAJsN5o5cPb21RBE6LFNW4aPMLfyCzt4dPFUs1tqjL1tqETdUzSdiyVMRnxyWBE9H2FCf",
+      "created_at": "2026-12-02T14:09:30.766451+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Removal of storage targets increases flexibility for gas supply, enhancing short‑term energy security and reducing price volatility for consumers.\", \"affected_sdgs\": [7, 8, 9], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Abolishing winter gas‑storage rules lowers incentives to keep strategic gas reserves, encouraging greater reliance on fossil gas and raising CO₂ emissions.\", \"affected_sdgs\": [7, 12, 13], \"violated_rights\": [], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10003,
       "event_title": "Congress passes pro-development bill that guts cultural heritage protections",
@@ -230929,7 +230952,7 @@
       },
       {
         "date": "2026-12-02",
-        "net_minted": 616000,
+        "net_minted": 6656000,
         "net_burned": 0
       }
     ],
@@ -230947,12 +230970,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 40,
+        "negative": 41,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10004,
           10003,
           10002,
           10001,
@@ -231083,11 +231107,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 17,
+        "negative": 18,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10004,
           10002,
           10001,
           9997,
@@ -231112,15 +231137,25 @@
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
       "total_sources_used": 35,
-      "articles_processed": 43
+      "articles_processed": 44
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 43,
+      "total_events": 44,
       "pct": 2.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
+      {
+        "name": "EU",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10004,
+          9967
+        ]
+      },
       {
         "name": "UN",
         "count": 1,
@@ -231128,15 +231163,6 @@
         "mint_count": 1,
         "event_ids": [
           9988
-        ]
-      },
-      {
-        "name": "EU",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9967
         ]
       },
       {
@@ -231152,10 +231178,11 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 7,
+        "count": 8,
         "burn_count": 0,
-        "mint_count": 7,
+        "mint_count": 8,
         "event_ids": [
+          10004,
           10002,
           9993,
           9977,
@@ -231267,9 +231294,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 41,
+      "total_mint": 42,
       "direct_action": {
-        "count": 40,
+        "count": 41,
         "pct": 97.6
       },
       "editorial_alarm": {
@@ -231282,9 +231309,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7711,
+      "total_mint": 7712,
       "direct_action": {
-        "count": 7067,
+        "count": 7068,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231298,8 +231325,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 11,
-      "institutional": 32,
-      "citizen_ratio": 0.256,
+      "institutional": 33,
+      "citizen_ratio": 0.25,
       "daily": [
         {
           "date": "2026-11-26",
@@ -231334,7 +231361,7 @@
         {
           "date": "2026-12-02",
           "citizen": 0,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -231351,6 +231378,7 @@
         9961
       ],
       "event_ids_institutional": [
+        10004,
         10003,
         10002,
         10001,
