@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-02T02:06:23.731771+00:00",
-  "total_events": 10002,
+  "generated_at": "2026-12-02T11:11:08.787447+00:00",
+  "total_events": 10003,
   "total_burned": 8204176295,
-  "total_minted": 12260305439,
+  "total_minted": 12260909439,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10003,
+      "event_title": "Congress passes pro-development bill that guts cultural heritage protections",
+      "event_url": "https://www.science.org/content/article/congress-passes-pro-development-bill-guts-cultural-heritage-protections",
+      "event_source": "Science (AAAS)",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.31,
+      "confidence": 7,
+      "justification": "The legislation weakens essential heritage and environmental safeguards, outweighing any economic gains. | While the bill may spur short‑term economic activity, it substantially erodes cultural and environmental safeguards, undermining multiple SDGs and fundamental rights. The net ethical balance is clearly negative.",
+      "tx_hash": "57PcBujtQ69yeWVtnDLsBqZWY4oiPkSNmGSYZUEgz75F3nSPLdsQHou6LXd6DfCAP2W1zLLCXQPvt55xBx2oqUBt",
+      "created_at": "2026-12-02T11:11:03.726025+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Accelerates development projects, potentially creating jobs and boosting economic growth.\", \"affected_sdgs\": [8, 9], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Weakens archaeological and environmental review requirements, risking loss of cultural heritage and ecosystem damage.\", \"affected_sdgs\": [11, 13, 15, 16], \"violated_rights\": [\"UDHR Article 27\", \"UNDRIP Article 11\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"UNDRIP\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10002,
       "event_title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
@@ -230793,8 +230816,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 10,
-        "total_amount": 3815280
+        "count": 11,
+        "total_amount": 4419280
       },
       {
         "country": "South Africa",
@@ -230836,51 +230859,41 @@
         "events": 11
       },
       {
+        "region": "North America",
+        "burn_ratio": 0.0,
+        "events": 11
+      },
+      {
         "region": "Africa",
         "burn_ratio": 0.0,
         "events": 4
       },
       {
-        "region": "North America",
-        "burn_ratio": 0.0,
-        "events": 10
-      },
-      {
         "region": "Asia",
-        "burn_ratio": 0.0,
-        "events": 4
-      },
-      {
-        "region": "MENA",
         "burn_ratio": 0.0,
         "events": 3
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "North America",
+        "mint_ratio": 1.0,
+        "events": 11
+      },
+      {
         "region": "Africa",
         "mint_ratio": 1.0,
         "events": 4
       },
       {
-        "region": "North America",
-        "mint_ratio": 1.0,
-        "events": 10
-      },
-      {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 4
-      },
-      {
-        "region": "MENA",
-        "mint_ratio": 1.0,
         "events": 3
       },
       {
-        "region": "Oceania",
-        "mint_ratio": 1.0,
-        "events": 3
+        "region": "Europe",
+        "mint_ratio": 0.909,
+        "events": 11
       }
     ],
     "supply_trend_7d": [
@@ -230916,30 +230929,31 @@
       },
       {
         "date": "2026-12-02",
-        "net_minted": 12000,
+        "net_minted": 616000,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 9999,
-      "event_title": "Why current global tax talks could fund a greener, fairer future",
+      "id": 10003,
+      "event_title": "Congress passes pro-development bill that guts cultural heritage protections",
       "decision": "MINT",
-      "amount_crbn": 1134000,
-      "final_score": 2.29,
+      "amount_crbn": 604000,
+      "final_score": -3.31,
       "confidence": 7,
-      "country": null,
-      "region": null,
-      "created_at": "2026-12-01T08:08:55.868164+00:00"
+      "country": "United States",
+      "region": "North America",
+      "created_at": "2026-12-02T11:11:03.726025+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 42,
+        "negative": 40,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10003,
           10002,
           10001,
           10000,
@@ -230978,19 +230992,17 @@
           9965,
           9964,
           9962,
-          9961,
-          9960,
-          9959,
-          9958
+          9961
         ]
       },
       "UDHR": {
         "positive": 1,
-        "negative": 35,
+        "negative": 33,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          10003,
           10000,
           9999,
           9998,
@@ -231022,10 +231034,7 @@
           9965,
           9964,
           9962,
-          9961,
-          9960,
-          9959,
-          9958
+          9961
         ]
       },
       "ILO": {
@@ -231039,7 +231048,7 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 9,
+        "negative": 7,
         "event_ids_positive": [],
         "event_ids_negative": [
           9997,
@@ -231048,9 +231057,7 @@
           9984,
           9983,
           9976,
-          9965,
-          9959,
-          9958
+          9965
         ]
       },
       "UNDRIP": {
@@ -231058,8 +231065,8 @@
         "negative": 2,
         "event_ids_positive": [],
         "event_ids_negative": [
-          9984,
-          9958
+          10003,
+          9984
         ]
       },
       "Animal": {
@@ -231105,12 +231112,12 @@
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
       "total_sources_used": 35,
-      "articles_processed": 45
+      "articles_processed": 43
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 45,
-      "pct": 2.2
+      "total_events": 43,
+      "pct": 2.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -231173,17 +231180,6 @@
         ]
       },
       {
-        "name": "Water",
-        "count": 3,
-        "burn_count": 0,
-        "mint_count": 3,
-        "event_ids": [
-          9971,
-          9965,
-          9960
-        ]
-      },
-      {
         "name": "Pharma",
         "count": 2,
         "burn_count": 0,
@@ -231194,13 +231190,13 @@
         ]
       },
       {
-        "name": "Defense",
+        "name": "Water",
         "count": 2,
         "burn_count": 0,
         "mint_count": 2,
         "event_ids": [
-          9994,
-          9958
+          9971,
+          9965
         ]
       },
       {
@@ -231219,6 +231215,15 @@
         "mint_count": 1,
         "event_ids": [
           9997
+        ]
+      },
+      {
+        "name": "Defense",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          9994
         ]
       },
       {
@@ -231262,10 +231267,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 43,
+      "total_mint": 41,
       "direct_action": {
-        "count": 42,
-        "pct": 97.7
+        "count": 40,
+        "pct": 97.6
       },
       "editorial_alarm": {
         "count": 0,
@@ -231273,13 +231278,13 @@
       },
       "untyped": {
         "count": 1,
-        "pct": 2.3
+        "pct": 2.4
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7710,
+      "total_mint": 7711,
       "direct_action": {
-        "count": 7066,
+        "count": 7067,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -231292,9 +231297,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 12,
-      "institutional": 33,
-      "citizen_ratio": 0.267,
+      "citizen": 11,
+      "institutional": 32,
+      "citizen_ratio": 0.256,
       "daily": [
         {
           "date": "2026-11-26",
@@ -231329,7 +231334,7 @@
         {
           "date": "2026-12-02",
           "citizen": 0,
-          "institutional": 1
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -231343,10 +231348,10 @@
         9975,
         9974,
         9964,
-        9961,
-        9958
+        9961
       ],
       "event_ids_institutional": [
+        10003,
         10002,
         10001,
         10000,
@@ -231377,9 +231382,7 @@
         9966,
         9965,
         9963,
-        9962,
-        9960,
-        9959
+        9962
       ]
     }
   }
