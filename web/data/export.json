@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-03T17:12:12.692016+00:00",
-  "total_events": 10009,
+  "generated_at": "2026-12-03T20:08:25.322518+00:00",
+  "total_events": 10010,
   "total_burned": 8205016295,
-  "total_minted": 12275373349,
+  "total_minted": 12275612099,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10010,
+      "event_title": "Four principles for governing a protein transition",
+      "event_url": "https://link.springer.com/article/10.1007/s13280-026-02517-5",
+      "event_source": "Springer Nature Climate (journal search)",
+      "decision": "MINT",
+      "amount_crbn": 238750,
+      "final_score": 2.55,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Limited immediate impact and uncertain uptake keep the net effect modestly negative. | The article advances a constructive, multi‑dimensional framework for sustainable protein systems, aligning with several SDGs and human rights, yet it carries a moderate risk of ecological side‑effects if new protein sources are pursued without safeguards.",
+      "tx_hash": "5nhpq6E59xs9DXiFPgBfuYPmGkGjzq7BEXE2ZEjfDVj4z58JxJg5AwmcfMGGiisPhTxk9qt9KVwG7WzvD3Jgyx9f",
+      "created_at": "2026-12-03T20:08:21.988117+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Sweden",
+      "region": "Europe",
+      "administration": "Sweden-SD-M",
+      "positive_aspects_json": "[{\"description\": \"Publication of four principles for a sustainable protein transition, promoting healthier diets and lower environmental impact.\", \"affected_sdgs\": [2, 3, 12, 13, 14, 15], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"PB\"]}, {\"description\": \"Provides a systems‑approach framework that can guide policy makers and industry toward greener protein production and consumption.\", \"affected_sdgs\": [8, 9, 11, 13], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Emphasis on novel aquatic protein sources may lead to over‑exploitation of marine ecosystems if not carefully regulated.\", \"affected_sdgs\": [14, 15], \"violated_rights\": [\"UNDRIP Article 25\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UNDRIP\", \"PB\", \"Animal\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
     {
       "id": 10009,
       "event_title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
@@ -230968,14 +230991,14 @@
         "total_amount": 1219200
       },
       {
+        "country": "Sweden",
+        "count": 2,
+        "total_amount": 842750
+      },
+      {
         "country": "Spain",
         "count": 2,
         "total_amount": 81200
-      },
-      {
-        "country": "Colombia",
-        "count": 1,
-        "total_amount": 1144500
       }
     ],
     "top_countries_burn": [
@@ -231003,8 +231026,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.1,
-        "events": 10
+        "burn_ratio": 0.091,
+        "events": 11
       },
       {
         "region": "North America",
@@ -231030,8 +231053,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.9,
-        "events": 10
+        "mint_ratio": 0.909,
+        "events": 11
       },
       {
         "region": "Latin America",
@@ -231072,7 +231095,7 @@
       },
       {
         "date": "2026-12-03",
-        "net_minted": 7814500,
+        "net_minted": 8053250,
         "net_burned": 840000
       }
     ],
@@ -231097,6 +231120,7 @@
           9978
         ],
         "event_ids_negative": [
+          10010,
           10008,
           10007,
           10006,
@@ -231134,18 +231158,18 @@
           9972,
           9971,
           9970,
-          9969,
-          9968
+          9969
         ]
       },
       "UDHR": {
         "positive": 2,
-        "negative": 31,
+        "negative": 32,
         "event_ids_positive": [
           10009,
           9991
         ],
         "event_ids_negative": [
+          10010,
           10008,
           10007,
           10006,
@@ -231189,11 +231213,12 @@
       },
       "CRC": {
         "positive": 1,
-        "negative": 8,
+        "negative": 9,
         "event_ids_positive": [
           10009
         ],
         "event_ids_negative": [
+          10010,
           10007,
           10006,
           9997,
@@ -231206,9 +231231,10 @@
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 4,
+        "negative": 5,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10010,
           10007,
           10005,
           10003,
@@ -231217,11 +231243,12 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 4,
+        "negative": 5,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10010,
           10007,
           10001,
           9985,
@@ -231235,6 +231262,7 @@
           9978
         ],
         "event_ids_negative": [
+          10010,
           10007,
           10005,
           10004,
@@ -231250,15 +231278,14 @@
           9977,
           9972,
           9971,
-          9969,
-          9968
+          9969
         ]
       }
     },
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 34,
+      "total_sources_used": 35,
       "articles_processed": 42
     },
     "cache_hit_rate_7d": {
@@ -231420,9 +231447,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7716,
+      "total_mint": 7717,
       "direct_action": {
-        "count": 7072,
+        "count": 7073,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231472,7 +231499,7 @@
         {
           "date": "2026-12-03",
           "citizen": 1,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -231489,6 +231516,7 @@
         9974
       ],
       "event_ids_institutional": [
+        10010,
         10008,
         10007,
         10006,
@@ -231518,8 +231546,7 @@
         9972,
         9971,
         9970,
-        9969,
-        9968
+        9969
       ]
     }
   }
