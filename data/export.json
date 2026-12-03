@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-02T23:14:44.606702+00:00",
-  "total_events": 10006,
+  "generated_at": "2026-12-03T02:09:31.517335+00:00",
+  "total_events": 10007,
   "total_burned": 8204176295,
-  "total_minted": 12267558849,
+  "total_minted": 12274228849,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10007,
+      "event_title": "From DDT to Omnibus X: Democracy Undermined",
+      "event_url": "https://www.greeneuropeanjournal.eu/from-ddt-to-omnibus-x-democracy-undermined/",
+      "event_source": "Green European Journal",
+      "decision": "MINT",
+      "amount_crbn": 6670000,
+      "final_score": -4.06,
+      "confidence": 7,
+      "justification": "The pesticide omnibus harms health, environment, and democratic processes, warranting a MINT decision. | The legislative package expands pesticide use while eroding democratic participation and public health safeguards, producing substantial negative impacts across multiple SDGs and human rights frameworks.",
+      "tx_hash": "2Ra2vuCHoVAshf4iAhtirPtc9yJFayvLtxN19nokUePKJRyP5LUXeKbAcYUKwLPLTUsbjTjGFSGDJZwoGo6buAFr",
+      "created_at": "2026-12-03T02:09:28.443277+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"The pesticide omnibus weakens regulation, enabling broader use of harmful chemicals and undermining democratic oversight.\", \"affected_sdgs\": [3, 12, 13, 14, 15, 16], \"violated_rights\": [\"UDHR Article 25\", \"CRC Article 24\", \"UNDRIP Article 25\"], \"magnitude\": 9, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"UNDRIP\", \"Animal\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 6670000
+    },
     {
       "id": 10006,
       "event_title": "HHS proposal would shift ethical oversight of some human studies to investigators",
@@ -230967,11 +230990,6 @@
     ],
     "supply_trend_7d": [
       {
-        "date": "2026-11-26",
-        "net_minted": 19438600,
-        "net_burned": 0
-      },
-      {
         "date": "2026-11-27",
         "net_minted": 1597500,
         "net_burned": 0
@@ -231000,18 +231018,23 @@
         "date": "2026-12-02",
         "net_minted": 7265410,
         "net_burned": 0
+      },
+      {
+        "date": "2026-12-03",
+        "net_minted": 6670000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 10003,
-      "event_title": "Congress passes pro-development bill that guts cultural heritage protections",
+      "id": 10007,
+      "event_title": "From DDT to Omnibus X: Democracy Undermined",
       "decision": "MINT",
-      "amount_crbn": 604000,
-      "final_score": -3.31,
+      "amount_crbn": 6670000,
+      "final_score": -4.06,
       "confidence": 7,
-      "country": "United States",
-      "region": "North America",
-      "created_at": "2026-12-02T11:11:03.726025+00:00"
+      "country": null,
+      "region": null,
+      "created_at": "2026-12-03T02:09:28.443277+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
@@ -231022,6 +231045,7 @@
           9978
         ],
         "event_ids_negative": [
+          10007,
           10006,
           10005,
           10004,
@@ -231063,8 +231087,7 @@
           9966,
           9965,
           9964,
-          9962,
-          9961
+          9962
         ]
       },
       "UDHR": {
@@ -231074,6 +231097,7 @@
           9991
         ],
         "event_ids_negative": [
+          10007,
           10006,
           10005,
           10003,
@@ -231107,8 +231131,7 @@
           9966,
           9965,
           9964,
-          9962,
-          9961
+          9962
         ]
       },
       "ILO": {
@@ -231122,9 +231145,10 @@
       },
       "CRC": {
         "positive": 0,
-        "negative": 8,
+        "negative": 9,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10007,
           10006,
           9997,
           9995,
@@ -231137,9 +231161,10 @@
       },
       "UNDRIP": {
         "positive": 0,
-        "negative": 3,
+        "negative": 4,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10007,
           10005,
           10003,
           9984
@@ -231147,11 +231172,12 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 3,
+        "negative": 4,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10007,
           10001,
           9985,
           9972
@@ -231159,11 +231185,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 19,
+        "negative": 20,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10007,
           10005,
           10004,
           10002,
@@ -231260,6 +231287,16 @@
         ]
       },
       {
+        "name": "Agriculture",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10007,
+          10002
+        ]
+      },
+      {
         "name": "Defense",
         "count": 2,
         "burn_count": 0,
@@ -231287,15 +231324,6 @@
         "event_ids": [
           9971,
           9965
-        ]
-      },
-      {
-        "name": "Agriculture",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          10002
         ]
       },
       {
@@ -231363,9 +231391,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7714,
+      "total_mint": 7715,
       "direct_action": {
-        "count": 7070,
+        "count": 7071,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231378,15 +231406,10 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 12,
-      "institutional": 34,
-      "citizen_ratio": 0.261,
+      "citizen": 11,
+      "institutional": 35,
+      "citizen_ratio": 0.239,
       "daily": [
-        {
-          "date": "2026-11-26",
-          "citizen": 2,
-          "institutional": 7
-        },
         {
           "date": "2026-11-27",
           "citizen": 2,
@@ -231416,6 +231439,11 @@
           "date": "2026-12-02",
           "citizen": 1,
           "institutional": 4
+        },
+        {
+          "date": "2026-12-03",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -231429,10 +231457,10 @@
         9978,
         9975,
         9974,
-        9964,
-        9961
+        9964
       ],
       "event_ids_institutional": [
+        10007,
         10006,
         10004,
         10003,
