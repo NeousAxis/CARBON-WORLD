@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-03T02:09:31.517335+00:00",
-  "total_events": 10007,
+  "generated_at": "2026-12-03T12:12:19.283386+00:00",
+  "total_events": 10008,
   "total_burned": 8204176295,
-  "total_minted": 12274228849,
+  "total_minted": 12275373349,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10008,
+      "event_title": "Colombia: Calculated exclusion: SISBÉN and the barriers to accessing social protection in Colombia",
+      "event_url": "https://www.amnesty.org/en/documents/amr23/1622/2026/en/",
+      "event_source": "Amnesty International Research",
+      "decision": "MINT",
+      "amount_crbn": 1144500,
+      "final_score": -3.27,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Colombia's SISBÉN system institutionalizes algorithmic exclusion, weakening social protection and harming vulnerable groups. | While the digital platform could streamline aid delivery, its current design systematically denies essential support to the poor and marginalized, violating fundamental human rights and undermining several SDGs. The net ethical balance is strongly ne",
+      "tx_hash": "4vxrfyXowdYoyKYdZh7xUTnnovfUWcJHaJErvYnt44dmJzpRZQvgHzTVjq7tG429mE8EPfcVw5NzuSvJ7JQH5XRU",
+      "created_at": "2026-12-03T12:12:16.108782+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Colombia",
+      "region": "Latin America",
+      "administration": "Colombia-Pacto Historico",
+      "positive_aspects_json": "[{\"description\": \"Digitization of social protection data can improve targeting efficiency and transparency\", \"affected_sdgs\": [8, 9, 16], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Automated SISBÉN system creates barriers that exclude vulnerable populations from social benefits\", \"affected_sdgs\": [1, 3, 5, 10, 16], \"violated_rights\": [\"UDHR Article 22\", \"UDHR Article 23\", \"UDHR Article 25\"], \"magnitude\": 9, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 7480000
+    },
     {
       "id": 10007,
       "event_title": "From DDT to Omnibus X: Democracy Undermined",
@@ -230927,9 +230950,9 @@
         "total_amount": 81200
       },
       {
-        "country": "Indonesia",
-        "count": 2,
-        "total_amount": 771000
+        "country": "Colombia",
+        "count": 1,
+        "total_amount": 1144500
       }
     ],
     "top_countries_burn": [
@@ -230946,9 +230969,14 @@
     ],
     "top_regions_sustainable": [
       {
+        "region": "Latin America",
+        "burn_ratio": 0.333,
+        "events": 3
+      },
+      {
         "region": "Europe",
-        "burn_ratio": 0.091,
-        "events": 11
+        "burn_ratio": 0.1,
+        "events": 10
       },
       {
         "region": "North America",
@@ -230957,11 +230985,6 @@
       },
       {
         "region": "Africa",
-        "burn_ratio": 0.0,
-        "events": 4
-      },
-      {
-        "region": "Asia",
         "burn_ratio": 0.0,
         "events": 3
       }
@@ -230975,17 +230998,17 @@
       {
         "region": "Africa",
         "mint_ratio": 1.0,
-        "events": 4
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
         "events": 3
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.909,
-        "events": 11
+        "mint_ratio": 0.9,
+        "events": 10
+      },
+      {
+        "region": "Latin America",
+        "mint_ratio": 0.667,
+        "events": 3
       }
     ],
     "supply_trend_7d": [
@@ -231021,7 +231044,7 @@
       },
       {
         "date": "2026-12-03",
-        "net_minted": 6670000,
+        "net_minted": 7814500,
         "net_burned": 0
       }
     ],
@@ -231039,12 +231062,13 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 2,
-        "negative": 43,
+        "negative": 40,
         "event_ids_positive": [
           9991,
           9978
         ],
         "event_ids_negative": [
+          10008,
           10007,
           10006,
           10005,
@@ -231083,20 +231107,17 @@
           9970,
           9969,
           9968,
-          9967,
-          9966,
-          9965,
-          9964,
-          9962
+          9967
         ]
       },
       "UDHR": {
         "positive": 1,
-        "negative": 35,
+        "negative": 32,
         "event_ids_positive": [
           9991
         ],
         "event_ids_negative": [
+          10008,
           10007,
           10006,
           10005,
@@ -231127,25 +231148,20 @@
           9973,
           9971,
           9969,
-          9967,
-          9966,
-          9965,
-          9964,
-          9962
+          9967
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 2,
+        "negative": 1,
         "event_ids_positive": [],
         "event_ids_negative": [
-          9967,
-          9964
+          9967
         ]
       },
       "CRC": {
         "positive": 0,
-        "negative": 9,
+        "negative": 8,
         "event_ids_positive": [],
         "event_ids_negative": [
           10007,
@@ -231155,8 +231171,7 @@
           9988,
           9984,
           9983,
-          9976,
-          9965
+          9976
         ]
       },
       "UNDRIP": {
@@ -231185,7 +231200,7 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 20,
+        "negative": 18,
         "event_ids_positive": [
           9978
         ],
@@ -231207,22 +231222,20 @@
           9971,
           9969,
           9968,
-          9967,
-          9966,
-          9962
+          9967
         ]
       }
     },
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 35,
-      "articles_processed": 46
+      "total_sources_used": 33,
+      "articles_processed": 42
     },
     "cache_hit_rate_7d": {
-      "hits": 1,
-      "total_events": 46,
-      "pct": 2.2
+      "hits": 0,
+      "total_events": 42,
+      "pct": 0.0
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -231244,23 +231257,14 @@
         "event_ids": [
           9988
         ]
-      },
-      {
-        "name": "COP",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9962
-        ]
       }
     ],
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 8,
+        "count": 7,
         "burn_count": 0,
-        "mint_count": 8,
+        "mint_count": 7,
         "event_ids": [
           10004,
           10002,
@@ -231268,22 +231272,30 @@
           9977,
           9970,
           9969,
-          9967,
-          9962
+          9967
         ]
       },
       {
         "name": "Finance",
-        "count": 6,
+        "count": 5,
         "burn_count": 1,
-        "mint_count": 5,
+        "mint_count": 4,
         "event_ids": [
           9999,
           9988,
           9987,
           9978,
-          9977,
-          9964
+          9977
+        ]
+      },
+      {
+        "name": "Tech",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10008,
+          9989
         ]
       },
       {
@@ -231317,16 +231329,6 @@
         ]
       },
       {
-        "name": "Water",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
-        "event_ids": [
-          9971,
-          9965
-        ]
-      },
-      {
         "name": "Forestry",
         "count": 1,
         "burn_count": 0,
@@ -231336,7 +231338,7 @@
         ]
       },
       {
-        "name": "Tech",
+        "name": "Construction",
         "count": 1,
         "burn_count": 0,
         "mint_count": 1,
@@ -231376,24 +231378,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 44,
+      "total_mint": 40,
       "direct_action": {
-        "count": 43,
-        "pct": 97.7
+        "count": 40,
+        "pct": 100.0
       },
       "editorial_alarm": {
         "count": 0,
         "pct": 0.0
       },
       "untyped": {
-        "count": 1,
-        "pct": 2.3
+        "count": 0,
+        "pct": 0.0
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7715,
+      "total_mint": 7716,
       "direct_action": {
-        "count": 7071,
+        "count": 7072,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231406,9 +231408,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
-      "institutional": 35,
-      "citizen_ratio": 0.239,
+      "citizen": 10,
+      "institutional": 32,
+      "citizen_ratio": 0.238,
       "daily": [
         {
           "date": "2026-11-27",
@@ -231443,7 +231445,7 @@
         {
           "date": "2026-12-03",
           "citizen": 0,
-          "institutional": 1
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -231456,10 +231458,10 @@
         9983,
         9978,
         9975,
-        9974,
-        9964
+        9974
       ],
       "event_ids_institutional": [
+        10008,
         10007,
         10006,
         10004,
@@ -231490,11 +231492,7 @@
         9970,
         9969,
         9968,
-        9967,
-        9966,
-        9965,
-        9963,
-        9962
+        9967
       ]
     }
   }
