@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-03T20:08:25.322518+00:00",
-  "total_events": 10010,
+  "generated_at": "2026-12-03T21:12:50.278265+00:00",
+  "total_events": 10012,
   "total_burned": 8205016295,
-  "total_minted": 12275612099,
+  "total_minted": 12276757099,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10012,
+      "event_title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+      "event_url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+      "event_source": "The Guardian Environment",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -2.75,
+      "confidence": 7,
+      "justification": "Rising pollution outweighs transparency, indicating a net negative impact. | While Thames Water's disclosure adds modest transparency, the ongoing rise in serious pollution poses significant health, environmental, and rights harms that outweigh the positive aspect.",
+      "tx_hash": "26yxunvitRbztz8ffhM8LFBpezPVJMqKgtScYHvmxaUdjqMf5NnzZXwr48SCo3ruUcbHhL3EXHM85Q4k6LzqGQxR",
+      "created_at": "2026-12-03T21:12:47.050381+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United Kingdom",
+      "region": "Europe",
+      "administration": "UK-Labour",
+      "positive_aspects_json": "[{\"description\": \"Thames Water publicly disclosed the increase in serious pollution incidents, improving transparency and accountability.\", \"affected_sdgs\": [6, 13, 16], \"magnitude\": 2, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Incidents of serious pollution from sewage works are rising, degrading water quality, harming aquatic ecosystems and threatening public health.\", \"affected_sdgs\": [3, 6, 13, 14, 15], \"violated_rights\": [\"UDHR Article 25\", \"CRC Article 24\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"Animal\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
+    {
+      "id": 10011,
+      "event_title": "Poland exempted from migrant relocations by EU for a further year",
+      "event_url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year/",
+      "event_source": "Notes From Poland (EN)",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.82,
+      "confidence": 7,
+      "justification": "The exemption harms migrant rights and EU solidarity, leading to a negative ethical judgment. | The exemption primarily weakens solidarity and migrants' rights, outweighing the modest benefit of domestic policy autonomy. Overall the action is ethically negative.",
+      "tx_hash": "2Y8N5rKTrfw9YL6CjAeHnS6NHBvQBac6oXpaLKtgdsDkb2NtGXRnbt3ACmtvupFDPX7o5QU2cnFFMvYLieDNQRLk",
+      "created_at": "2026-12-03T21:12:44.884995+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Poland",
+      "region": "Europe",
+      "administration": "Poland-KO",
+      "positive_aspects_json": "[{\"description\": \"Poland retains policy autonomy, avoiding domestic political unrest\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Exemption from EU migrant relocation undermines burden sharing and harms migrants' right to asylum and freedom of movement\", \"affected_sdgs\": [10, 16, 3], \"violated_rights\": [\"UDHR Article 13\", \"UDHR Article 14\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10010,
       "event_title": "Four principles for governing a protein transition",
@@ -230981,14 +231027,14 @@
         "total_amount": 5028690
       },
       {
+        "country": "United Kingdom",
+        "count": 4,
+        "total_amount": 1760200
+      },
+      {
         "country": "South Africa",
         "count": 3,
         "total_amount": 448600
-      },
-      {
-        "country": "United Kingdom",
-        "count": 3,
-        "total_amount": 1219200
       },
       {
         "country": "Sweden",
@@ -231026,8 +231072,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.091,
-        "events": 11
+        "burn_ratio": 0.077,
+        "events": 13
       },
       {
         "region": "North America",
@@ -231053,8 +231099,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.909,
-        "events": 11
+        "mint_ratio": 0.923,
+        "events": 13
       },
       {
         "region": "Latin America",
@@ -231095,7 +231141,7 @@
       },
       {
         "date": "2026-12-03",
-        "net_minted": 8053250,
+        "net_minted": 9198250,
         "net_burned": 840000
       }
     ],
@@ -231113,13 +231159,15 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 3,
-        "negative": 39,
+        "negative": 41,
         "event_ids_positive": [
           10009,
           9991,
           9978
         ],
         "event_ids_negative": [
+          10012,
+          10011,
           10010,
           10008,
           10007,
@@ -231163,12 +231211,14 @@
       },
       "UDHR": {
         "positive": 2,
-        "negative": 32,
+        "negative": 34,
         "event_ids_positive": [
           10009,
           9991
         ],
         "event_ids_negative": [
+          10012,
+          10011,
           10010,
           10008,
           10007,
@@ -231243,11 +231293,12 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 5,
+        "negative": 6,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10012,
           10010,
           10007,
           10001,
@@ -231257,11 +231308,12 @@
       },
       "PB": {
         "positive": 1,
-        "negative": 17,
+        "negative": 18,
         "event_ids_positive": [
           9978
         ],
         "event_ids_negative": [
+          10012,
           10010,
           10007,
           10005,
@@ -231285,22 +231337,23 @@
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 35,
-      "articles_processed": 42
+      "total_sources_used": 36,
+      "articles_processed": 44
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 42,
+      "total_events": 44,
       "pct": 0.0
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "EU",
-        "count": 1,
+        "count": 2,
         "burn_count": 0,
-        "mint_count": 1,
+        "mint_count": 2,
         "event_ids": [
+          10011,
           10004
         ]
       },
@@ -231340,6 +231393,16 @@
           9987,
           9978,
           9977
+        ]
+      },
+      {
+        "name": "Water",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10012,
+          9971
         ]
       },
       {
@@ -231390,15 +231453,6 @@
         "event_ids": [
           9997
         ]
-      },
-      {
-        "name": "Construction",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          9989
-        ]
       }
     ],
     "burn_composition_7d": {
@@ -231432,9 +231486,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 39,
+      "total_mint": 41,
       "direct_action": {
-        "count": 39,
+        "count": 41,
         "pct": 100.0
       },
       "editorial_alarm": {
@@ -231447,9 +231501,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7717,
+      "total_mint": 7719,
       "direct_action": {
-        "count": 7073,
+        "count": 7075,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231463,8 +231517,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 11,
-      "institutional": 31,
-      "citizen_ratio": 0.262,
+      "institutional": 33,
+      "citizen_ratio": 0.25,
       "daily": [
         {
           "date": "2026-11-27",
@@ -231499,7 +231553,7 @@
         {
           "date": "2026-12-03",
           "citizen": 1,
-          "institutional": 3
+          "institutional": 5
         }
       ],
       "event_ids_citizen": [
@@ -231516,6 +231570,8 @@
         9974
       ],
       "event_ids_institutional": [
+        10012,
+        10011,
         10010,
         10008,
         10007,
