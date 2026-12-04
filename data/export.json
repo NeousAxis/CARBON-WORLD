@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-04T00:10:32.095168+00:00",
-  "total_events": 10013,
+  "generated_at": "2026-12-04T18:07:19.759266+00:00",
+  "total_events": 10014,
   "total_burned": 8205016295,
-  "total_minted": 12277361099,
+  "total_minted": 12277367699,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10014,
+      "event_title": "LOCAL ELECTIONS 2026: EFF withdraws from Tshwane coalition, blaming ANC's attempt to 'control the city'",
+      "event_url": "https://www.dailymaverick.co.za/article/2026-12-04-eff-withdraws-from-tshwane-coalition-blaming-ancs-attempt-to-control-the-city/",
+      "event_source": "Daily Maverick (South Africa)",
+      "decision": "MINT",
+      "amount_crbn": 6600,
+      "final_score": -1.9,
+      "confidence": 5,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Withdrawal destabilizes city governance, outweighing any political signaling benefits. | While the move highlights political accountability, the immediate risk of governance instability and service loss outweighs the democratic signaling, resulting in a net negative ethical impact.",
+      "tx_hash": "22a43Uvmib7j3Gc9aEWMz7f12VDdRFySq7kFV7U2uF5Y25iwFdwE4c5wqDtXQJMQDGE39UxxFU3DaGVBLZ3Mtoot",
+      "created_at": "2026-12-04T18:07:16.497771+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "South Africa",
+      "region": "Africa",
+      "administration": "South Africa-ANC",
+      "positive_aspects_json": "[{\"description\": \"The withdrawal publicly signals dissent against perceived political overreach, promoting accountability and democratic debate.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The exit destabilizes the municipal coalition, risking service disruptions and reduced governance capacity for Tshwane residents.\", \"affected_sdgs\": [11, 16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 370000
+    },
     {
       "id": 10013,
       "event_title": "President Trump Signs New Permitting Bill While His Administration Defies Court Order to Permit Wind Projects",
@@ -231046,8 +231069,13 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 13,
-        "total_amount": 5028690
+        "count": 11,
+        "total_amount": 4371490
+      },
+      {
+        "country": "South Africa",
+        "count": 4,
+        "total_amount": 455200
       },
       {
         "country": "United Kingdom",
@@ -231055,19 +231083,14 @@
         "total_amount": 1760200
       },
       {
-        "country": "South Africa",
-        "count": 3,
-        "total_amount": 448600
-      },
-      {
         "country": "Sweden",
         "count": 2,
         "total_amount": 842750
       },
       {
-        "country": "Spain",
-        "count": 2,
-        "total_amount": 81200
+        "country": "Poland",
+        "count": 1,
+        "total_amount": 604000
       }
     ],
     "top_countries_burn": [
@@ -231094,36 +231117,36 @@
         "events": 3
       },
       {
-        "region": "Europe",
-        "burn_ratio": 0.077,
-        "events": 13
+        "region": "North America",
+        "burn_ratio": 0.083,
+        "events": 12
       },
       {
-        "region": "North America",
-        "burn_ratio": 0.071,
-        "events": 14
+        "region": "Europe",
+        "burn_ratio": 0.083,
+        "events": 12
       },
       {
         "region": "Africa",
         "burn_ratio": 0.0,
-        "events": 3
+        "events": 4
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Africa",
         "mint_ratio": 1.0,
-        "events": 3
+        "events": 4
       },
       {
         "region": "North America",
-        "mint_ratio": 0.929,
-        "events": 14
+        "mint_ratio": 0.917,
+        "events": 12
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.923,
-        "events": 13
+        "mint_ratio": 0.917,
+        "events": 12
       },
       {
         "region": "Latin America",
@@ -231164,31 +231187,32 @@
       },
       {
         "date": "2026-12-04",
-        "net_minted": 604000,
+        "net_minted": 610600,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 10009,
-      "event_title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
-      "decision": "BURN",
-      "amount_crbn": 840000,
-      "final_score": 6.0,
+      "id": 10013,
+      "event_title": "President Trump Signs New Permitting Bill While His Administration Defies Court Order to Permit Wind Projects",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -4.19,
       "confidence": 7,
       "country": "United States",
       "region": "North America",
-      "created_at": "2026-12-03T17:12:09.310879+00:00"
+      "created_at": "2026-12-04T00:10:28.576971+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 3,
-        "negative": 41,
+        "negative": 39,
         "event_ids_positive": [
           10009,
           9991,
           9978
         ],
         "event_ids_negative": [
+          10014,
           10013,
           10012,
           10011,
@@ -231226,10 +231250,7 @@
           9976,
           9975,
           9974,
-          9973,
-          9972,
-          9971,
-          9970
+          9973
         ]
       },
       "UDHR": {
@@ -231240,6 +231261,7 @@
           9991
         ],
         "event_ids_negative": [
+          10014,
           10013,
           10012,
           10011,
@@ -231272,8 +231294,7 @@
           9976,
           9975,
           9974,
-          9973,
-          9971
+          9973
         ]
       },
       "ILO": {
@@ -231316,7 +231337,7 @@
       },
       "Animal": {
         "positive": 1,
-        "negative": 6,
+        "negative": 5,
         "event_ids_positive": [
           9978
         ],
@@ -231325,13 +231346,12 @@
           10010,
           10007,
           10001,
-          9985,
-          9972
+          9985
         ]
       },
       "PB": {
         "positive": 1,
-        "negative": 18,
+        "negative": 16,
         "event_ids_positive": [
           9978
         ],
@@ -231351,21 +231371,19 @@
           9985,
           9983,
           9979,
-          9977,
-          9972,
-          9971
+          9977
         ]
       }
     },
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 36,
-      "articles_processed": 44
+      "total_sources_used": 35,
+      "articles_processed": 42
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 44,
+      "total_events": 42,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -231393,16 +231411,15 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 6,
+        "count": 5,
         "burn_count": 0,
-        "mint_count": 6,
+        "mint_count": 5,
         "event_ids": [
           10013,
           10004,
           10002,
           9993,
-          9977,
-          9970
+          9977
         ]
       },
       {
@@ -231416,16 +231433,6 @@
           9987,
           9978,
           9977
-        ]
-      },
-      {
-        "name": "Water",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
-        "event_ids": [
-          10012,
-          9971
         ]
       },
       {
@@ -231469,6 +231476,15 @@
         ]
       },
       {
+        "name": "Water",
+        "count": 1,
+        "burn_count": 0,
+        "mint_count": 1,
+        "event_ids": [
+          10012
+        ]
+      },
+      {
         "name": "Forestry",
         "count": 1,
         "burn_count": 0,
@@ -231509,9 +231525,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 41,
+      "total_mint": 39,
       "direct_action": {
-        "count": 41,
+        "count": 39,
         "pct": 100.0
       },
       "editorial_alarm": {
@@ -231524,9 +231540,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7720,
+      "total_mint": 7721,
       "direct_action": {
-        "count": 7076,
+        "count": 7077,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231539,9 +231555,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
-      "institutional": 33,
-      "citizen_ratio": 0.25,
+      "citizen": 12,
+      "institutional": 30,
+      "citizen_ratio": 0.286,
       "daily": [
         {
           "date": "2026-11-28",
@@ -231575,11 +231591,12 @@
         },
         {
           "date": "2026-12-04",
-          "citizen": 0,
+          "citizen": 1,
           "institutional": 1
         }
       ],
       "event_ids_citizen": [
+        10014,
         10009,
         10005,
         9999,
@@ -231622,10 +231639,7 @@
         9979,
         9977,
         9976,
-        9973,
-        9972,
-        9971,
-        9970
+        9973
       ]
     }
   }
