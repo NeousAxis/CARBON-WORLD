@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-03T21:12:50.278265+00:00",
-  "total_events": 10012,
+  "generated_at": "2026-12-04T00:10:32.095168+00:00",
+  "total_events": 10013,
   "total_burned": 8205016295,
-  "total_minted": 12276757099,
+  "total_minted": 12277361099,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10013,
+      "event_title": "President Trump Signs New Permitting Bill While His Administration Defies Court Order to Permit Wind Projects",
+      "event_url": "https://www.nrdc.org/press-releases/president-signs-permitting-bill-law",
+      "event_source": "NRDC News",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -4.19,
+      "confidence": 7,
+      "justification": "The actions increase emissions, block renewables, and undermine legal rights, yielding a strongly negative net impact. | Both actions significantly hinder climate mitigation and renewable energy, violate fundamental rights to health, scientific progress, and legal protection, and thus represent a net negative ethical impact.",
+      "tx_hash": "4vgmLLKk895NvYzqXP3PXkdyxUk8YCJP7hiBerXAfXjywaALyyk77Sae2ZhB96JGma5iqoq7TB37AEbRWCkHDLwY",
+      "created_at": "2026-12-04T00:10:28.576971+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Signing a permitting bill that eases approvals for fossil‑fuel projects, likely increasing greenhouse‑gas emissions and undermining clean‑energy transition.\", \"affected_sdgs\": [7, 9, 12, 13], \"violated_rights\": [\"UDHR Article 25\", \"UDHR Article 27\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"PB\"]}, {\"description\": \"Defying a court order to permit wind projects, blocking renewable‑energy development and violating the rule of law.\", \"affected_sdgs\": [7, 11, 13, 16], \"violated_rights\": [\"UDHR Article 8\", \"UDHR Article 27\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10012,
       "event_title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
@@ -231110,11 +231133,6 @@
     ],
     "supply_trend_7d": [
       {
-        "date": "2026-11-27",
-        "net_minted": 1597500,
-        "net_burned": 0
-      },
-      {
         "date": "2026-11-28",
         "net_minted": 1690780,
         "net_burned": 1321000
@@ -231143,6 +231161,11 @@
         "date": "2026-12-03",
         "net_minted": 9198250,
         "net_burned": 840000
+      },
+      {
+        "date": "2026-12-04",
+        "net_minted": 604000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -231166,6 +231189,7 @@
           9978
         ],
         "event_ids_negative": [
+          10013,
           10012,
           10011,
           10010,
@@ -231205,8 +231229,7 @@
           9973,
           9972,
           9971,
-          9970,
-          9969
+          9970
         ]
       },
       "UDHR": {
@@ -231217,6 +231240,7 @@
           9991
         ],
         "event_ids_negative": [
+          10013,
           10012,
           10011,
           10010,
@@ -231249,8 +231273,7 @@
           9975,
           9974,
           9973,
-          9971,
-          9969
+          9971
         ]
       },
       "ILO": {
@@ -231313,6 +231336,7 @@
           9978
         ],
         "event_ids_negative": [
+          10013,
           10012,
           10010,
           10007,
@@ -231329,8 +231353,7 @@
           9979,
           9977,
           9972,
-          9971,
-          9969
+          9971
         ]
       }
     },
@@ -231374,12 +231397,12 @@
         "burn_count": 0,
         "mint_count": 6,
         "event_ids": [
+          10013,
           10004,
           10002,
           9993,
           9977,
-          9970,
-          9969
+          9970
         ]
       },
       {
@@ -231501,9 +231524,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7719,
+      "total_mint": 7720,
       "direct_action": {
-        "count": 7075,
+        "count": 7076,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231520,11 +231543,6 @@
       "institutional": 33,
       "citizen_ratio": 0.25,
       "daily": [
-        {
-          "date": "2026-11-27",
-          "citizen": 2,
-          "institutional": 4
-        },
         {
           "date": "2026-11-28",
           "citizen": 1,
@@ -231554,6 +231572,11 @@
           "date": "2026-12-03",
           "citizen": 1,
           "institutional": 5
+        },
+        {
+          "date": "2026-12-04",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -231570,6 +231593,7 @@
         9974
       ],
       "event_ids_institutional": [
+        10013,
         10012,
         10011,
         10010,
@@ -231601,8 +231625,7 @@
         9973,
         9972,
         9971,
-        9970,
-        9969
+        9970
       ]
     }
   }
