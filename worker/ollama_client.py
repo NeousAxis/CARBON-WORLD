@@ -894,6 +894,35 @@ def call_analyst_b(system_prompt: str, user_message: str, context: str = "") -> 
     return _call_ollama_deep(system_prompt, user_message, context, num_predict=2500)
 
 
+def call_review_brief(system_prompt: str, user_message: str, context: str = "") -> Optional[dict]:
+    """
+    Call the writer of the French review brief (review_brief.py).
+
+    Claude (when ANTHROPIC_API_KEY is set) → Mistral Large → Mistral Small.
+    Groq and Cerebras are left out on purpose: their free-tier quota is what
+    the pipeline itself runs on, and a decision aid must never starve it. A
+    few briefs a day on Mistral cost fractions of a cent, logged in the
+    Mistral ledger like every other call.
+    """
+    result = _call_anthropic(
+        system_prompt, user_message, context,
+        max_tokens=ANTHROPIC_ANALYST_MAX_TOKENS, model=ANTHROPIC_ANALYST_B_MODEL, effort="low",
+    )
+    if result is not None:
+        return result
+    if not (MISTRAL_API_KEY and _provider_enabled("mistral")):
+        return None
+    # Headroom in case MISTRAL_MODEL is ever a reasoning model again (thinking
+    # tokens count against max_tokens)
+    result = _call_mistral(system_prompt, user_message, context, max_tokens=4000,
+                           model=MISTRAL_MODEL, delay=2, max_attempts=2)
+    if result is None and _provider_enabled("mistral"):
+        logger.info("Mistral Large failed for %s, trying %s", context, MISTRAL_ANALYST_B_MODEL)
+        result = _call_mistral(system_prompt, user_message, context, max_tokens=2000,
+                               model=MISTRAL_ANALYST_B_MODEL, delay=2, max_attempts=1)
+    return result
+
+
 def call_reconciler(system_prompt: str, user_message: str, context: str = "") -> Optional[dict]:
     """
     Call Reconciler — Qwen3 merging Analyst A and B verdicts.

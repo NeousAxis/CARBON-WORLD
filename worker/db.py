@@ -139,6 +139,9 @@ def _migrate_schema(conn: sqlite3.Connection) -> None:
         # Attempts of the follow-Analyst-B path (2026-10-19), apart from the
         # silent-B retries above
         "ALTER TABLE review_queue ADD COLUMN b_only_attempts INTEGER;",
+        # French decision aid shown on the /review card (review_brief.py,
+        # 2026-12-05): JSON with its own input hash, regenerated when stale.
+        "ALTER TABLE review_queue ADD COLUMN brief_fr TEXT;",
     ]
     for sql in migrations:
         try:
@@ -964,6 +967,23 @@ def _b_only_attempts(review_id: int) -> int:
     row = _get_conn().execute("SELECT b_only_attempts FROM review_queue WHERE id = ?",
                               (review_id,)).fetchone()
     return int(row[0] or 0) if row else 0
+
+
+def set_review_brief(review_id: int, brief_json: str) -> bool:
+    """Store the French decision brief of a still-pending review row.
+    One short UPDATE, no LLM call inside the transaction."""
+    try:
+        conn = _get_conn()
+        cur = conn.execute(
+            "UPDATE review_queue SET brief_fr = ? WHERE id = ? AND status = 'pending'",
+            (brief_json, review_id),
+        )
+        conn.commit()
+        return cur.rowcount == 1
+    except Exception as exc:
+        _rollback_quietly()
+        logger.error("Error storing review brief id=%d: %s", review_id, exc)
+        return False
 
 
 def get_open_rejection(review_id: int) -> Optional[dict]:
