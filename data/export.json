@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-04T18:07:19.759266+00:00",
-  "total_events": 10014,
+  "generated_at": "2026-12-05T00:05:42.038331+00:00",
+  "total_events": 10015,
   "total_burned": 8205016295,
-  "total_minted": 12277367699,
+  "total_minted": 12277373739,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10015,
+      "event_title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+      "event_url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+      "event_source": "The Conversation Global",
+      "decision": "MINT",
+      "amount_crbn": 6040,
+      "final_score": -2.75,
+      "confidence": 7,
+      "justification": "The refusal raises tension and threatens peace, outweighing limited security claims. | While the US argues the base deters aggression, the refusal to cede strategic islands escalates tension and undermines peace, outweighing any modest security benefit.",
+      "tx_hash": "4KzF4Qfbg5qXSHFxecNoMMiDvsfDq3GEbGPLNaid9qbubfkvhwpGWGx67bnF5n2WFhDRaCHiyWTYiKppMS8JVuja",
+      "created_at": "2026-12-05T00:05:38.971267+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Continued US presence is presented as a deterrent that may preserve regional stability.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Refusal to relinquish the islands heightens geopolitical tension and risks armed conflict in the Indian Ocean.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10014,
       "event_title": "LOCAL ELECTIONS 2026: EFF withdraws from Tshwane coalition, blaming ANC's attempt to 'control the city'",
@@ -231069,18 +231092,18 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 11,
-        "total_amount": 4371490
-      },
-      {
-        "country": "South Africa",
-        "count": 4,
-        "total_amount": 455200
+        "count": 12,
+        "total_amount": 4377530
       },
       {
         "country": "United Kingdom",
         "count": 4,
         "total_amount": 1760200
+      },
+      {
+        "country": "South Africa",
+        "count": 3,
+        "total_amount": 401100
       },
       {
         "country": "Sweden",
@@ -231117,36 +231140,36 @@
         "events": 3
       },
       {
-        "region": "North America",
-        "burn_ratio": 0.083,
-        "events": 12
+        "region": "Europe",
+        "burn_ratio": 0.091,
+        "events": 11
       },
       {
-        "region": "Europe",
-        "burn_ratio": 0.083,
-        "events": 12
+        "region": "North America",
+        "burn_ratio": 0.077,
+        "events": 13
       },
       {
         "region": "Africa",
         "burn_ratio": 0.0,
-        "events": 4
+        "events": 3
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Africa",
         "mint_ratio": 1.0,
-        "events": 4
+        "events": 3
       },
       {
         "region": "North America",
-        "mint_ratio": 0.917,
-        "events": 12
+        "mint_ratio": 0.923,
+        "events": 13
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.917,
-        "events": 12
+        "mint_ratio": 0.909,
+        "events": 11
       },
       {
         "region": "Latin America",
@@ -231155,11 +231178,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-11-28",
-        "net_minted": 1690780,
-        "net_burned": 1321000
-      },
       {
         "date": "2026-11-29",
         "net_minted": 3785200,
@@ -231189,6 +231207,11 @@
         "date": "2026-12-04",
         "net_minted": 610600,
         "net_burned": 0
+      },
+      {
+        "date": "2026-12-05",
+        "net_minted": 6040,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -231205,13 +231228,14 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 3,
-        "negative": 39,
+        "negative": 37,
         "event_ids_positive": [
           10009,
           9991,
           9978
         ],
         "event_ids_negative": [
+          10015,
           10014,
           10013,
           10012,
@@ -231247,20 +231271,18 @@
           9980,
           9979,
           9977,
-          9976,
-          9975,
-          9974,
-          9973
+          9976
         ]
       },
       "UDHR": {
         "positive": 2,
-        "negative": 34,
+        "negative": 32,
         "event_ids_positive": [
           10009,
           9991
         ],
         "event_ids_negative": [
+          10015,
           10014,
           10013,
           10012,
@@ -231291,10 +231313,7 @@
           9980,
           9979,
           9977,
-          9976,
-          9975,
-          9974,
-          9973
+          9976
         ]
       },
       "ILO": {
@@ -231378,12 +231397,12 @@
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 35,
-      "articles_processed": 42
+      "total_sources_used": 34,
+      "articles_processed": 40
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 42,
+      "total_events": 40,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -231525,9 +231544,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 39,
+      "total_mint": 37,
       "direct_action": {
-        "count": 39,
+        "count": 37,
         "pct": 100.0
       },
       "editorial_alarm": {
@@ -231540,9 +231559,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7721,
+      "total_mint": 7722,
       "direct_action": {
-        "count": 7077,
+        "count": 7078,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231555,15 +231574,10 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 12,
+      "citizen": 10,
       "institutional": 30,
-      "citizen_ratio": 0.286,
+      "citizen_ratio": 0.25,
       "daily": [
-        {
-          "date": "2026-11-28",
-          "citizen": 1,
-          "institutional": 4
-        },
         {
           "date": "2026-11-29",
           "citizen": 3,
@@ -231593,6 +231607,11 @@
           "date": "2026-12-04",
           "citizen": 1,
           "institutional": 1
+        },
+        {
+          "date": "2026-12-05",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -231605,11 +231624,10 @@
         9985,
         9984,
         9983,
-        9978,
-        9975,
-        9974
+        9978
       ],
       "event_ids_institutional": [
+        10015,
         10013,
         10012,
         10011,
@@ -231638,8 +231656,7 @@
         9980,
         9979,
         9977,
-        9976,
-        9973
+        9976
       ]
     }
   }
