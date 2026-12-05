@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-05T09:05:28.298910+00:00",
-  "total_events": 10018,
+  "generated_at": "2026-12-05T10:08:38.683390+00:00",
+  "total_events": 10019,
   "total_burned": 8205016295,
-  "total_minted": 12278440539,
+  "total_minted": 12279048789,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10019,
+      "event_title": "Trump signed the permitting bill into law. Here's what's next.",
+      "event_url": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
+      "event_source": "Canary Media",
+      "decision": "MINT",
+      "amount_crbn": 608250,
+      "final_score": -2.85,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] The permitting bill likely accelerates fossil‑fuel expansion, outweighing economic benefits. | While the bill streamlines permitting and may generate short‑term economic gains, it predominantly enables faster fossil‑fuel expansion, worsening climate change and public health, resulting in a net negative ethical outcome.",
+      "tx_hash": "3x6ZQMWdzpdnaR8rtaFfKk6NJs1XzNkSzPo4iYtt4sGpJGd3xQN3vG3vMuq7om6S7yGcYVWED932FdUcwwgKpd3d",
+      "created_at": "2026-12-05T10:08:35.463747+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Accelerated permitting reduces bureaucratic delays, creating jobs and boosting industrial growth.\", \"affected_sdgs\": [8, 9], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Faster permitting for fossil‑fuel projects increases greenhouse‑gas emissions and accelerates climate change.\", \"affected_sdgs\": [13, 7, 14, 15], \"violated_rights\": [], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"PB\"]}, {\"description\": \"Expanded fossil‑fuel development raises air pollution, threatening the right to health.\", \"affected_sdgs\": [3, 10], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 532000
+    },
     {
       "id": 10018,
       "event_title": "Underground fire hinders firefighting efforts in the Amazon rainforest",
@@ -231161,8 +231184,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 12,
-        "total_amount": 4377530
+        "count": 13,
+        "total_amount": 4985780
       },
       {
         "country": "United Kingdom",
@@ -231195,19 +231218,9 @@
         "country": "France",
         "count": 1,
         "total_amount": 1027200
-      },
-      {
-        "country": "Colombia",
-        "count": 1,
-        "total_amount": 1321000
       }
     ],
     "top_regions_sustainable": [
-      {
-        "region": "Latin America",
-        "burn_ratio": 0.25,
-        "events": 4
-      },
       {
         "region": "Europe",
         "burn_ratio": 0.091,
@@ -231215,8 +231228,13 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.077,
-        "events": 13
+        "burn_ratio": 0.071,
+        "events": 14
+      },
+      {
+        "region": "Latin America",
+        "burn_ratio": 0.0,
+        "events": 3
       },
       {
         "region": "Africa",
@@ -231226,24 +231244,24 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "Latin America",
+        "mint_ratio": 1.0,
+        "events": 3
+      },
+      {
         "region": "Africa",
         "mint_ratio": 1.0,
         "events": 3
       },
       {
         "region": "North America",
-        "mint_ratio": 0.923,
-        "events": 13
+        "mint_ratio": 0.929,
+        "events": 14
       },
       {
         "region": "Europe",
         "mint_ratio": 0.909,
         "events": 11
-      },
-      {
-        "region": "Latin America",
-        "mint_ratio": 0.75,
-        "events": 4
       }
     ],
     "supply_trend_7d": [
@@ -231279,31 +231297,31 @@
       },
       {
         "date": "2026-12-05",
-        "net_minted": 1072840,
+        "net_minted": 1681090,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 10017,
-      "event_title": "GERMANY: Human rights concerns in the 'ULM5' case",
+      "id": 10019,
+      "event_title": "Trump signed the permitting bill into law. Here's what's next.",
       "decision": "MINT",
-      "amount_crbn": 478000,
-      "final_score": -2.77,
+      "amount_crbn": 608250,
+      "final_score": -2.85,
       "confidence": 6,
-      "country": "Germany",
-      "region": "Europe",
-      "created_at": "2026-12-05T05:08:56.377977+00:00"
+      "country": "United States",
+      "region": "North America",
+      "created_at": "2026-12-05T10:08:35.463747+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 3,
-        "negative": 38,
+        "positive": 2,
+        "negative": 39,
         "event_ids_positive": [
           10009,
-          9991,
-          9978
+          9991
         ],
         "event_ids_negative": [
+          10019,
           10018,
           10017,
           10016,
@@ -231346,12 +231364,13 @@
       },
       "UDHR": {
         "positive": 2,
-        "negative": 33,
+        "negative": 34,
         "event_ids_positive": [
           10009,
           9991
         ],
         "event_ids_negative": [
+          10019,
           10018,
           10017,
           10016,
@@ -231426,11 +231445,9 @@
         ]
       },
       "Animal": {
-        "positive": 1,
+        "positive": 0,
         "negative": 5,
-        "event_ids_positive": [
-          9978
-        ],
+        "event_ids_positive": [],
         "event_ids_negative": [
           10012,
           10010,
@@ -231440,12 +231457,11 @@
         ]
       },
       "PB": {
-        "positive": 1,
-        "negative": 16,
-        "event_ids_positive": [
-          9978
-        ],
+        "positive": 0,
+        "negative": 17,
+        "event_ids_positive": [],
         "event_ids_negative": [
+          10019,
           10018,
           10013,
           10012,
@@ -231468,7 +231484,7 @@
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 32,
+      "total_sources_used": 31,
       "articles_processed": 41
     },
     "cache_hit_rate_7d": {
@@ -231512,18 +231528,6 @@
         ]
       },
       {
-        "name": "Finance",
-        "count": 4,
-        "burn_count": 1,
-        "mint_count": 3,
-        "event_ids": [
-          9999,
-          9988,
-          9987,
-          9978
-        ]
-      },
-      {
         "name": "Tech",
         "count": 3,
         "burn_count": 0,
@@ -231532,6 +231536,17 @@
           10018,
           10008,
           9989
+        ]
+      },
+      {
+        "name": "Finance",
+        "count": 3,
+        "burn_count": 0,
+        "mint_count": 3,
+        "event_ids": [
+          9999,
+          9988,
+          9987
         ]
       },
       {
@@ -231584,9 +231599,9 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 3,
+      "total_burn": 2,
       "direct_action": {
-        "count": 3,
+        "count": 2,
         "pct": 100.0
       },
       "editorial_consciousness": {
@@ -231614,9 +231629,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 38,
+      "total_mint": 39,
       "direct_action": {
-        "count": 38,
+        "count": 39,
         "pct": 100.0
       },
       "editorial_alarm": {
@@ -231629,9 +231644,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7725,
+      "total_mint": 7726,
       "direct_action": {
-        "count": 7081,
+        "count": 7082,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231644,9 +231659,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 11,
-      "institutional": 30,
-      "citizen_ratio": 0.268,
+      "citizen": 10,
+      "institutional": 31,
+      "citizen_ratio": 0.244,
       "daily": [
         {
           "date": "2026-11-29",
@@ -231681,7 +231696,7 @@
         {
           "date": "2026-12-05",
           "citizen": 1,
-          "institutional": 3
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -231694,10 +231709,10 @@
         9992,
         9985,
         9984,
-        9983,
-        9978
+        9983
       ],
       "event_ids_institutional": [
+        10019,
         10018,
         10016,
         10015,
