@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-05T00:05:42.038331+00:00",
-  "total_events": 10015,
+  "generated_at": "2026-12-05T02:07:42.193273+00:00",
+  "total_events": 10016,
   "total_burned": 8205016295,
-  "total_minted": 12277373739,
+  "total_minted": 12277914739,
   "pending_reviews": 15,
   "events": [
+    {
+      "id": 10016,
+      "event_title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+      "event_url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+      "event_source": "The Guardian Climate",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -2.56,
+      "confidence": 7,
+      "justification": "Expulsion curtails academic freedom and free expression, outweighing public‑order claims. | While the action is framed as protecting public order, it primarily curtails fundamental freedoms, harming education and climate advocacy. The negative impact on human rights outweighs the modest public‑order benefit.",
+      "tx_hash": "4inWKCLZfWcaMLmziBKJ9jgvt54vM1esjRW5QQsBTJtC4yv7qo4cu3vZ3E7KQdb2iGbjM9Tgj9wL18rfVYaRAMG",
+      "created_at": "2026-12-05T02:07:39.094213+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "France",
+      "region": "Europe",
+      "administration": "France-Renaissance",
+      "positive_aspects_json": "[{\"description\": \"French government cites public order concerns in expelling the academic\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Expulsion restricts academic freedom and freedom of expression, undermining education and climate activism\", \"affected_sdgs\": [4, 13, 16], \"violated_rights\": [\"UDHR Article 19\", \"UDHR Article 20\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10015,
       "event_title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
@@ -231106,9 +231129,9 @@
         "total_amount": 401100
       },
       {
-        "country": "Sweden",
-        "count": 2,
-        "total_amount": 842750
+        "country": "France",
+        "count": 1,
+        "total_amount": 541000
       },
       {
         "country": "Poland",
@@ -231210,20 +231233,20 @@
       },
       {
         "date": "2026-12-05",
-        "net_minted": 6040,
+        "net_minted": 547040,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 10013,
-      "event_title": "President Trump Signs New Permitting Bill While His Administration Defies Court Order to Permit Wind Projects",
+      "id": 10015,
+      "event_title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
       "decision": "MINT",
-      "amount_crbn": 604000,
-      "final_score": -4.19,
+      "amount_crbn": 6040,
+      "final_score": -2.75,
       "confidence": 7,
       "country": "United States",
       "region": "North America",
-      "created_at": "2026-12-04T00:10:28.576971+00:00"
+      "created_at": "2026-12-05T00:05:38.971267+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
@@ -231235,6 +231258,7 @@
           9978
         ],
         "event_ids_negative": [
+          10016,
           10015,
           10014,
           10013,
@@ -231270,8 +231294,7 @@
           9981,
           9980,
           9979,
-          9977,
-          9976
+          9977
         ]
       },
       "UDHR": {
@@ -231282,6 +231305,7 @@
           9991
         ],
         "event_ids_negative": [
+          10016,
           10015,
           10014,
           10013,
@@ -231312,8 +231336,7 @@
           9981,
           9980,
           9979,
-          9977,
-          9976
+          9977
         ]
       },
       "ILO": {
@@ -231326,7 +231349,7 @@
       },
       "CRC": {
         "positive": 1,
-        "negative": 9,
+        "negative": 8,
         "event_ids_positive": [
           10009
         ],
@@ -231338,8 +231361,7 @@
           9995,
           9988,
           9984,
-          9983,
-          9976
+          9983
         ]
       },
       "UNDRIP": {
@@ -231397,7 +231419,7 @@
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 34,
+      "total_sources_used": 33,
       "articles_processed": 40
     },
     "cache_hit_rate_7d": {
@@ -231559,9 +231581,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7722,
+      "total_mint": 7723,
       "direct_action": {
-        "count": 7078,
+        "count": 7079,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -231611,7 +231633,7 @@
         {
           "date": "2026-12-05",
           "citizen": 0,
-          "institutional": 1
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -231627,6 +231649,7 @@
         9978
       ],
       "event_ids_institutional": [
+        10016,
         10015,
         10013,
         10012,
@@ -231655,8 +231678,7 @@
         9981,
         9980,
         9979,
-        9977,
-        9976
+        9977
       ]
     }
   }
