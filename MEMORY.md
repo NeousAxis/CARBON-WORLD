@@ -4,6 +4,12 @@
 
 ---
 
+## 🔥 2026-12-05 (soir) : BURN, MINT, REJECT sur TOUTES les cartes de /review
+
+Cyril, sur une carte notée (A BURN, B MINT, réconciliateur MINT) qui affichait APPROVE / REVERSE MINT↔BURN / REJECT : « EST-CE QUE JE T'AI DEMANDÉ ? », puis « Oui, partout ». APPROVE voulait dire « la suggestion » (MINT ou BURN selon la carte), REVERSE l'inverse : illisible. Toutes les cartes affichent maintenant BURN, MINT et REJECT. Sur une carte notée, `resolve_review.py` traduit BURN/MINT en approve ou reverse de la suggestion (même écriture d'événement qu'avant, TX à 03:15) ; sur une carte rejetée, voir l'entrée suivante. La lecture conseillée de l'aide FR nomme directement BURN, MINT ou REJECT. L'API garde approve/reverse pour les scripts. Aucune carte NEUTRAL n'a jamais existé (vérifié en base), donc pas de cas sans suggestion.
+
+**Vérifié** : `tsc`, `next build` et 395 tests OK (dont `test_burn_mint_on_a_scored_card`).
+
 ## 🔥 2026-12-05 : BURN et MINT de retour sur les cartes rejetées de /review
 
 Cyril, sur une carte « Analyst rejected as not-actionable » qui ne proposait que CONFIRM REJECT, ANALYZE ANYWAY et REJECT : « A LA BASE C'ETAIT MOI QUI DEVAIT CONFIRMER LE BURN OU LE MINT DANS LE REVIEW ET CE N'EST PAS MOI QUI A CHANGE CA PUISQUE JE NE CODE PAS ». Ces boutons venaient de sessions Claude (`d90b2b61` le 13.10, `560df592` le 16.10), pas de lui.
