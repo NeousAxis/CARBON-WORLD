@@ -262,6 +262,9 @@ def write(event: dict) -> bool:
     if article.get("_b_only"):
         justification = ("[Analyst A judged it not actionable; Analyst B's verdict applied] "
                          + justification)[:500]
+    if article.get("_human_direction"):
+        justification = (f"[{article['_human_direction']} chosen by the human reviewer in /review; "
+                         "amount from the analysts' magnitude] " + justification)[:500]
     if event.get("_auto_resolved"):
         ar_v = event["_auto_resolved"]
         justification = (

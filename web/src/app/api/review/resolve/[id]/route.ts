@@ -4,7 +4,7 @@
  * Wraps the CLI `worker/resolve_review.py` via execFile (no shell injection).
  * Requires a valid session cookie — same auth pattern as /api/review/queue.
  *
- * Body:  { verdict: "approve" | "reverse" | "reject", reason?: string }
+ * Body:  { verdict: "approve" | "reverse" | "reject" | "burn" | "mint", reason?: string }
  * 200:   { ok: true, stdout: string }
  * 400:   { error: string }
  * 401:   { error: "Unauthorized" }
@@ -28,7 +28,8 @@ import path from "path";
 const execFileAsync = promisify(execFile);
 
 // Whitelist — "edit" intentionally excluded from v1 (add later if needed)
-const ALLOWED_VERDICTS = ["approve", "reverse", "reject"] as const;
+// burn / mint: direction chosen on an Analyst rejection card (2026-12-05)
+const ALLOWED_VERDICTS = ["approve", "reverse", "reject", "burn", "mint"] as const;
 type Verdict = (typeof ALLOWED_VERDICTS)[number];
 
 // Production paths on VPS Hetzner

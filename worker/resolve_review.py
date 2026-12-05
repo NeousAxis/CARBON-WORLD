@@ -136,7 +136,7 @@ def main() -> int:
     parser.add_argument("review_id", type=int, help="Review queue item ID")
     parser.add_argument(
         "verdict",
-        choices=["approve", "reverse", "reject", "edit"],
+        choices=["approve", "reverse", "reject", "edit", "burn", "mint"],
         help="Human decision",
     )
     parser.add_argument("--amount", type=int, default=None, help="Custom amount (for 'edit')")
@@ -178,6 +178,23 @@ def main() -> int:
     # analysis on the next pipeline run, any other verdict confirms the
     # rejection (see db.resolve_review).
     analyst_rejection = (suggested or "").upper() == "REJECT"
+    # burn / mint: the human names the direction. On an Analyst rejection the
+    # article goes back for a full analysis that prices it, with this
+    # direction imposed (main._pinned_events); on a scored card it is an
+    # approve or a reverse of the suggestion.
+    human_direction = None
+    if args.verdict in ("burn", "mint"):
+        human_direction = args.verdict.upper()
+        if analyst_rejection:
+            args.verdict = "reverse"
+        elif (suggested or "").upper() in ("BURN", "MINT"):
+            args.verdict = "approve" if suggested.upper() == human_direction else "reverse"
+            human_direction = None
+        else:
+            logger.error("Review #%d suggests %s: choose approve, reverse or reject.",
+                         args.review_id, suggested)
+            print(f"ERROR: review #{args.review_id} has no BURN/MINT suggestion.", file=sys.stderr)
+            return 1
     if analyst_rejection:
         final_decision = None
         final_amount = 0
@@ -208,7 +225,7 @@ def main() -> int:
     # failure so the web route returns 500 and the UI surfaces it instead of
     # showing "Done" while the row stays pending.
     if not resolve_review(args.review_id, args.verdict, final_amount, args.reason,
-                          event_data=event_data):
+                          event_data=event_data, human_direction=human_direction):
         if (not any(r["id"] == args.review_id for r in get_pending_reviews())
                 and get_open_rejection(args.review_id) is None):
             logger.info("Review #%d not found (or already resolved).", args.review_id)
@@ -231,7 +248,11 @@ def main() -> int:
             "Review #%d sent back for a full analysis on the next pipeline run.",
             args.review_id,
         )
-        print(f"Review #{args.review_id} queued for re-analysis on the next pipeline run.")
+        if human_direction:
+            print(f"Review #{args.review_id} queued: {human_direction} on the next pipeline run, "
+                  "priced by its analysis.")
+        else:
+            print(f"Review #{args.review_id} queued for re-analysis on the next pipeline run.")
         export_events()
         return 0
 

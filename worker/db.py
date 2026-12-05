@@ -142,6 +142,9 @@ def _migrate_schema(conn: sqlite3.Connection) -> None:
         # French decision aid shown on the /review card (review_brief.py,
         # 2026-12-05): JSON with its own input hash, regenerated when stale.
         "ALTER TABLE review_queue ADD COLUMN brief_fr TEXT;",
+        # BURN or MINT chosen by Cyril on an Analyst rejection card (2026-12-05):
+        # the re-analysis prices the article, his direction is imposed
+        "ALTER TABLE review_queue ADD COLUMN human_direction TEXT;",
     ]
     for sql in migrations:
         try:
@@ -595,6 +598,7 @@ def resolve_review(
     human_amount: Optional[int] = None,
     human_reason: Optional[str] = None,
     event_data: Optional[dict] = None,
+    human_direction: Optional[str] = None,
 ) -> bool:
     """
     Mark a review as resolved. If human_verdict is 'approve' or 'reverse' or 'edit',
@@ -610,7 +614,18 @@ def resolve_review(
     event_data: the full carbon_events row to insert when the event is
     promoted (resolve_review.py builds it from the stored verdicts). Keys it
     omits fall back to a minimal row (final_score 0, confidence 10).
+
+    human_direction: 'BURN' or 'MINT' chosen by the human on an Analyst
+    rejection (only with human_verdict 'reverse'). The row goes to
+    'reanalyze' like ANALYZE ANYWAY, and the next pipeline run writes the
+    event in this direction, priced by the re-analysis (main._pinned_events).
     """
+    if human_direction is not None:
+        human_direction = str(human_direction).upper()
+        if human_direction not in ("BURN", "MINT") or human_verdict != "reverse":
+            logger.warning("resolve_review: invalid human_direction %r with %r for id=%d",
+                           human_direction, human_verdict, review_id)
+            return False
     try:
         conn = _get_conn()
         row = conn.execute(
@@ -698,6 +713,11 @@ def resolve_review(
                      classify_rejection(rejection_reason(row["analyst_a_verdict"])),
                      1 if b_decision(b_now) in ("BURN", "MINT") else 0, review_id),
                 )
+            if status == "reanalyze":
+                # Set or cleared: a plain ANALYZE ANYWAY leaves the direction
+                # to the analysts
+                conn.execute("UPDATE review_queue SET human_direction = ? WHERE id = ?",
+                             (human_direction, review_id))
             conn.commit()
             logger.info(
                 "Analyst rejection id=%d -> %s (human verdict: %s).",
@@ -1268,7 +1288,8 @@ def requeue_review(review_id: int, data: dict, expected_status: Optional[str] = 
     keys; absent keys are left untouched. With expected_status, the row is
     updated only while it is still in that status (returns False otherwise).
     """
-    sets = ["status = 'pending'", "resolved_at = NULL"]
+    # A card back in the human queue waits for a fresh decision
+    sets = ["status = 'pending'", "resolved_at = NULL", "human_direction = NULL"]
     params: list = []
     for key in ("analyst_a_verdict", "analyst_b_verdict", "reconciler_verdict"):
         if key in data:
@@ -1314,7 +1335,7 @@ def get_reanalysis_articles() -> list[dict]:
         rows = conn.execute(
             """
             SELECT q.id, q.event_title, q.event_url, q.event_source, q.created_at,
-                   r.description
+                   q.human_direction, r.description
             FROM review_queue q
             LEFT JOIN raw_articles r ON r.url = q.event_url
             WHERE q.status = 'reanalyze'
@@ -1333,6 +1354,9 @@ def get_reanalysis_articles() -> list[dict]:
             "published": row["created_at"],
             "_human_validated": True,
             "_review_id": row["id"],
+            # BURN/MINT chosen by the human, imposed on the re-analysis
+            "_human_direction": (row["human_direction"]
+                                 if row["human_direction"] in ("BURN", "MINT") else None),
         }
         for row in rows
     ]
@@ -1355,21 +1379,27 @@ def settle_reanalysis(articles: list[dict]) -> None:
             try:
                 conn = _get_conn()
                 conn.execute(
-                    "UPDATE review_queue SET status = 'reanalyzed' "
+                    "UPDATE review_queue SET status = 'reanalyzed', "
+                    "final_decision = COALESCE(?, final_decision) "
                     "WHERE id = ? AND status = 'reanalyze'",
-                    (review_id,),
+                    (article.get("_human_direction"), review_id),
                 )
                 conn.commit()
             except Exception as exc:
                 _rollback_quietly()
                 logger.error("Error closing re-analysed review id=%d: %s", review_id, exc)
             continue
+        direction = article.get("_human_direction")
+        concern = (
+            f"Your {direction} could not be applied: neither analyst produced a "
+            "reading to price it this run. Choose again or reject it."
+            if direction else
+            "Re-analysis after your validation produced no BURN/MINT verdict "
+            "(neutral, or an analyst call failed). Send it again or reject it."
+        )
         if requeue_review(
             review_id,
-            {"sentinel_concern": (
-                "Re-analysis after your validation produced no BURN/MINT verdict "
-                "(neutral, or an analyst call failed). Send it again or reject it."
-            )},
+            {"sentinel_concern": concern},
             expected_status="reanalyze",
         ):
             logger.info(

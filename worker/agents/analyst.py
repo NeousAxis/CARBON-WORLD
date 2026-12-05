@@ -132,6 +132,11 @@ def analyze(article: dict) -> Optional[dict]:
     if not result.get("validation", True):
         reason = result.get("reason", "rejected by analyst")
         logger.info("Analyst rejected '%s': %s", title[:60], reason[:100])
+        if article.get("_human_direction"):
+            # The human already chose BURN or MINT: no hand-back. Analyst B's
+            # reading prices it instead (main._pinned_events).
+            article["_pinned_a_rejection"] = result
+            return None
         if article.get("_human_validated"):
             # The human already overruled one rejection of this article: hand
             # their own row back with the new reasoning rather than looping.
