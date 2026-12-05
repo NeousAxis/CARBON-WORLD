@@ -236,6 +236,50 @@ def _b_only_pairs(articles: list[dict]) -> list[dict]:
             for a in articles if a.get("_b_verdict")]
 
 
+def _pinned_events(articles: list[dict], results_a: list[dict],
+                   results_b: list[dict]) -> list[dict]:
+    """Events for the articles on which Cyril chose BURN or MINT in /review
+    (Analyst rejection cards, 2026-12-05). His direction is the decision; the
+    analysts' reading only prices it, with the magnitude-driven amount every
+    event gets (scorer._compute_magnitude_amount). A's reading first, B's when
+    A rejected the article again or failed. Neither: no event, and
+    db.settle_reanalysis hands the card back to him. Reconciler, Sentinel and
+    the learned resolver are skipped: a human decided."""
+    from agents.scorer import _compute_magnitude_amount
+    by_a = {r["article"].get("link", ""): r["analysis"] for r in results_a}
+    by_b = {r["article"].get("link", ""): r["analysis"] for r in results_b}
+    events: list[dict] = []
+    for article in articles:
+        direction = article.get("_human_direction")
+        if direction not in ("BURN", "MINT"):
+            continue
+        link = article.get("link", "")
+        base = by_a.get(link) or by_b.get(link)
+        if not base:
+            logger.warning("No analysis to price the human %s on '%s': card handed back.",
+                           direction, article.get("title", "")[:60])
+            continue
+        analysis = dict(base)
+        analysis["decision"] = direction
+        analysis["amount_cbwd"] = _compute_magnitude_amount(analysis)
+        # Human override marker, the same as a REVERSE click (resolve_review.py)
+        analysis["final_score"] = 0.0
+        analysis["confidence"] = 10
+        events.append({
+            "article": article,
+            "analysis": analysis,
+            "_analyst_a": by_a.get(link) or article.get("_pinned_a_rejection"),
+            "_analyst_b": by_b.get(link),
+            "_disagreement": False,
+            "_reconciler_reason": f"human_direction_{direction}",
+            "_needs_review": False,
+        })
+        logger.info("Human %s on '%s': %d CBWD (priced by Analyst %s).",
+                    direction, article.get("title", "")[:60], analysis["amount_cbwd"],
+                    "A" if link in by_a else "B")
+    return events
+
+
 def _merge_ab_by_url(results_a: list[dict], results_b: list[dict]) -> list[dict]:
     """
     Match Analyst A and Analyst B outputs by article URL.
@@ -406,6 +450,16 @@ def main() -> int:
         # Even on a crash: the A rejections already made are recorded (with no
         # B verdict they wait in 'awaiting_b' instead of being re-analysed).
         b_only_articles += _route_analyst_rejections(valid_articles, results_b)
+
+    # BURN/MINT chosen by Cyril on a rejection card: written in his direction
+    # now, kept out of the reconciler, Sentinel and scorer
+    pinned_articles = [a for a in reanalysis_articles if a.get("_human_direction")]
+    if pinned_articles:
+        pinned_links = {a.get("link", "") for a in pinned_articles}
+        pinned_saved = write_batch(_pinned_events(pinned_articles, results_a, results_b))
+        logger.info("Human BURN/MINT choices: %d of %d written.", pinned_saved, len(pinned_articles))
+        results_a = [r for r in results_a if r["article"].get("link", "") not in pinned_links]
+        results_b = [r for r in results_b if r["article"].get("link", "") not in pinned_links]
 
     # Merge by URL — both analysts must have spoken
     ab_pairs = _merge_ab_by_url(results_a, results_b) + _b_only_pairs(b_only_articles)

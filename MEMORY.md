@@ -4,9 +4,17 @@
 
 ---
 
+## 🔥 2026-12-05 : BURN et MINT de retour sur les cartes rejetées de /review
+
+Cyril, sur une carte « Analyst rejected as not-actionable » qui ne proposait que CONFIRM REJECT, ANALYZE ANYWAY et REJECT : « A LA BASE C'ETAIT MOI QUI DEVAIT CONFIRMER LE BURN OU LE MINT DANS LE REVIEW ET CE N'EST PAS MOI QUI A CHANGE CA PUISQUE JE NE CODE PAS ». Ces boutons venaient de sessions Claude (`d90b2b61` le 13.10, `560df592` le 16.10), pas de lui.
+
+**Maintenant** : une carte rejetée offre BURN, MINT et REJECT. BURN ou MINT met la ligne en `reanalyze` avec `review_queue.human_direction` ; le run suivant fait lire l'article par A et B, puis `main._pinned_events` écrit l'événement dans SA direction. Le montant vient de la lecture des analystes (`scorer._compute_magnitude_amount`, la même fonction que pour tout événement), lecture de A d'abord, de B si A rejette encore. Réconciliateur, sentinelle et auto-résolveur ne voient pas ces articles : un humain a décidé. Marqueur d'override comme pour un REVERSE (score 0, confiance 10), justification préfixée « [BURN chosen by the human reviewer in /review…] ». Si aucun des deux analystes ne lit l'article, la carte revient avec « Your BURN could not be applied… » et sans direction. REJECT confirme le rejet. Le CLI accepte aussi `burn` / `mint` sur une carte notée (traduit en approve ou reverse).
+
+**Vérifié** : 9 tests (`test_human_direction.py`), 394 au total ; `tsc` OK. Sur une copie de la base de prod, vrais analystes, Solana bouchonné : #842 cliqué BURN → BURN 54 100 CBWD, #839 cliqué MINT → MINT 60 400 CBWD, lignes fermées en `reanalyzed` avec `final_decision`.
+
 ## 🇫🇷 2026-12-05 : aide à la décision en français sur chaque carte /review
 
-Cyril : « Dans les Review: ajoute un descriptif en FR pour m'aider à décider si ça doit être un Burn ou un Mint ». Chaque carte de /review porte maintenant un bloc AIDE À LA DÉCISION : ce qui s'est passé, arguments pour un BURN, arguments pour un MINT, le point à trancher, et une lecture conseillée qui nomme le bouton à cliquer (APPROVE, REVERSE, REJECT, ou pour un rejet de l'analyste CONFIRM REJECT / ANALYZE ANYWAY).
+Cyril : « Dans les Review: ajoute un descriptif en FR pour m'aider à décider si ça doit être un Burn ou un Mint ». Chaque carte de /review porte maintenant un bloc AIDE À LA DÉCISION : ce qui s'est passé, arguments pour un BURN, arguments pour un MINT, le point à trancher, et une lecture conseillée qui nomme le bouton à cliquer (APPROVE, REVERSE, REJECT, ou pour un rejet de l'analyste BURN / MINT / REJECT depuis l'entrée suivante).
 
 **Comment** : `worker/review_brief.py`, lancé par `run_vps.sh` après le pipeline (étape à part, un échec ne bloque ni l'export ni le push). Un appel LLM par ligne en attente, stocké dans `review_queue.brief_fr` (JSON avec son hash d'entrée : régénéré quand une réanalyse réécrit les verdicts). Route `call_review_brief` : Claude Haiku si la clé est là (c'est le cas sur le VPS), sinon Mistral Large puis Small. Groq et Cerebras exclus pour ne jamais prendre de quota au pipeline. Prompt en anglais, valeurs en français (exception voulue à la règle « sorties LLM en anglais » : texte destiné à Cyril, jamais relu par le pipeline). Tirets séparateurs retirés en post-traitement. Entrée = verdicts A/B/réconciliateur + texte de l'article s'il a été gardé, titre et textes passés par `sanitize`. Le prompt vise les erreurs connues : juger l'acte et pas le problème combattu, l'acte de justice et pas le méfait allégué, et signaler les contradictions entre raisonnement et décision.
 

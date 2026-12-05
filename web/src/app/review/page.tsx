@@ -82,12 +82,11 @@ function parseBrief(raw: string | null | undefined): Brief | null {
   };
 }
 
-// Which of the card's buttons carries out the brief's lean. On an Analyst
-// rejection only NOT_ACTIONABLE (no concrete act) confirms it: a concrete act
-// whose direction is unclear still goes to the full analysis.
+// Which of the card's buttons carries out the brief's lean. An Analyst
+// rejection card offers BURN, MINT and REJECT directly.
 function leanButton(lean: BriefLean, suggested: string, isAnalystRejection: boolean): string {
   const scored = lean === "BURN" || lean === "MINT";
-  if (isAnalystRejection) return lean === "NOT_ACTIONABLE" ? "CONFIRM REJECT" : "ANALYZE ANYWAY";
+  if (isAnalystRejection) return scored ? lean : "REJECT";
   if (!scored) return "REJECT";
   return lean === suggested ? "APPROVE" : "REVERSE MINT↔BURN";
 }
@@ -188,7 +187,7 @@ function DecisionBrief({
 // ReviewCard — with inline Approve / Reverse / Reject buttons
 // ---------------------------------------------------------------------------
 
-type ResolveVerdict = "approve" | "reverse" | "reject";
+type ResolveVerdict = "approve" | "reverse" | "reject" | "burn" | "mint";
 
 interface ResolveResult {
   kind: "ok" | "err";
@@ -237,10 +236,10 @@ function ReviewCard({
     b.decision !== undefined &&
     a.decision === b.decision;
 
-  // Analyst rejection ("not actionable"): it reaches /review only when Analyst
-  // B scored the article BURN or MINT. CONFIRM REJECT and REJECT confirm the
-  // rejection, ANALYZE ANYWAY sends the article to a full analysis on the next
-  // pipeline run (worker/db.py resolve_review).
+  // Analyst rejection ("not actionable"): the reviewer chooses BURN or MINT
+  // directly. The article is analysed on the next pipeline run, which prices
+  // it and writes the event in the chosen direction (worker/main.py
+  // _pinned_events). REJECT confirms the rejection.
   const isAnalystRejection = item.suggested_decision === "REJECT";
 
   const resolved = result?.kind === "ok";
@@ -418,35 +417,70 @@ function ReviewCard({
 
         {/* Action buttons */}
         <div className="flex gap-2">
-          <button
-            onClick={() => requestResolve("approve")}
-            disabled={resolved || busy !== null}
-            className="px-3 py-2 text-xs font-bold"
-            style={{
-              backgroundColor: resolved || busy !== null ? undefined : "#B6FFCE",
-              color: "#0A1A0E",
-              fontFamily: "'JetBrains Mono', monospace",
-              cursor: busy === "approve" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
-              opacity: resolved || (busy !== null && busy !== "approve") ? 0.5 : 1,
-            }}
-          >
-            {busy === "approve" ? "Executing…" : isAnalystRejection ? "CONFIRM REJECT" : "APPROVE"}
-          </button>
+          {isAnalystRejection ? (
+            <>
+            <button
+              onClick={() => requestResolve("burn")}
+              disabled={resolved || busy !== null}
+              className="px-3 py-2 text-xs font-bold"
+              style={{
+                backgroundColor: resolved || busy !== null ? undefined : "#B6FFCE",
+                color: "#0A1A0E",
+                fontFamily: "'JetBrains Mono', monospace",
+                cursor: busy === "burn" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
+                opacity: resolved || (busy !== null && busy !== "burn") ? 0.5 : 1,
+              }}
+            >
+              {busy === "burn" ? "Executing…" : "BURN"}
+            </button>
+            <button
+              onClick={() => requestResolve("mint")}
+              disabled={resolved || busy !== null}
+              className="px-3 py-2 text-xs font-bold"
+              style={{
+                backgroundColor: resolved || busy !== null ? undefined : "#FF5C33",
+                color: "#FFFFFF",
+                fontFamily: "'JetBrains Mono', monospace",
+                cursor: busy === "mint" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
+                opacity: resolved || (busy !== null && busy !== "mint") ? 0.5 : 1,
+              }}
+            >
+              {busy === "mint" ? "Executing…" : "MINT"}
+            </button>
+            </>
+          ) : (
+            <>
+            <button
+              onClick={() => requestResolve("approve")}
+              disabled={resolved || busy !== null}
+              className="px-3 py-2 text-xs font-bold"
+              style={{
+                backgroundColor: resolved || busy !== null ? undefined : "#B6FFCE",
+                color: "#0A1A0E",
+                fontFamily: "'JetBrains Mono', monospace",
+                cursor: busy === "approve" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
+                opacity: resolved || (busy !== null && busy !== "approve") ? 0.5 : 1,
+              }}
+            >
+              {busy === "approve" ? "Executing…" : "APPROVE"}
+            </button>
 
-          <button
-            onClick={() => requestResolve("reverse")}
-            disabled={resolved || busy !== null}
-            className="px-3 py-2 text-xs font-bold"
-            style={{
-              backgroundColor: resolved || busy !== null ? undefined : "#FF8400",
-              color: "#111111",
-              fontFamily: "'JetBrains Mono', monospace",
-              cursor: busy === "reverse" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
-              opacity: resolved || (busy !== null && busy !== "reverse") ? 0.5 : 1,
-            }}
-          >
-            {busy === "reverse" ? "Executing…" : isAnalystRejection ? "ANALYZE ANYWAY" : "REVERSE MINT↔BURN"}
-          </button>
+            <button
+              onClick={() => requestResolve("reverse")}
+              disabled={resolved || busy !== null}
+              className="px-3 py-2 text-xs font-bold"
+              style={{
+                backgroundColor: resolved || busy !== null ? undefined : "#FF8400",
+                color: "#111111",
+                fontFamily: "'JetBrains Mono', monospace",
+                cursor: busy === "reverse" ? "wait" : resolved || busy !== null ? "not-allowed" : "pointer",
+                opacity: resolved || (busy !== null && busy !== "reverse") ? 0.5 : 1,
+              }}
+            >
+              {busy === "reverse" ? "Executing…" : "REVERSE MINT↔BURN"}
+            </button>
+            </>
+          )}
 
           <button
             onClick={() => requestResolve("reject")}
