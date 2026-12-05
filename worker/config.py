@@ -52,7 +52,16 @@ CEREBRAS_MODEL: str = os.getenv("CEREBRAS_MODEL", "gpt-oss-120b")
 # triage is shallow and high-volume, so Ministral 8B ($0.15/$0.15) keeps that
 # cost down without touching analysis quality.
 MISTRAL_API_KEY: str = os.getenv("MISTRAL_API_KEY", "")
-MISTRAL_MODEL: str = os.getenv("MISTRAL_MODEL", "mistral-large-latest")
+#
+# Pinned to the dated Large 3 id, not "mistral-large-latest": in early December
+# 2026 that alias moved to Mistral Large 4, a reasoning model whose thinking
+# (minimum effort "low", "none" refused) eats the 2000-token analyst budget
+# before any answer is written. Every Analyst A call that fell back to Mistral
+# failed and the runs saved 0 or 1 event (VPS logs, at least since 2026-12-04
+# 17:00). Large 3 answers the same prompt in ~10 s with a full verdict
+# (checked live 2026-12-05). Move to Large 4 only on purpose, with a bigger
+# max_tokens and an A/B of the verdicts.
+MISTRAL_MODEL: str = os.getenv("MISTRAL_MODEL", "mistral-large-2512")
 MISTRAL_FAST_MODEL: str = os.getenv("MISTRAL_FAST_MODEL", "ministral-8b-latest")
 
 # MISTRAL_ANALYST_B_MODEL keeps the dual reading actually dual.

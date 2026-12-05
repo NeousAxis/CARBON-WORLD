@@ -48,6 +48,7 @@ LEDGER_PATH = os.path.join(
 # Fetched from mistral.ai/pricing/api on 2026-08-22.
 PRICES = {
     "mistral-large-latest": (0.50, 1.50),
+    "mistral-large-2512": (0.50, 1.50),  # Large 3, pinned as MISTRAL_MODEL since 2026-12-05
     "mistral-small-latest": (0.15, 0.60),
     "ministral-8b-latest": (0.15, 0.15),
     "ministral-3b-latest": (0.10, 0.10),
