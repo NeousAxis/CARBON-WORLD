@@ -23,19 +23,46 @@ git reset --hard origin/main --quiet
 
 AFTER=$(git rev-parse HEAD)
 
-# Detect frontend or RSS source list changes (ignore web/data/ which is just runtime export)
-if [ "$BEFORE" != "$AFTER" ]; then
-  CHANGED=$(git diff --name-only "$BEFORE" "$AFTER" -- "web/" ":(exclude)web/data/" "worker/rss_fetcher.py" | head -1)
-  if [ -n "$CHANGED" ]; then
-    echo "Frontend or RSS source list changed, regenerating sources.json and rebuilding Next.js..."
-    python3 scripts/export_sources.py
-    cd web
-    npm install --no-audit --no-fund --silent
+# Rebuild the frontend when web/ (or the RSS source list) differs from the
+# commit the live site was last built from, not merely from the previous HEAD.
+# On 2026-12-05 the 19:00 build failed (ENOTEMPTY: the running server writes
+# ISR pages into .next while the build cleans it); the next runs saw no web/
+# diff between their own BEFORE and AFTER, so the change never went live, and
+# set -e had also killed that run's pipeline. Now a failed build is retried
+# once in place, the run goes on to the pipeline, and the next run retries.
+BUILT_FILE="data/web_built_commit"
+BUILT=$(cat "$BUILT_FILE" 2>/dev/null || true)
+if [ -z "$BUILT" ] || ! git cat-file -e "$BUILT^{commit}" 2>/dev/null; then
+  BUILT="$BEFORE"
+fi
+# Persist the base before building, so a failed build still leaves the next
+# run something to compare against
+echo "$BUILT" > "$BUILT_FILE"
+
+build_web() {
+  python3 scripts/export_sources.py || return 1
+  (
+    cd web || exit 1
+    npm install --no-audit --no-fund --silent || exit 1
+    npm run build && exit 0
+    echo "=== Next.js build failed, retrying once at $(date -Iseconds) ==="
     npm run build
-    cd ..
-    sudo -n systemctl restart carbon-web && echo "carbon-web restarted"
+  )
+}
+
+if [ "$BUILT" != "$AFTER" ]; then
+  CHANGED=$(git diff --name-only "$BUILT" "$AFTER" -- "web/" ":(exclude)web/data/" "worker/rss_fetcher.py" | head -1)
+  if [ -n "$CHANGED" ]; then
+    echo "Frontend or RSS source list changed since the live build ($BUILT), regenerating sources.json and rebuilding Next.js..."
+    if build_web && sudo -n systemctl restart carbon-web; then
+      echo "$AFTER" > "$BUILT_FILE"
+      echo "carbon-web restarted"
+    else
+      echo "=== WARNING: frontend build or restart failed at $(date -Iseconds), the site keeps the previous build; the next run retries ==="
+    fi
   else
     echo "Only data/non-frontend changes, skipping rebuild"
+    echo "$AFTER" > "$BUILT_FILE"
   fi
 fi
 

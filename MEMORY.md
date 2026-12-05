@@ -10,6 +10,8 @@ Cyril, sur une carte notée (A BURN, B MINT, réconciliateur MINT) qui affichait
 
 **Vérifié** : `tsc`, `next build` et 395 tests OK (dont `test_burn_mint_on_a_scored_card`).
 
+**En ligne le 05.12 à 22:58**, vérifié dans son navigateur : les 7 cartes (notée #2293 et rejetées) affichent BURN, MINT, REJECT. La reconstruction du run de 19:00 avait échoué (`ENOTEMPTY ... rmdir .next/server/app/event/3444.segments`, le serveur en marche écrit dans `.next` pendant que le build le nettoie) ; relancée à la main sous le verrou du pipeline. **Piège du launcher** : `run_vps.sh` ne reconstruit que si `web/` a changé entre HEAD avant et après le pull, donc un build raté n'est jamais retenté par les runs suivants ; et avec `set -e` l'échec du build arrête tout le run (pipeline de 19:00 sauté). **Corrigé le soir même** (`fix/launcher-retry-failed-build`) : le launcher compare `web/` au commit du dernier build réussi (`data/web_built_commit`, ignoré par git), retente un build raté une fois sur place, continue vers le pipeline si le build échoue encore, et le run suivant retente. Simulé sur le VPS avec npm, sudo et python3 bouchonnés (6 scénarios : échec double puis reprise au run suivant, échec puis reprise sur place, changement hors web, premier run sans fichier témoin).
+
 ## 🔥 2026-12-05 : BURN et MINT de retour sur les cartes rejetées de /review
 
 Cyril, sur une carte « Analyst rejected as not-actionable » qui ne proposait que CONFIRM REJECT, ANALYZE ANYWAY et REJECT : « A LA BASE C'ETAIT MOI QUI DEVAIT CONFIRMER LE BURN OU LE MINT DANS LE REVIEW ET CE N'EST PAS MOI QUI A CHANGE CA PUISQUE JE NE CODE PAS ». Ces boutons venaient de sessions Claude (`d90b2b61` le 13.10, `560df592` le 16.10), pas de lui.
