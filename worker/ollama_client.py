@@ -178,6 +178,40 @@ def _parse_json_response(raw: str, context: str) -> Optional[dict]:
     return None
 
 
+def _join_content_chunks(chunks: list) -> str:
+    """
+    Flatten a chunked `content` into the answer text.
+
+    Since early December 2026 `mistral-large-latest` answers with `content` as
+    a list: a {"type": "thinking", ...} chunk followed by {"type": "text",
+    "text": ...}. The JSON parser expects a string, so every Analyst A call that
+    fell back to Mistral failed with "expected string or bytes-like object, got
+    'list'" and the run saved nothing (seen on every run kept in the VPS logs,
+    at least since 2026-12-04 17:00). config.MISTRAL_MODEL is now pinned to
+    Large 3, which answers with a plain string; this stays as a guard for any
+    reasoning model a route may use. Keep the text chunks, drop the thinking;
+    if there is no text chunk, fall back to the thinking text, where the parser
+    can still find a JSON block.
+    """
+    texts, thinking = [], []
+    for chunk in chunks:
+        if isinstance(chunk, str):
+            texts.append(chunk)
+        elif isinstance(chunk, dict):
+            if chunk.get("type") == "text" and isinstance(chunk.get("text"), str):
+                texts.append(chunk["text"])
+            elif chunk.get("type") == "thinking":
+                inner = chunk.get("thinking")
+                if isinstance(inner, str):
+                    thinking.append(inner)
+                elif isinstance(inner, list):
+                    thinking.extend(
+                        c.get("text", "") for c in inner
+                        if isinstance(c, dict) and isinstance(c.get("text"), str)
+                    )
+    return "".join(texts) or "\n".join(thinking)
+
+
 def _extract_content(data: dict, provider: str, context: str) -> str:
     """
     Defensively pull the assistant text out of an OpenAI-compatible response.
@@ -198,6 +232,8 @@ def _extract_content(data: dict, provider: str, context: str) -> str:
         return ""
     message = choices[0].get("message") or {}
     content = message.get("content")
+    if isinstance(content, list):
+        content = _join_content_chunks(content)
     if content:
         return content
     # Some reasoning models leave `content` empty and put the text in a
@@ -856,6 +892,35 @@ def call_analyst_b(system_prompt: str, user_message: str, context: str = "") -> 
             delay=10,
         )
     return _call_ollama_deep(system_prompt, user_message, context, num_predict=2500)
+
+
+def call_review_brief(system_prompt: str, user_message: str, context: str = "") -> Optional[dict]:
+    """
+    Call the writer of the French review brief (review_brief.py).
+
+    Claude (when ANTHROPIC_API_KEY is set) → Mistral Large → Mistral Small.
+    Groq and Cerebras are left out on purpose: their free-tier quota is what
+    the pipeline itself runs on, and a decision aid must never starve it. A
+    few briefs a day on Mistral cost fractions of a cent, logged in the
+    Mistral ledger like every other call.
+    """
+    result = _call_anthropic(
+        system_prompt, user_message, context,
+        max_tokens=ANTHROPIC_ANALYST_MAX_TOKENS, model=ANTHROPIC_ANALYST_B_MODEL, effort="low",
+    )
+    if result is not None:
+        return result
+    if not (MISTRAL_API_KEY and _provider_enabled("mistral")):
+        return None
+    # Headroom in case MISTRAL_MODEL is ever a reasoning model again (thinking
+    # tokens count against max_tokens)
+    result = _call_mistral(system_prompt, user_message, context, max_tokens=4000,
+                           model=MISTRAL_MODEL, delay=2, max_attempts=2)
+    if result is None and _provider_enabled("mistral"):
+        logger.info("Mistral Large failed for %s, trying %s", context, MISTRAL_ANALYST_B_MODEL)
+        result = _call_mistral(system_prompt, user_message, context, max_tokens=2000,
+                               model=MISTRAL_ANALYST_B_MODEL, delay=2, max_attempts=1)
+    return result
 
 
 def call_reconciler(system_prompt: str, user_message: str, context: str = "") -> Optional[dict]:

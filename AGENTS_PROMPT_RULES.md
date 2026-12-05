@@ -124,10 +124,20 @@ Chaque entrée suit le format : **Symptôme → Cause → Fix / à surveiller �
 - **Fix** : la fast-path se déclenche désormais sur `decision_a == decision_b` **seul** — direction unanime gardée inconditionnellement, seuls les scores moyennés ; le LLM arbitre est réservé aux vrais **désaccords de direction**. Confiance haute si écart ≤1.5 (`consensus`), sinon `consensus_wide_gap` garde la conf moyennée honnête. Fix de **control-flow**, pas de prompt → pas d'A/B requis.
 - **Validation** : unit test — BURN unanime à écart de score 3.0 reste BURN 7.5 sans appel LLM (était flippé MINT avant).
 - **Commit** : `2d32c6c` (déployé 2026-07-07 ; s'applique aux nouveaux runs).
+- **Note 2026-12-05** : le « MINT ~2.9-4.0 quel que soit l'input » venait probablement en partie du scoreur, pas du LLM (voir 2.7).
+
+### 2.7 Arbitre : « raisonne BURN mais décide MINT » ⚠ MÉCANISME PROUVÉ, NON CORRIGÉ (2026-12-05)
+- **Symptôme** : sur un désaccord A=BURN / B=MINT, la raison de l'arbitre finit par « thus BURN » et la décision stockée est MINT (6 des 7 en attente le 05.12).
+- **Cause (code, pas prompt)** : le prompt de l'arbitre ne donne pas les bandes (BURN ≥ 6, MINT ≤ 4). Il sort BURN avec un score de 3 à 4 ; `scorer._verify_decision` le ramène à la bande (MINT). En plus, le verdict fusionné garde les sous-scores 4D de A : le scoreur et le calibrateur (Path A) recalculent `final_score` avec eux (209 des ~400 lignes arbitrées portent exactement le recalcul de A).
+- **Correctif testé puis rejeté** : garder le libellé de l'arbitre, retirer les sous-scores de A, aligner le score sur la bande du libellé. A/B sur 53 clics de Cyril + 7 en attente (copie de la base, Mistral Large 3) : libellé brut BURN 46/53, 0/13 sur les MINT de Cyril ; sur la seule combinaison qui atteint /review (A=BURN / B=MINT) le correctif fait 7/18 contre 11/18 pour l'ancien code. L'arbitre n'a presque pas de signal de direction. Détail et tableau : MEMORY.md 2026-12-05.
+- **Avant tout nouveau patch de l'arbitre** : valider en mode shadow sur des runs en direct (texte d'article complet, modèle de prod Groq `openai/gpt-oss-120b`), par classe contre les clics de Cyril. L'historique ne suffit pas : textes purgés, 52/53 lignes sur le titre seul.
 
 ---
 
 ## 3. Anti-patterns (règles qu'on a été tenté d'ajouter mais rejetées)
+
+### 3.0 « Faire confiance au libellé de l'arbitre et aligner son score » (rejeté 2026-12-05)
+Résout la contradiction visible mais remplace un MINT imposé par un BURN presque systématique : pire que l'ancien code sur les cas qui atteignent /review (7/18 contre 11/18). Voir 2.7.
 
 ### 3.1 "Subsidiarité = pas d'inégalité territoriale"
 - **Tentation** : ajouter une règle qui dit "si l'acteur est une collectivité locale agissant dans sa compétence légale, ne pas coder 'inégalité territoriale' comme negative_aspect"
@@ -149,6 +159,7 @@ Chaque entrée suit le format : **Symptôme → Cause → Fix / à surveiller �
 | 2026-04-18 | `worker/prompts/analyst_prompt.py` | (voir git log) | 2.4 dérive linguistique FR/autres | Directive "LANGUAGE (non-negotiable)" ajoutée, tous champs texte désormais forcés en anglais |
 | 2026-06-18 | `worker/prompts/analyst_prompt.py` + `worker/agents/scorer.py` + `worker/config.py` | (voir git log) | 2.5 inflation d'échelle | `event_scope` (STEP 5) + montant déterministe symétrique gaté par `AMOUNT_SCALE_MODE`. Re-pricing historique : net +560M → −3,67Md (net-MINT). A/B live 5/6 scopes corrects. Inerte tant que mode=llm. |
 | 2026-10-13 | `worker/prompts/analyst_prompt.py` + `worker/agents/analyst.py` + `worker/agents/analyst_b.py` | (voir git log) | hors classe : flux de review | `HUMAN_VALIDATION_CONTEXT`, injecté UNIQUEMENT pour un article dont Cyril a annulé le rejet « not actionable » dans /review (bouton ANALYZE ANYWAY). Fixe seulement validation=true ; décision, scores et montant restent ceux du LLM. Aucun effet sur les autres articles, donc pas d'A/B de score. |
+| 2026-12-05 | `worker/review_brief.py` (nouveau) | (voir git log) | hors classe : aide à la review | Prompt séparé qui rédige pour Cyril un descriptif FR de chaque carte /review. Ne touche aucun prompt du pipeline et sa sortie n'est relue par aucun agent, donc pas d'A/B de score. Valeurs en français par exception explicite (texte destiné à l'humain). |
 
 ---
 

@@ -23,12 +23,165 @@ interface ReviewItem {
   suggested_amount_crbn: number;
   status: string;
   created_at: string;
+  // French decision aid written by worker/review_brief.py (JSON string).
+  // Absent on exports older than 2026-12-05, null until the brief is written.
+  brief_fr?: string | null;
 }
 
 interface ReviewData {
   generated_at: string;
   total_pending: number;
   reviews: ReviewItem[];
+}
+
+// ---------------------------------------------------------------------------
+// DecisionBrief — French decision aid (worker/review_brief.py)
+// ---------------------------------------------------------------------------
+
+type BriefLean = "BURN" | "MINT" | "NEUTRAL" | "NOT_ACTIONABLE";
+
+interface Brief {
+  summary: string;
+  for_burn: string[];
+  for_mint: string[];
+  crux: string;
+  lean: BriefLean | null;
+  lean_reason: string;
+}
+
+const LEAN_LABEL: Record<BriefLean, string> = {
+  BURN: "BURN (positif pour le vivant)",
+  MINT: "MINT (négatif pour le vivant)",
+  NEUTRAL: "NEUTRE (aucune action on-chain)",
+  NOT_ACTIONABLE: "PAS UNE ACTION CONCRÈTE",
+};
+
+function parseBrief(raw: string | null | undefined): Brief | null {
+  if (typeof raw !== "string" || raw.trim() === "") return null;
+  let o: unknown;
+  try {
+    o = JSON.parse(raw);
+  } catch {
+    return null;
+  }
+  if (!o || typeof o !== "object" || Array.isArray(o)) return null;
+  const v = o as Record<string, unknown>;
+  const str = (x: unknown) => (typeof x === "string" ? x : "");
+  const list = (x: unknown) =>
+    Array.isArray(x) ? x.filter((s): s is string => typeof s === "string" && s.trim() !== "") : [];
+  const summary = str(v.summary);
+  if (!summary) return null;
+  const lean = str(v.lean);
+  return {
+    summary,
+    for_burn: list(v.for_burn),
+    for_mint: list(v.for_mint),
+    crux: str(v.crux),
+    lean: lean in LEAN_LABEL ? (lean as BriefLean) : null,
+    lean_reason: str(v.lean_reason),
+  };
+}
+
+// Which of the card's buttons carries out the brief's lean. On an Analyst
+// rejection only NOT_ACTIONABLE (no concrete act) confirms it: a concrete act
+// whose direction is unclear still goes to the full analysis.
+function leanButton(lean: BriefLean, suggested: string, isAnalystRejection: boolean): string {
+  const scored = lean === "BURN" || lean === "MINT";
+  if (isAnalystRejection) return lean === "NOT_ACTIONABLE" ? "CONFIRM REJECT" : "ANALYZE ANYWAY";
+  if (!scored) return "REJECT";
+  return lean === suggested ? "APPROVE" : "REVERSE MINT↔BURN";
+}
+
+function DecisionBrief({
+  raw,
+  suggested,
+  isAnalystRejection,
+}: {
+  raw: string | null | undefined;
+  suggested: string;
+  isAnalystRejection: boolean;
+}) {
+  const brief = parseBrief(raw);
+  const box = { backgroundColor: "#111111", border: "1px solid #2E2E2E" };
+
+  if (!brief) {
+    return (
+      <div className="p-3 mb-3 text-xs" style={{ ...box, color: "#B8B9B6" }}>
+        Aide à la décision en français : rédigée au prochain passage du pipeline (toutes les heures).
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-3 mb-3 text-sm" style={box}>
+      <div className="text-xs font-bold mb-2" style={{ color: "#B8B9B6" }}>
+        AIDE À LA DÉCISION
+      </div>
+      <p className="mb-3" style={{ color: "#FFFFFF", lineHeight: 1.5 }}>
+        {brief.summary}
+      </p>
+
+      {(brief.for_burn.length > 0 || brief.for_mint.length > 0) && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3 text-xs">
+          <div>
+            <div className="font-bold mb-1" style={{ color: "#B6FFCE" }}>POUR UN BURN</div>
+            {brief.for_burn.length === 0 ? (
+              <div style={{ color: "#B8B9B6" }}>Aucun argument solide.</div>
+            ) : (
+              <ul className="space-y-1" style={{ color: "#FFFFFF", lineHeight: 1.45 }}>
+                {brief.for_burn.map((s, i) => (
+                  <li key={i}>• {s}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <div>
+            <div className="font-bold mb-1" style={{ color: "#FF5C33" }}>POUR UN MINT</div>
+            {brief.for_mint.length === 0 ? (
+              <div style={{ color: "#B8B9B6" }}>Aucun argument solide.</div>
+            ) : (
+              <ul className="space-y-1" style={{ color: "#FFFFFF", lineHeight: 1.45 }}>
+                {brief.for_mint.map((s, i) => (
+                  <li key={i}>• {s}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
+      )}
+
+      {brief.crux && (
+        <div className="mb-3 text-xs" style={{ lineHeight: 1.5 }}>
+          <span className="font-bold" style={{ color: "#FF8400" }}>LE POINT À TRANCHER : </span>
+          <span style={{ color: "#FFFFFF" }}>{brief.crux}</span>
+        </div>
+      )}
+
+      {brief.lean && (
+        <div className="text-xs" style={{ lineHeight: 1.5 }}>
+          <span className="font-bold" style={{ color: "#B8B9B6" }}>LECTURE CONSEILLÉE : </span>
+          <span
+            className="font-bold"
+            style={{
+              color:
+                brief.lean === "BURN" ? "#B6FFCE" : brief.lean === "MINT" ? "#FF5C33" : "#FFFFFF",
+            }}
+          >
+            {LEAN_LABEL[brief.lean]}
+          </span>
+          <span style={{ color: "#B8B9B6" }}>
+            {" "}
+            → bouton {leanButton(brief.lean, suggested, isAnalystRejection)}
+          </span>
+          {brief.lean_reason && (
+            <div className="mt-1" style={{ color: "#B8B9B6" }}>
+              {brief.lean_reason}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -189,6 +342,12 @@ function ReviewCard({
           {item.suggested_decision} {(item.suggested_amount_crbn / 1_000_000).toFixed(2)}M
         </span>
       </div>
+
+      <DecisionBrief
+        raw={item.brief_fr}
+        suggested={item.suggested_decision}
+        isAnalystRejection={isAnalystRejection}
+      />
 
       {/* Sentinel concern */}
       <div

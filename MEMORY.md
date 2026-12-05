@@ -4,6 +4,48 @@
 
 ---
 
+## 🇫🇷 2026-12-05 : aide à la décision en français sur chaque carte /review
+
+Cyril : « Dans les Review: ajoute un descriptif en FR pour m'aider à décider si ça doit être un Burn ou un Mint ». Chaque carte de /review porte maintenant un bloc AIDE À LA DÉCISION : ce qui s'est passé, arguments pour un BURN, arguments pour un MINT, le point à trancher, et une lecture conseillée qui nomme le bouton à cliquer (APPROVE, REVERSE, REJECT, ou pour un rejet de l'analyste CONFIRM REJECT / ANALYZE ANYWAY).
+
+**Comment** : `worker/review_brief.py`, lancé par `run_vps.sh` après le pipeline (étape à part, un échec ne bloque ni l'export ni le push). Un appel LLM par ligne en attente, stocké dans `review_queue.brief_fr` (JSON avec son hash d'entrée : régénéré quand une réanalyse réécrit les verdicts). Route `call_review_brief` : Claude Haiku si la clé est là (c'est le cas sur le VPS), sinon Mistral Large puis Small. Groq et Cerebras exclus pour ne jamais prendre de quota au pipeline. Prompt en anglais, valeurs en français (exception voulue à la règle « sorties LLM en anglais » : texte destiné à Cyril, jamais relu par le pipeline). Tirets séparateurs retirés en post-traitement. Entrée = verdicts A/B/réconciliateur + texte de l'article s'il a été gardé, titre et textes passés par `sanitize`. Le prompt vise les erreurs connues : juger l'acte et pas le problème combattu, l'acte de justice et pas le méfait allégué, et signaler les contradictions entre raisonnement et décision.
+
+**Vérifié** : sur une copie de la base de prod, 14/14 lignes en attente ont reçu un descriptif (1 réponse invalide au premier essai, d'où un second appel automatique), environ 1 min 10 au total. Page /review rendue en local avec ces vrais descriptifs, boutons conseillés corrects pour les 14. `next build` OK, 385 tests. Le hash ignore le texte d'article (purgé par le firehose) pour qu'un bon descriptif ne soit pas réécrit avec moins d'infos. La lecture conseillée est un avis de modèle : sur les 7 MINT du jour elle dit BURN (bouton REVERSE) les 7 fois, et les clics de Cyril nourrissent l'auto-résolveur.
+
+**Trouvé en passant (corrigé dans le même lot)** : depuis au moins le 04.12 17:00 (seuls 20 logs gardés), l'alias `mistral-large-latest` pointe vers Mistral Large 4, un modèle qui réfléchit avant de répondre (effort minimum « low », « none » refusé). Sa réflexion mange les 2000 tokens de l'analyste, aucune réponse n'arrive, donc chaque Analyste A tombé sur Mistral (Groq en 429) échouait et les runs sauvaient 0 ou 1 événement. Correctif : `MISTRAL_MODEL` épinglé sur `mistral-large-2512` (Large 3, le modèle d'avant), vérifié sur un vrai prompt d'analyste : verdict complet en 9,6 s (Keystone XL, MINT −5,16). `_extract_content` sait aussi lire un `content` en liste, par sécurité.
+
+**Trouvé** : sur les 7 MINT en attente, le réconciliateur conclut « thus BURN » dans son raisonnement pour 6 d'entre eux mais décide MINT (score 3,7 à 4,0). Le descriptif le signale sur chaque carte concernée. Enquête et A/B : section suivante.
+
+## ⚖️ 2026-12-05 : réconciliateur « raisonne BURN mais décide MINT » : mécanisme prouvé, correctif écarté par l'A/B
+
+Tâche : « Réconciliateur : raisonne BURN mais décide MINT ». Rien de déployé, rien de commité.
+
+**Mécanisme (prouvé sans LLM, avec les drapeaux de la sentinelle calculés avant le scoreur et le recalcul 4D de A)** : l'arbitre LLM n'est appelé que quand A et B divergent de direction. Il écrit un libellé et un score sans connaître les bandes (son prompt ne dit pas BURN ≥ 6, MINT ≤ 4). Trois chemins effacent ensuite son libellé :
+1. libellé BURN avec un score < 6 : la vérification de bande du scoreur le passe en MINT ou NEUTRAL (1341, 1498, 1608, 1952, 2118) ;
+2. le verdict fusionné garde les sous-scores 4D de A, le scoreur recalcule `final_score` avec eux et remplace celui de l'arbitre dès que l'écart dépasse 0,5 : 209 des ~400 lignes arbitrées portent exactement le recalcul de A (dont 2198) ;
+3. le calibrateur actif (Path A) recalcule lui aussi depuis ces sous-scores.
+
+C'est probablement aussi ce qui avait été attribué au LLM en 2.6 de AGENTS_PROMPT_RULES (« MINT ~2,9 à 4,0 quel que soit l'input »).
+
+**Portée réelle aujourd'hui** : la carte apprise de l'auto-résolveur tranche déjà, avant /review, BURN|BURN, BURN|NEUTRAL, MINT|BURN, MINT|MINT et MINT|NEUTRAL. La sortie de l'arbitre n'arrive donc chez Cyril que pour A=BURN contre B=MINT (les 7 en attente sont tous dans ce cas), combinaison où ses propres clics se partagent (BURN 6, MINT 9).
+
+**A/B** (copie de la base de prod sur le VPS, aucune écriture, aucune TX, Mistral Large 3, 60 appels) : 53 désaccords tranchés par un clic de Cyril (40 BURN, 13 MINT) plus les 7 en attente. Le libellé brut de l'arbitre dit BURN 46 fois sur 53 et 7 fois sur 7 en attente ; il ne dit jamais MINT sur les 13 cas où Cyril a choisi MINT.
+
+| Règle | BURN (40) | MINT (13) | Total (53) | Sous-ensemble A=BURN / B=MINT (8 BURN, 10 MINT) |
+|---|---|---|---|---|
+| stocké en prod | 4 | 11 | 15 | 12/18 |
+| ancien code rejoué | 3 | 10 | 13 | 11/18 |
+| correctif « suivre le libellé de l'arbitre » | 33 | 0 | 33 | 7/18 |
+| constante « toujours BURN » | 40 | 0 | 40 | 8/18 |
+| suivre B (sinon A) | 24 | 11 | 35 | 10/18 |
+| bande du score brut seule (sans sous-scores de A) | 9 | 6 | 15 | 5/18 (9 NEUTRAL) |
+
+**Décision : correctif écarté.** Suivre le libellé de l'arbitre fait mieux que l'ancien code sur l'ensemble (33 contre 13) mais moins bien qu'une constante (40), 0/13 sur les MINT, et surtout moins bien que l'ancien code là où sa sortie compte (7/18 contre 11/18). L'arbitre ne porte presque aucun signal de direction : son « thus BURN » n'est pas plus fiable que le MINT que le scoreur lui impose. Le rejeu avec le code corrigé a aussi montré une interaction : un MINT aligné sur 4,0 repasse NEUTRAL avec le bonus +0,625 du calibrateur (Path B), 2 lignes sur 60. Patch et ses 8 tests gardés dans `git stash` (« reconciler label-trust fix, REJECTED by A/B 2026-12-05 »).
+
+**Limites** : 52 des 53 lignes rejouées sur le titre seul (texte d'article purgé) ; en prod l'arbitre est d'abord Groq `openai/gpt-oss-120b`, Mistral seulement après un 429. Un nouveau prompt d'arbitre ne peut donc pas être validé sur cet historique : il faudrait un mode shadow sur les runs en direct (texte complet, vrai modèle), comparé aux clics de Cyril.
+
+**Constat annexe (impact NON vérifié)** : la carte apprise (`auto_resolve._resolution_map`) apprend de toutes les lignes résolues, résolutions automatiques comprises. Le « MINT|NEUTRAL → MINT 93 % » de l'entrée du 19.10 repose sur 236 résolutions automatiques ; les 8 clics de Cyril sur cette combinaison ont donné BURN 7 fois. Biais de sélection possible (`auto_approve_b_neutral.py` approuve d'office quand la suggestion égale A, Cyril voit surtout les cas où l'arbitre s'était rangé contre A), donc rien ne prouve que les 236 sont fausses, mais la carte se renforce elle-même.
+
 ## 🧭 2026-10-19 : un rejet de A que B note suit B, sans passer par /review
 
 Cyril : « nous sommes déjà à 100 articles en review... je ne vais pas les passer en review un par un ». Ses propres décisions passées montrent qu'il suit l'analyste qui a noté dans environ 90 % de ces désaccords (carte apprise : MINT|BURN → BURN 89 %, BURN|NEUTRAL → BURN 89 %, MINT|NEUTRAL → MINT 93 %). Il a validé (« oui lance ») de suivre B automatiquement.

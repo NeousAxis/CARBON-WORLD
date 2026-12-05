@@ -48,6 +48,13 @@ if ! timeout --signal=KILL 1500 python3 worker/main.py; then
   echo "=== WARNING: pipeline timed out (>25 min) or exited non-zero at $(date -Iseconds) ==="
 fi
 
+# French decision brief on each pending /review item (worker/review_brief.py,
+# 2026-12-05). Its own step, after the pipeline whatever its exit path, so a
+# provider outage only leaves the briefs missing and never blocks the push.
+if ! timeout --signal=KILL 600 python3 worker/review_brief.py; then
+  echo "=== WARNING: review briefs failed or timed out at $(date -Iseconds) ==="
+fi
+
 # Commit and push updated exports if changed
 if git diff --quiet -- data/export.json web/data/export.json web/data/review_queue.json; then
   echo "No data changes to push"
