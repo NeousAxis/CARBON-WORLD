@@ -10,7 +10,9 @@ Cyril, sur une carte « Analyst rejected as not-actionable » qui ne proposait q
 
 **Maintenant** : une carte rejetée offre BURN, MINT et REJECT. BURN ou MINT met la ligne en `reanalyze` avec `review_queue.human_direction` ; le run suivant fait lire l'article par A et B, puis `main._pinned_events` écrit l'événement dans SA direction. Le montant vient de la lecture des analystes (`scorer._compute_magnitude_amount`, la même fonction que pour tout événement), lecture de A d'abord, de B si A rejette encore. Réconciliateur, sentinelle et auto-résolveur ne voient pas ces articles : un humain a décidé. Marqueur d'override comme pour un REVERSE (score 0, confiance 10), justification préfixée « [BURN chosen by the human reviewer in /review…] ». Si aucun des deux analystes ne lit l'article, la carte revient avec « Your BURN could not be applied… » et sans direction. REJECT confirme le rejet. Le CLI accepte aussi `burn` / `mint` sur une carte notée (traduit en approve ou reverse).
 
-**Vérifié** : 9 tests (`test_human_direction.py`), 394 au total ; `tsc` OK. Sur une copie de la base de prod, vrais analystes, Solana bouchonné : #842 cliqué BURN → BURN 54 100 CBWD, #839 cliqué MINT → MINT 60 400 CBWD, lignes fermées en `reanalyzed` avec `final_decision`.
+**À savoir** : la TX part au run horaire suivant (writer), pas à 03:15 comme un APPROVE/REVERSE (CLI). ANALYZE ANYWAY (laisser l'IA choisir la direction, bouton du 13.10) n'est plus sur la carte ; `resolve_review.py <id> reverse` le fait encore. `backfill_review_embeddings.py` exclut toujours les lignes REJECT, donc ces choix n'entrent pas dans le corpus de l'auto-résolveur.
+
+**Vérifié** : 10 tests (`test_human_direction.py`, dont un vrai `main.main()` : la ligne choisie est écrite et fermée, l'article ordinaire passe toujours par réconciliateur et sentinelle), 395 au total ; `tsc` et `next build` OK. Sur une copie de la base de prod, vrais analystes, Solana bouchonné : #842 cliqué BURN → BURN 54 100 CBWD, #839 cliqué MINT → MINT 60 400 CBWD, lignes fermées en `reanalyzed` avec `final_decision`.
 
 ## 🇫🇷 2026-12-05 : aide à la décision en français sur chaque carte /review
 

@@ -207,3 +207,59 @@ def test_burn_mint_on_a_scored_card(fresh_db, offline, monkeypatch, verdict, dec
         "SELECT decision, amount_crbn FROM carbon_events WHERE event_url = ?", (URL,)).fetchone()
     assert tuple(written) == (decision, 50000)
     assert _row(review_id)["human_verdict"] == ("reverse" if decision == "BURN" else "approve")
+
+
+def test_full_run_writes_the_pinned_event_and_keeps_the_rest(fresh_db, offline, monkeypatch):
+    """The real main.main() on one pinned row and one ordinary article: the
+    pinned one is written in the human direction and closed, the ordinary one
+    still goes through the reconciler, Sentinel and scorer."""
+    import main
+    article = _pinned_article(monkeypatch, "mint")
+    ordinary = {"title": "City opens a protected wetland", "link": "https://example.org/wetland",
+                "source": "Test Wire", "description": "A 40 ha wetland is now protected."}
+    burn_reading = dict(READING, decision="BURN", final_score=7.0,
+                        snapshot_score=7.0, trajectory_score=7.0, revaluation_score=7.0,
+                        prospective_score=7.0,
+                        prospective_scenarios=[{"score": 7.0, "probability": 1.0}],
+                        positive_aspects=[{"description": "Habitat", "magnitude": 6}])
+
+    def analysts(articles):
+        return [{"article": a, "analysis": dict(READING if a["link"] == URL else burn_reading)}
+                for a in articles]
+
+    reconciled, sentinel_seen = [], []
+    real_reconcile = main.reconcile_batch
+
+    def spy_reconcile(pairs):
+        reconciled.extend(p["article"]["link"] for p in pairs)
+        return real_reconcile(pairs)
+
+    def sentinel(events):
+        sentinel_seen.extend(e["article"]["link"] for e in events)
+        return [dict(e, _needs_review=False, _sentinel={"coherent": True}) for e in events]
+
+    chain = []
+    monkeypatch.setattr(writer, "execute_decision",
+                        lambda decision, amount, event_id=None: chain.append((decision, amount)))
+    monkeypatch.setattr(sys, "argv", ["main.py", "--force"])
+    monkeypatch.setattr(main, "collect", lambda conn=None: [dict(ordinary)])
+    monkeypatch.setattr(main, "classify_batch", lambda arts, conn=None: (arts, []))
+    monkeypatch.setattr(main, "analyze_batch_a", analysts)
+    monkeypatch.setattr(main, "analyze_batch_b", analysts)
+    monkeypatch.setattr(main, "reconcile_batch", spy_reconcile)
+    monkeypatch.setattr(main, "sentinel_check", sentinel)
+    monkeypatch.setattr(main, "export_events", lambda: None)
+    monkeypatch.setattr(main, "set_last_run", lambda when: None)
+    monkeypatch.setattr(main, "report", lambda **kwargs: None)
+
+    assert main.main() == 0
+
+    assert reconciled == [ordinary["link"]] and sentinel_seen == [ordinary["link"]]
+    events = {r["event_url"]: (r["decision"], r["amount_crbn"]) for r in db._get_conn().execute(
+        "SELECT event_url, decision, amount_crbn FROM carbon_events")}
+    pinned_amount = scorer._compute_magnitude_amount(dict(READING, decision="MINT"))
+    assert events[URL] == ("MINT", pinned_amount)
+    assert events[ordinary["link"]][0] == "BURN"
+    assert ("MINT", pinned_amount) in chain
+    row = _row(article["_review_id"])
+    assert (row["status"], row["final_decision"]) == ("reanalyzed", "MINT")
