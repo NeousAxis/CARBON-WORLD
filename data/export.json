@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-06T18:03:25.929656+00:00",
-  "total_events": 10095,
+  "generated_at": "2026-12-06T19:06:23.722446+00:00",
+  "total_events": 10096,
   "total_burned": 8206655295,
-  "total_minted": 12326792259,
+  "total_minted": 12332202259,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10096,
+      "event_title": "Foie gras, unexpected beneficiary of post-Brexit thaw between the UK and the EU",
+      "event_url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
+      "event_source": "Le Monde Planete",
+      "decision": "MINT",
+      "amount_crbn": 5410000,
+      "final_score": -2.48,
+      "confidence": 7,
+      "justification": "The action enables trade of a product tied to severe animal cruelty, outweighing economic cooperation benefits. | While the sanitary agreement strengthens economic ties and partnerships (SDG 8, 17), its direct facilitation of foie gras trade undermines animal rights and responsible consumption (SDG 12, 15). The cruelty inherent in foie gras production outweighs the economic benefits, given its severe and systemic violation of animal welfare frameworks.",
+      "tx_hash": "56ZzxbrFyt28b7qA944dHWx9dwaeGBfXyn5Aq9FKXiRdboRsQNgpvJUL34GHWQP7i7ifLaYnYKNWxM95Dww3j3kN",
+      "created_at": "2026-12-06T19:06:19.951480+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Post-Brexit sanitary agreement between the UK and EU reduces trade barriers, facilitating economic activity and cross-border cooperation.\", \"affected_sdgs\": [8, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Removal of trade obstacles enables increased import and sale of foie gras, a product associated with severe animal cruelty (force-feeding of ducks/geese), violating animal welfare standards.\", \"affected_sdgs\": [12, 15], \"violated_rights\": [\"Animal\"], \"magnitude\": 7, \"frameworks\": [\"Animal\", \"SDG\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10095,
       "event_title": "Linking virtual-fence telemetry to camera detections reveals scale- and time-dependent wildlife responses to cattle grazing",
@@ -232941,8 +232964,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 26,
-        "total_amount": 11051840
+        "count": 25,
+        "total_amount": 10447840
       },
       {
         "country": "United Kingdom",
@@ -232995,8 +233018,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.069,
-        "events": 29
+        "burn_ratio": 0.071,
+        "events": 28
       },
       {
         "region": "Europe",
@@ -233074,7 +233097,7 @@
       },
       {
         "date": "2026-12-06",
-        "net_minted": 18745780,
+        "net_minted": 24155780,
         "net_burned": 0
       }
     ],
@@ -233101,6 +233124,7 @@
           9991
         ],
         "event_ids_negative": [
+          10096,
           10095,
           10094,
           10093,
@@ -233205,13 +233229,12 @@
           9988,
           9987,
           9986,
-          9985,
-          9984
+          9985
         ]
       },
       "UDHR": {
         "positive": 4,
-        "negative": 87,
+        "negative": 86,
         "event_ids_positive": [
           10056,
           10025,
@@ -233304,8 +233327,7 @@
           9990,
           9989,
           9988,
-          9986,
-          9984
+          9986
         ]
       },
       "ILO": {
@@ -233326,7 +233348,7 @@
       },
       "CRC": {
         "positive": 1,
-        "negative": 22,
+        "negative": 21,
         "event_ids_positive": [
           10009
         ],
@@ -233351,13 +233373,12 @@
           10006,
           9997,
           9995,
-          9988,
-          9984
+          9988
         ]
       },
       "UNDRIP": {
         "positive": 2,
-        "negative": 16,
+        "negative": 15,
         "event_ids_positive": [
           10056,
           10025
@@ -233377,19 +233398,19 @@
           10010,
           10007,
           10005,
-          10003,
-          9984
+          10003
         ]
       },
       "Animal": {
         "positive": 3,
-        "negative": 19,
+        "negative": 20,
         "event_ids_positive": [
           10056,
           10045,
           10025
         ],
         "event_ids_negative": [
+          10096,
           10095,
           10093,
           10087,
@@ -233413,13 +233434,14 @@
       },
       "PB": {
         "positive": 3,
-        "negative": 41,
+        "negative": 42,
         "event_ids_positive": [
           10056,
           10045,
           10025
         ],
         "event_ids_negative": [
+          10096,
           10095,
           10093,
           10088,
@@ -233465,9 +233487,9 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 94.0,
-      "mainstream_pct": 6.0,
-      "total_sources_used": 67,
+      "niche_pct": 94.1,
+      "mainstream_pct": 5.9,
+      "total_sources_used": 68,
       "articles_processed": 111
     },
     "cache_hit_rate_7d": {
@@ -233492,10 +233514,11 @@
       },
       {
         "name": "EU",
-        "count": 3,
+        "count": 4,
         "burn_count": 0,
-        "mint_count": 3,
+        "mint_count": 4,
         "event_ids": [
+          10096,
           10024,
           10011,
           10004
@@ -233712,9 +233735,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7798,
+      "total_mint": 7799,
       "direct_action": {
-        "count": 7150,
+        "count": 7151,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -233727,9 +233750,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 36,
-      "institutional": 75,
-      "citizen_ratio": 0.324,
+      "citizen": 35,
+      "institutional": 76,
+      "citizen_ratio": 0.315,
       "daily": [
         {
           "date": "2026-11-30",
@@ -233764,7 +233787,7 @@
         {
           "date": "2026-12-06",
           "citizen": 8,
-          "institutional": 25
+          "institutional": 26
         }
       ],
       "event_ids_citizen": [
@@ -233802,10 +233825,10 @@
         9999,
         9996,
         9992,
-        9985,
-        9984
+        9985
       ],
       "event_ids_institutional": [
+        10096,
         10095,
         10092,
         10091,
