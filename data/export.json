@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-06T05:05:08.290939+00:00",
-  "total_events": 10068,
+  "generated_at": "2026-12-06T06:04:22.939533+00:00",
+  "total_events": 10069,
   "total_burned": 8206366295,
-  "total_minted": 12311989289,
+  "total_minted": 12312116489,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10069,
+      "event_title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-faces-deadline-bid-end-netanyahu-era",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 127200,
+      "final_score": -0.53,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] The uncertain coalition process poses political instability outweighing potential democratic gains. | While a new coalition might improve governance, the immediate risk of instability and uncertainty outweighs these gains, leading to a net negative ethical assessment.",
+      "tx_hash": "4Sm2ckB12a1zpX6EZ1pzzWjEXr5uicbjjNNiRzvkKJNoGUkfx4xYxhsqNSnq4Pn35Gqjmp2iixSN8Bdax291yRU8",
+      "created_at": "2026-12-06T06:04:19.457053+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Potential formation of a broad coalition could enhance democratic representation and strengthen institutions\", \"affected_sdgs\": [16, 10], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Deadline pressure and possible deadlock increase political instability and social tension\", \"affected_sdgs\": [16, 8], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 38800
+    },
     {
       "id": 10068,
       "event_title": "The execution of Nidal Hasan: a Reuters eyewitness account",
@@ -232382,17 +232405,22 @@
         "events": 25
       },
       {
+        "region": "MENA",
+        "burn_ratio": 0.0,
+        "events": 3
+      },
+      {
         "region": "Asia",
         "burn_ratio": 0.0,
         "events": 4
-      },
-      {
-        "region": "Oceania",
-        "burn_ratio": 0.0,
-        "events": 3
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "MENA",
+        "mint_ratio": 1.0,
+        "events": 3
+      },
       {
         "region": "Asia",
         "mint_ratio": 1.0,
@@ -232412,11 +232440,6 @@
         "region": "North America",
         "mint_ratio": 0.92,
         "events": 25
-      },
-      {
-        "region": "Europe",
-        "mint_ratio": 0.913,
-        "events": 23
       }
     ],
     "supply_trend_7d": [
@@ -232452,7 +232475,7 @@
       },
       {
         "date": "2026-12-06",
-        "net_minted": 3942810,
+        "net_minted": 4070010,
         "net_burned": 0
       }
     ],
@@ -232470,7 +232493,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 5,
-        "negative": 81,
+        "negative": 82,
         "event_ids_positive": [
           10056,
           10045,
@@ -232479,6 +232502,7 @@
           9991
         ],
         "event_ids_negative": [
+          10069,
           10068,
           10067,
           10066,
@@ -232564,7 +232588,7 @@
       },
       "UDHR": {
         "positive": 4,
-        "negative": 68,
+        "negative": 69,
         "event_ids_positive": [
           10056,
           10025,
@@ -232572,6 +232596,7 @@
           9991
         ],
         "event_ids_negative": [
+          10069,
           10068,
           10067,
           10066,
@@ -232775,14 +232800,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 100.0,
-      "mainstream_pct": 0.0,
+      "niche_pct": 98.3,
+      "mainstream_pct": 1.7,
       "total_sources_used": 59,
-      "articles_processed": 86
+      "articles_processed": 87
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 86,
+      "total_events": 87,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -232984,9 +233009,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 81,
+      "total_mint": 82,
       "direct_action": {
-        "count": 78,
+        "count": 79,
         "pct": 96.3
       },
       "editorial_alarm": {
@@ -232999,9 +233024,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7772,
+      "total_mint": 7773,
       "direct_action": {
-        "count": 7125,
+        "count": 7126,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -233014,9 +233039,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 30,
+      "citizen": 31,
       "institutional": 56,
-      "citizen_ratio": 0.349,
+      "citizen_ratio": 0.356,
       "daily": [
         {
           "date": "2026-11-30",
@@ -233050,11 +233075,12 @@
         },
         {
           "date": "2026-12-06",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 6
         }
       ],
       "event_ids_citizen": [
+        10069,
         10066,
         10051,
         10050,
