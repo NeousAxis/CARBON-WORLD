@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-06T14:06:07.825772+00:00",
-  "total_events": 10088,
+  "generated_at": "2026-12-06T15:04:33.937563+00:00",
+  "total_events": 10089,
   "total_burned": 8206655295,
-  "total_minted": 12325294379,
+  "total_minted": 12325299159,
   "pending_reviews": 0,
   "events": [
+    {
+      "id": 10089,
+      "event_title": "Fighting flares in battle for control of Somalia's southern city of Baidoa",
+      "event_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 4780,
+      "final_score": -2.7,
+      "confidence": 7,
+      "justification": "The fighting causes civilian harm and destabilizes peace, yielding a negative net impact. | The violent confrontation directly harms civilians and undermines peace and health, outweighing any indirect awareness effects. Overall the action is ethically negative.",
+      "tx_hash": "52fNNc1WTPybbwiqFY1u7pw6VhaBiX3uQuK9Yr5ARntRZ6JJq8zTpHCUdBBaPtof2U6T7S9rRQCfVE8h28njE3Wh",
+      "created_at": "2026-12-06T15:04:30.404975+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Somalia",
+      "region": "Africa",
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Armed clash in Baidoa causing injuries and destabilizing the city\", \"affected_sdgs\": [3, 11, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"UDHR Article 9\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 10088,
       "event_title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
@@ -232843,17 +232866,22 @@
         "events": 29
       },
       {
+        "region": "Africa",
+        "burn_ratio": 0.0,
+        "events": 5
+      },
+      {
         "region": "MENA",
         "burn_ratio": 0.0,
         "events": 8
-      },
-      {
-        "region": "Asia",
-        "burn_ratio": 0.0,
-        "events": 5
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "Africa",
+        "mint_ratio": 1.0,
+        "events": 5
+      },
       {
         "region": "MENA",
         "mint_ratio": 1.0,
@@ -232868,11 +232896,6 @@
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 3
-      },
-      {
-        "region": "Africa",
-        "mint_ratio": 1.0,
-        "events": 4
       },
       {
         "region": "Europe",
@@ -232913,7 +232936,7 @@
       },
       {
         "date": "2026-12-06",
-        "net_minted": 17247900,
+        "net_minted": 17252680,
         "net_burned": 0
       }
     ],
@@ -232931,7 +232954,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 5,
-        "negative": 99,
+        "negative": 100,
         "event_ids_positive": [
           10056,
           10045,
@@ -232940,6 +232963,7 @@
           9991
         ],
         "event_ids_negative": [
+          10089,
           10088,
           10087,
           10086,
@@ -233043,7 +233067,7 @@
       },
       "UDHR": {
         "positive": 4,
-        "negative": 82,
+        "negative": 83,
         "event_ids_positive": [
           10056,
           10025,
@@ -233051,6 +233075,7 @@
           9991
         ],
         "event_ids_negative": [
+          10089,
           10087,
           10085,
           10084,
@@ -233290,11 +233315,11 @@
       "niche_pct": 94.0,
       "mainstream_pct": 6.0,
       "total_sources_used": 67,
-      "articles_processed": 104
+      "articles_processed": 105
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 104,
+      "total_events": 105,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -233517,9 +233542,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 99,
+      "total_mint": 100,
       "direct_action": {
-        "count": 95,
+        "count": 96,
         "pct": 96.0
       },
       "editorial_alarm": {
@@ -233532,9 +233557,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7791,
+      "total_mint": 7792,
       "direct_action": {
-        "count": 7143,
+        "count": 7144,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -233548,8 +233573,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 33,
-      "institutional": 71,
-      "citizen_ratio": 0.317,
+      "institutional": 72,
+      "citizen_ratio": 0.314,
       "daily": [
         {
           "date": "2026-11-30",
@@ -233584,7 +233609,7 @@
         {
           "date": "2026-12-06",
           "citizen": 5,
-          "institutional": 21
+          "institutional": 22
         }
       ],
       "event_ids_citizen": [
@@ -233623,6 +233648,7 @@
         9984
       ],
       "event_ids_institutional": [
+        10089,
         10087,
         10086,
         10085,
