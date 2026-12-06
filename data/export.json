@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-06T10:05:55.773977+00:00",
-  "total_events": 10079,
+  "generated_at": "2026-12-06T11:05:52.583574+00:00",
+  "total_events": 10080,
   "total_burned": 8206655295,
-  "total_minted": 12316597169,
+  "total_minted": 12316602579,
   "pending_reviews": 0,
   "events": [
+    {
+      "id": 10080,
+      "event_title": "Israel kills Hamas military chief in Gaza",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/israel-kills-hamas-military-chief-gaza",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 5410,
+      "final_score": -3.7,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Targeted strike reportedly killed two children during a ceasefire; claimed security gain is outweighed by civilian harm and ceasefire erosion. | The strike may reduce Hamas military capacity, a claimed security benefit, but it reportedly killed children during a ceasefire and undermines the peace process. Civilian harm and ceasefire erosion outweigh the contested security gain, so the net judgment is negative. Casualty figures and",
+      "tx_hash": "3E5S2qrCTN5S4mDr8p14xhAPxZqmYf8EZbB2mhv3x7Q9jdYUV8CYAUVuXZ1x8uPX8Sj3FR332G1rkhRWpfuKZLSN",
+      "created_at": "2026-12-06T11:05:48.892990+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Claimed reduction of Hamas military command capacity, which proponents argue could lower future attacks on Israeli civilians\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Pre-dawn strike during a US-brokered ceasefire reportedly killed two children, per Palestinian officials; civilian casualties are unverified and raise proportionality and distinction concerns\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 3\", \"CRC Article 6\", \"CRC Article 38\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Targeted killing signals the ceasefire is unstable and that Israel will continue strikes, eroding the peace process and raising risk of renewed escalation for civilians on both sides\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10079,
       "event_title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
@@ -232587,14 +232610,14 @@
         "total_amount": 441450
       },
       {
+        "country": "Israel",
+        "count": 3,
+        "total_amount": 137390
+      },
+      {
         "country": "Lebanon",
         "count": 3,
         "total_amount": 1687000
-      },
-      {
-        "country": "France",
-        "count": 3,
-        "total_amount": 801400
       }
     ],
     "top_countries_burn": [
@@ -232638,7 +232661,7 @@
       {
         "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 7
+        "events": 8
       },
       {
         "region": "Asia",
@@ -232650,7 +232673,7 @@
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 7
+        "events": 8
       },
       {
         "region": "Asia",
@@ -232706,7 +232729,7 @@
       },
       {
         "date": "2026-12-06",
-        "net_minted": 8550690,
+        "net_minted": 8556100,
         "net_burned": 0
       }
     ],
@@ -232724,7 +232747,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 5,
-        "negative": 90,
+        "negative": 91,
         "event_ids_positive": [
           10056,
           10045,
@@ -232733,6 +232756,7 @@
           9991
         ],
         "event_ids_negative": [
+          10080,
           10079,
           10078,
           10077,
@@ -232827,7 +232851,7 @@
       },
       "UDHR": {
         "positive": 4,
-        "negative": 76,
+        "negative": 77,
         "event_ids_positive": [
           10056,
           10025,
@@ -232835,6 +232859,7 @@
           9991
         ],
         "event_ids_negative": [
+          10080,
           10079,
           10078,
           10077,
@@ -232928,11 +232953,12 @@
       },
       "CRC": {
         "positive": 1,
-        "negative": 21,
+        "negative": 22,
         "event_ids_positive": [
           10009
         ],
         "event_ids_negative": [
+          10080,
           10078,
           10077,
           10074,
@@ -233055,11 +233081,11 @@
       "niche_pct": 96.8,
       "mainstream_pct": 3.2,
       "total_sources_used": 62,
-      "articles_processed": 95
+      "articles_processed": 96
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 95,
+      "total_events": 96,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -233128,10 +233154,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 10,
+        "count": 11,
         "burn_count": 0,
-        "mint_count": 10,
+        "mint_count": 11,
         "event_ids": [
+          10080,
           10076,
           10075,
           10068,
@@ -233268,9 +233295,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 90,
+      "total_mint": 91,
       "direct_action": {
-        "count": 87,
+        "count": 88,
         "pct": 96.7
       },
       "editorial_alarm": {
@@ -233283,9 +233310,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7782,
+      "total_mint": 7783,
       "direct_action": {
-        "count": 7135,
+        "count": 7136,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -233299,8 +233326,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 31,
-      "institutional": 64,
-      "citizen_ratio": 0.326,
+      "institutional": 65,
+      "citizen_ratio": 0.323,
       "daily": [
         {
           "date": "2026-11-30",
@@ -233335,7 +233362,7 @@
         {
           "date": "2026-12-06",
           "citizen": 3,
-          "institutional": 14
+          "institutional": 15
         }
       ],
       "event_ids_citizen": [
@@ -233372,6 +233399,7 @@
         9984
       ],
       "event_ids_institutional": [
+        10080,
         10079,
         10077,
         10076,
