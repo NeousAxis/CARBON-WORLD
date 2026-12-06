@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-06T00:05:24.447419+00:00",
-  "total_events": 10063,
+  "generated_at": "2026-12-06T01:03:23.197380+00:00",
+  "total_events": 10064,
   "total_burned": 8206366295,
-  "total_minted": 12310046479,
+  "total_minted": 12310051889,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10064,
+      "event_title": "Death penalty: Why the Hasan case is so controversially discussed",
+      "event_url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
+      "event_source": "Tagesschau (Germany, DE)",
+      "decision": "MINT",
+      "amount_crbn": 5410,
+      "final_score": -4.23,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Execution by the US state ends a life irreversibly; victims' accountability is a limited offset. Net negative under UDHR Art. 3 and 5. | The execution is a binding state act that ends a life irreversibly, which conflicts with the right to life and the prohibition of cruel punishment. Its positive dimension is limited to accountability and closure for victims' families, which does not offset the harm of the state killing itself. Th",
+      "tx_hash": "5Wb97Z29rBBed5cTbFaoZwEeNpQ5bvMfx4rPXkXHuUvEEA9srD984s7wTmHxGLv7c5AKikDjCJFkhqy2gYKK1zLQ",
+      "created_at": "2026-12-06T01:03:19.683339+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Formal judicial process concluded with a sentence for a mass shooting that killed 13 people and wounded dozens; victims' families receive a form of accountability and closure.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"State-administered execution ends a human life and is irreversible, with recognized risks of error and of cruel or degrading punishment.\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10063,
       "event_title": "OpenAI and Anthropic say they identified 'weaknesses' in cryptography, without 'immediate threat'",
@@ -232205,7 +232228,7 @@
       {
         "country": "United States",
         "count": 20,
-        "total_amount": 9128230
+        "total_amount": 9033640
       },
       {
         "country": "Brazil",
@@ -232337,7 +232360,7 @@
       },
       {
         "date": "2026-12-06",
-        "net_minted": 2000000,
+        "net_minted": 2005410,
         "net_burned": 0
       }
     ],
@@ -232364,6 +232387,7 @@
           9991
         ],
         "event_ids_negative": [
+          10064,
           10063,
           10062,
           10061,
@@ -232432,8 +232456,7 @@
           9985,
           9984,
           9983,
-          9982,
-          9981
+          9982
         ]
       },
       "UDHR": {
@@ -232446,6 +232469,7 @@
           9991
         ],
         "event_ids_negative": [
+          10064,
           10063,
           10062,
           10061,
@@ -232503,8 +232527,7 @@
           9986,
           9984,
           9983,
-          9982,
-          9981
+          9982
         ]
       },
       "ILO": {
@@ -232630,7 +232653,7 @@
     "source_diversity_7d": {
       "niche_pct": 100.0,
       "mainstream_pct": 0.0,
-      "total_sources_used": 55,
+      "total_sources_used": 56,
       "articles_processed": 75
     },
     "cache_hit_rate_7d": {
@@ -232792,13 +232815,12 @@
         ]
       },
       {
-        "name": "Pharma",
-        "count": 2,
-        "burn_count": 0,
-        "mint_count": 2,
+        "name": "Transport",
+        "count": 1,
+        "burn_count": 1,
+        "mint_count": 0,
         "event_ids": [
-          10000,
-          9981
+          10045
         ]
       }
     ],
@@ -232848,9 +232870,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7759,
+      "total_mint": 7760,
       "direct_action": {
-        "count": 7113,
+        "count": 7114,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -232900,7 +232922,7 @@
         {
           "date": "2026-12-06",
           "citizen": 0,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -232928,6 +232950,7 @@
         9983
       ],
       "event_ids_institutional": [
+        10064,
         10063,
         10062,
         10061,
@@ -232979,8 +233002,7 @@
         9988,
         9987,
         9986,
-        9982,
-        9981
+        9982
       ]
     }
   }
