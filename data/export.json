@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-07T05:04:56.280728+00:00",
-  "total_events": 10114,
+  "generated_at": "2026-12-07T06:04:35.661563+00:00",
+  "total_events": 10115,
   "total_burned": 8207403295,
-  "total_minted": 12342360449,
+  "total_minted": 12342964449,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10115,
+      "event_title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+      "event_url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+      "event_source": "France 24 EN",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -5.09,
+      "confidence": 7,
+      "justification": "Repatriation to an active war zone violates core human rights and humanitarian principles, outweighing border control benefits. | The repatriation action prioritizes state sovereignty and border control over the immediate safety and rights of migrants. While Malaysia asserts its legal authority, the decision to return individuals to a conflict zone constitutes a severe violation of humanitarian principles, with irreversible consequences for those affected. The negative aspects outweigh the posit",
+      "tx_hash": "5QZPj5e5djj8biBaVyvNykVijQE5ruYshLctxSqkAiyfz83Sx1Zc3CwY8fd4W752YZaAjWwDvdAcZQ2HRxNLq1oG",
+      "created_at": "2026-12-07T06:04:31.710186+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Malaysia",
+      "region": "Asia",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Malaysia enforces its immigration laws and border control, potentially reducing irregular migration pressures within its territory.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Repatriation of migrants to an active war zone (Myanmar) exposes them to severe risks, including violence, displacement, and loss of life, violating the principle of non-refoulement.\", \"affected_sdgs\": [1, 3, 10, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 14\", \"CRC Article 22\", \"UDHR Article 13\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Lack of transparency or safeguards in the repatriation process may lead to arbitrary detention or forced labor upon return, violating core labor standards.\", \"affected_sdgs\": [8, 10, 16], \"violated_rights\": [\"ILO Forced Labor Convention\", \"UDHR Article 23\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"ILO\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10114,
       "event_title": "Vincent Bolloré to be tried for corruption of Togolese president, with two executives of his group, starting Monday",
@@ -233451,12 +233474,17 @@
         "events": 34
       },
       {
-        "region": "MENA",
+        "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 11
+        "events": 8
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 8
+      },
       {
         "region": "MENA",
         "mint_ratio": 1.0,
@@ -233466,11 +233494,6 @@
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 5
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 7
       },
       {
         "region": "North America",
@@ -233516,7 +233539,7 @@
       },
       {
         "date": "2026-12-07",
-        "net_minted": 8120700,
+        "net_minted": 8724700,
         "net_burned": 0
       }
     ],
@@ -233534,7 +233557,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 7,
-        "negative": 120,
+        "negative": 121,
         "event_ids_positive": [
           10105,
           10070,
@@ -233545,6 +233568,7 @@
           9991
         ],
         "event_ids_negative": [
+          10115,
           10114,
           10113,
           10112,
@@ -233669,7 +233693,7 @@
       },
       "UDHR": {
         "positive": 5,
-        "negative": 100,
+        "negative": 101,
         "event_ids_positive": [
           10105,
           10056,
@@ -233678,6 +233702,7 @@
           9991
         ],
         "event_ids_negative": [
+          10115,
           10114,
           10113,
           10112,
@@ -233782,11 +233807,12 @@
       },
       "ILO": {
         "positive": 1,
-        "negative": 9,
+        "negative": 10,
         "event_ids_positive": [
           10009
         ],
         "event_ids_negative": [
+          10115,
           10113,
           10110,
           10085,
@@ -233800,12 +233826,13 @@
       },
       "CRC": {
         "positive": 2,
-        "negative": 23,
+        "negative": 24,
         "event_ids_positive": [
           10105,
           10009
         ],
         "event_ids_negative": [
+          10115,
           10110,
           10109,
           10080,
@@ -233949,14 +233976,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 91.5,
-      "mainstream_pct": 8.5,
+      "niche_pct": 90.1,
+      "mainstream_pct": 9.9,
       "total_sources_used": 71,
-      "articles_processed": 127
+      "articles_processed": 128
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 127,
+      "total_events": 128,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -234195,9 +234222,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 120,
+      "total_mint": 121,
       "direct_action": {
-        "count": 114,
+        "count": 115,
         "pct": 95.0
       },
       "editorial_alarm": {
@@ -234210,9 +234237,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7816,
+      "total_mint": 7817,
       "direct_action": {
-        "count": 7166,
+        "count": 7167,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -234226,8 +234253,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 38,
-      "institutional": 89,
-      "citizen_ratio": 0.299,
+      "institutional": 90,
+      "citizen_ratio": 0.297,
       "daily": [
         {
           "date": "2026-12-01",
@@ -234262,7 +234289,7 @@
         {
           "date": "2026-12-07",
           "citizen": 1,
-          "institutional": 8
+          "institutional": 9
         }
       ],
       "event_ids_citizen": [
@@ -234306,6 +234333,7 @@
         9992
       ],
       "event_ids_institutional": [
+        10115,
         10114,
         10113,
         10112,
