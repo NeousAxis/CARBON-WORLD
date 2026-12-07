@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-07T02:04:59.308361+00:00",
-  "total_events": 10112,
+  "generated_at": "2026-12-07T03:04:26.545387+00:00",
+  "total_events": 10113,
   "total_burned": 8207403295,
-  "total_minted": 12341820449,
+  "total_minted": 12342060449,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10113,
+      "event_title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "event_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "event_source": "Ars Technica Science",
+      "decision": "MINT",
+      "amount_crbn": 240000,
+      "final_score": 3.44,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Positive disaster-triage R&D milestone, but net score 3.44 falls under the <=4 MINT rule; threshold anomaly flagged for review. | A university team's win in a federally funded disaster-triage competition is a concrete technical milestone with plausible life-saving benefit and worker-safety gains. The main ethical",
+      "tx_hash": "44KfNH2x6VUgHTmNuaZ9tGZGFKbPyjhped7pWKB8FqUpokVEUX6UWc8JTikqgbuEwxpTY2gvtemUP8HmBPHSTNcB",
+      "created_at": "2026-12-07T03:04:22.813589+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Winning DARPA Triage Challenge entry shows robot dogs and drones can speed casualty assessment in disasters, potentially reducing preventable deaths.\", \"affected_sdgs\": [3, 11], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Human-technology teaming model could reduce exposure of first responders to hazardous disaster zones.\", \"affected_sdgs\": [8, 11], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"ILO\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Dual-use concern: autonomous sensing and drone platforms developed under a defense agency could later be repurposed for surveillance or military use.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 12\"], \"magnitude\": 2, \"frameworks\": [\"UDHR\", \"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
     {
       "id": 10112,
       "event_title": "U.S. frustrates Japanese push to expand Patriot missile production",
@@ -981,7 +1004,7 @@
       "final_score": 0.0,
       "confidence": 10,
       "justification": "[Human review #2293: reverse] | Unauthorized protest raises awareness of pesticide harm, protecting wildlife rights; does not enable further harm.",
-      "tx_hash": null,
+      "tx_hash": "5Yr2R2rr7DuoWxjdzKfiimFaVRVBoigV3B29Et4iybptDS3VwZMs5PoWU2NVSBYWnHUCaSVxexEojaFsAvBxJrJv",
       "created_at": "2026-12-06T06:06:39.561831+00:00",
       "embedding": null,
       "reused_from_event_id": null,
@@ -233332,8 +233355,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 30,
-        "total_amount": 17124540
+        "count": 31,
+        "total_amount": 17364540
       },
       {
         "country": "Brazil",
@@ -233368,6 +233391,11 @@
         "total_amount": 748000
       },
       {
+        "country": "United Kingdom",
+        "count": 1,
+        "total_amount": 289000
+      },
+      {
         "country": "Argentina",
         "count": 1,
         "total_amount": 150000
@@ -233376,11 +233404,6 @@
         "country": "Germany",
         "count": 1,
         "total_amount": 850000
-      },
-      {
-        "country": "France",
-        "count": 1,
-        "total_amount": 1027200
       }
     ],
     "top_regions_sustainable": [
@@ -233396,13 +233419,13 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.067,
-        "events": 30
+        "burn_ratio": 0.097,
+        "events": 31
       },
       {
         "region": "North America",
-        "burn_ratio": 0.061,
-        "events": 33
+        "burn_ratio": 0.059,
+        "events": 34
       },
       {
         "region": "MENA",
@@ -233428,13 +233451,13 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.939,
-        "events": 33
+        "mint_ratio": 0.941,
+        "events": 34
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.933,
-        "events": 30
+        "mint_ratio": 0.903,
+        "events": 31
       }
     ],
     "supply_trend_7d": [
@@ -233466,11 +233489,11 @@
       {
         "date": "2026-12-06",
         "net_minted": 26193270,
-        "net_burned": 748000
+        "net_burned": 1037000
       },
       {
         "date": "2026-12-07",
-        "net_minted": 7580700,
+        "net_minted": 7820700,
         "net_burned": 0
       }
     ],
@@ -233487,10 +233510,11 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 6,
-        "negative": 118,
+        "positive": 7,
+        "negative": 119,
         "event_ids_positive": [
           10105,
+          10070,
           10056,
           10045,
           10025,
@@ -233498,6 +233522,7 @@
           9991
         ],
         "event_ids_negative": [
+          10113,
           10112,
           10111,
           10110,
@@ -233620,7 +233645,7 @@
       },
       "UDHR": {
         "positive": 5,
-        "negative": 98,
+        "negative": 99,
         "event_ids_positive": [
           10105,
           10056,
@@ -233629,6 +233654,7 @@
           9991
         ],
         "event_ids_negative": [
+          10113,
           10112,
           10111,
           10110,
@@ -233731,11 +233757,12 @@
       },
       "ILO": {
         "positive": 1,
-        "negative": 8,
+        "negative": 9,
         "event_ids_positive": [
           10009
         ],
         "event_ids_negative": [
+          10113,
           10110,
           10085,
           10084,
@@ -233808,9 +233835,10 @@
         ]
       },
       "Animal": {
-        "positive": 3,
+        "positive": 4,
         "negative": 21,
         "event_ids_positive": [
+          10070,
           10056,
           10045,
           10025
@@ -233840,9 +233868,10 @@
         ]
       },
       "PB": {
-        "positive": 3,
+        "positive": 4,
         "negative": 43,
         "event_ids_positive": [
+          10070,
           10056,
           10045,
           10025
@@ -233895,14 +233924,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 91.4,
-      "mainstream_pct": 8.6,
-      "total_sources_used": 70,
-      "articles_processed": 124
+      "niche_pct": 91.5,
+      "mainstream_pct": 8.5,
+      "total_sources_used": 71,
+      "articles_processed": 126
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 124,
+      "total_events": 126,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -234071,12 +234100,13 @@
       },
       {
         "name": "Agriculture",
-        "count": 6,
-        "burn_count": 0,
+        "count": 7,
+        "burn_count": 1,
         "mint_count": 6,
         "event_ids": [
           10095,
           10085,
+          10070,
           10046,
           10021,
           10007,
@@ -234110,14 +234140,14 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 6,
+      "total_burn": 7,
       "direct_action": {
-        "count": 5,
-        "pct": 83.3
+        "count": 6,
+        "pct": 85.7
       },
       "editorial_consciousness": {
         "count": 1,
-        "pct": 16.7
+        "pct": 14.3
       },
       "untyped": {
         "count": 0,
@@ -234125,9 +234155,9 @@
       }
     },
     "burn_composition_all_time": {
-      "total_burn": 2289,
+      "total_burn": 2290,
       "direct_action": {
-        "count": 2040,
+        "count": 2041,
         "pct": 89.1
       },
       "editorial_consciousness": {
@@ -234140,14 +234170,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 118,
+      "total_mint": 119,
       "direct_action": {
-        "count": 112,
-        "pct": 94.9
+        "count": 113,
+        "pct": 95.0
       },
       "editorial_alarm": {
         "count": 6,
-        "pct": 5.1
+        "pct": 5.0
       },
       "untyped": {
         "count": 0,
@@ -234155,9 +234185,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7814,
+      "total_mint": 7815,
       "direct_action": {
-        "count": 7164,
+        "count": 7165,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -234170,9 +234200,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 37,
-      "institutional": 87,
-      "citizen_ratio": 0.298,
+      "citizen": 38,
+      "institutional": 88,
+      "citizen_ratio": 0.302,
       "daily": [
         {
           "date": "2026-12-01",
@@ -234201,13 +234231,13 @@
         },
         {
           "date": "2026-12-06",
-          "citizen": 10,
+          "citizen": 11,
           "institutional": 33
         },
         {
           "date": "2026-12-07",
           "citizen": 1,
-          "institutional": 6
+          "institutional": 7
         }
       ],
       "event_ids_citizen": [
@@ -234220,6 +234250,7 @@
         10088,
         10083,
         10078,
+        10070,
         10069,
         10066,
         10051,
@@ -234250,6 +234281,7 @@
         9992
       ],
       "event_ids_institutional": [
+        10113,
         10112,
         10111,
         10110,
