@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-07T09:05:59.540135+00:00",
-  "total_events": 10126,
+  "generated_at": "2026-12-07T10:03:45.940571+00:00",
+  "total_events": 10127,
   "total_burned": 8207403295,
-  "total_minted": 12350245749,
+  "total_minted": 12350318749,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10127,
+      "event_title": "Lappet fence against wolves: What studies and Swiss tests show",
+      "event_url": "https://wildbeimwild.com/lappenzaun-turbo-fladry-wolf-herdenschutz/",
+      "event_source": "Wild beim Wild",
+      "decision": "MINT",
+      "amount_crbn": 73000,
+      "final_score": 2.92,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Modest positive non-lethal wolf-coexistence evidence from Swiss trials, but the weighted score falls below the threshold; confidence is limited. | The article reports on non-lethal deterrent research and Swiss tests, which supports coexistence between livestock herding and wolves. Its evidence base is still parti",
+      "tx_hash": "8KYUdAYe4ZKN6pjyX9LYGmB19j7PtQ5i88M5d54rnueGMSfhx7rszPbLpdyBuPX5tFgmoS3wEjwJCP3Hg9fS9Da",
+      "created_at": "2026-12-07T10:03:41.682992+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Switzerland",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Non-lethal fladry (flag-line) fencing offers a documented way to deter wolves from livestock, supporting coexistence with a protected predator and reducing the pressure for lethal control.\", \"affected_sdgs\": [15, 13], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}, {\"description\": \"Swiss field tests of an electrified variant in 2023 and 2024 add evidence from a national context to herd-protection practice, and the article distinguishes what the studies show from what they do not.\", \"affected_sdgs\": [15, 12], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Evidence is limited to field trials with short durations. Wolf habituation and the welfare cost of electric shocks to wildlife remain uncertain, and effectiveness may not generalize across landscapes.\", \"affected_sdgs\": [15], \"violated_rights\": [\"Universal Declaration of Animal Rights (1978), welfare principle\"], \"magnitude\": 2, \"frameworks\": [\"Animal\", \"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
     {
       "id": 10126,
       "event_title": "UN raises 2027 aid appeal to $37 billion as Ebola, El Niño fuel needs",
@@ -233718,8 +233741,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.088,
-        "events": 34
+        "burn_ratio": 0.086,
+        "events": 35
       },
       {
         "region": "North America",
@@ -233755,8 +233778,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.912,
-        "events": 34
+        "mint_ratio": 0.914,
+        "events": 35
       }
     ],
     "supply_trend_7d": [
@@ -233792,7 +233815,7 @@
       },
       {
         "date": "2026-12-07",
-        "net_minted": 16006000,
+        "net_minted": 16079000,
         "net_burned": 0
       }
     ],
@@ -233810,7 +233833,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 7,
-        "negative": 132,
+        "negative": 133,
         "event_ids_positive": [
           10105,
           10070,
@@ -233821,6 +233844,7 @@
           9991
         ],
         "event_ids_negative": [
+          10127,
           10126,
           10125,
           10124,
@@ -234164,7 +234188,7 @@
       },
       "Animal": {
         "positive": 4,
-        "negative": 22,
+        "negative": 23,
         "event_ids_positive": [
           10070,
           10056,
@@ -234172,6 +234196,7 @@
           10025
         ],
         "event_ids_negative": [
+          10127,
           10123,
           10100,
           10098,
@@ -234198,7 +234223,7 @@
       },
       "PB": {
         "positive": 4,
-        "negative": 49,
+        "negative": 50,
         "event_ids_positive": [
           10070,
           10056,
@@ -234206,6 +234231,7 @@
           10025
         ],
         "event_ids_negative": [
+          10127,
           10125,
           10124,
           10123,
@@ -234259,14 +234285,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 90.3,
-      "mainstream_pct": 9.7,
+      "niche_pct": 88.9,
+      "mainstream_pct": 11.1,
       "total_sources_used": 72,
-      "articles_processed": 139
+      "articles_processed": 140
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 139,
+      "total_events": 140,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -234408,6 +234434,23 @@
         ]
       },
       {
+        "name": "Agriculture",
+        "count": 9,
+        "burn_count": 1,
+        "mint_count": 8,
+        "event_ids": [
+          10127,
+          10125,
+          10095,
+          10085,
+          10070,
+          10046,
+          10021,
+          10007,
+          10002
+        ]
+      },
+      {
         "name": "Finance",
         "count": 9,
         "burn_count": 0,
@@ -234422,22 +234465,6 @@
           10028,
           9999,
           9988
-        ]
-      },
-      {
-        "name": "Agriculture",
-        "count": 8,
-        "burn_count": 1,
-        "mint_count": 7,
-        "event_ids": [
-          10125,
-          10095,
-          10085,
-          10070,
-          10046,
-          10021,
-          10007,
-          10002
         ]
       },
       {
@@ -234515,9 +234542,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 132,
+      "total_mint": 133,
       "direct_action": {
-        "count": 123,
+        "count": 124,
         "pct": 93.2
       },
       "editorial_alarm": {
@@ -234530,9 +234557,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7828,
+      "total_mint": 7829,
       "direct_action": {
-        "count": 7175,
+        "count": 7176,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -234546,8 +234573,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 43,
-      "institutional": 96,
-      "citizen_ratio": 0.309,
+      "institutional": 97,
+      "citizen_ratio": 0.307,
       "daily": [
         {
           "date": "2026-12-01",
@@ -234582,7 +234609,7 @@
         {
           "date": "2026-12-07",
           "citizen": 6,
-          "institutional": 15
+          "institutional": 16
         }
       ],
       "event_ids_citizen": [
@@ -234631,6 +234658,7 @@
         9992
       ],
       "event_ids_institutional": [
+        10127,
         10126,
         10122,
         10121,
