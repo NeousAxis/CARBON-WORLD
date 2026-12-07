@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-07T13:09:16.039944+00:00",
-  "total_events": 10139,
+  "generated_at": "2026-12-07T14:05:35.075336+00:00",
+  "total_events": 10140,
   "total_burned": 8207403295,
-  "total_minted": 12358524024,
+  "total_minted": 12358824024,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10140,
+      "event_title": "At Mercedes-Benz, IG Metall union accepts longer working hours to guarantee plant survival",
+      "event_url": "https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html",
+      "event_source": "Le Monde International",
+      "decision": "MINT",
+      "amount_crbn": 300000,
+      "final_score": -2.09,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] The agreement extends unpaid work, weakening labor protections despite job security. | The agreement secures short-term employment and plant stability, a critical positive outcome for workers and communities, but at the cost of extended working hours without compensation. This trade-off undermines core labor rights and risks setting a precedent for further erosion of work st",
+      "tx_hash": "4BziQ8BMT9cEcjYZ42QGfNGQPLM7gTxFMXkFf3BwfTUFAntNGrXViTKJtJzVs6grXVAj95mRkNGSMfg5gRut9n6c",
+      "created_at": "2026-12-07T14:05:30.140743+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Germany",
+      "region": "Europe",
+      "administration": "Germany-CDU",
+      "positive_aspects_json": "[{\"description\": \"Agreement secures employment and plant survival at Mercedes-Benz until 2032, preventing immediate job losses and economic instability for workers and local communities.\", \"affected_sdgs\": [8, 9, 11], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"ILO\", \"UDHR\"]}, {\"description\": \"Demonstrates collective bargaining and social dialogue between labor union (IG Metall) and employer, upholding freedom of association (ILO Core Labor Standard).\", \"affected_sdgs\": [8, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"ILO\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Increase in weekly working hours (2.5 hours) without corresponding wage increase, violating fair remuneration (UDHR Article 23) and decent work conditions (SDG 8).\", \"affected_sdgs\": [8], \"violated_rights\": [\"UDHR Article 23\", \"ILO Decent Work\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\"]}, {\"description\": \"Potential long-term erosion of labor standards due to competitive pressure, risking normalization of extended hours without pay, undermining SDG 8 and ILO standards.\", \"affected_sdgs\": [8], \"violated_rights\": [\"ILO Working Time\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"ILO\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10139,
       "event_title": "Roaming charges and e-gates: What's in Switzerland's new deal with the UK?",
@@ -233958,8 +233981,8 @@
       },
       {
         "country": "Germany",
-        "count": 8,
-        "total_amount": 2086400
+        "count": 9,
+        "total_amount": 2386400
       },
       {
         "country": "France",
@@ -234017,8 +234040,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.075,
-        "events": 40
+        "burn_ratio": 0.073,
+        "events": 41
       },
       {
         "region": "North America",
@@ -234054,8 +234077,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.925,
-        "events": 40
+        "mint_ratio": 0.927,
+        "events": 41
       }
     ],
     "supply_trend_7d": [
@@ -234091,7 +234114,7 @@
       },
       {
         "date": "2026-12-07",
-        "net_minted": 24284275,
+        "net_minted": 24584275,
         "net_burned": 0
       }
     ],
@@ -234109,7 +234132,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 7,
-        "negative": 144,
+        "negative": 145,
         "event_ids_positive": [
           10105,
           10070,
@@ -234120,6 +234143,7 @@
           9991
         ],
         "event_ids_negative": [
+          10140,
           10139,
           10138,
           10137,
@@ -234268,7 +234292,7 @@
       },
       "UDHR": {
         "positive": 5,
-        "negative": 118,
+        "negative": 119,
         "event_ids_positive": [
           10105,
           10056,
@@ -234277,6 +234301,7 @@
           9991
         ],
         "event_ids_negative": [
+          10140,
           10138,
           10137,
           10136,
@@ -234399,11 +234424,12 @@
       },
       "ILO": {
         "positive": 1,
-        "negative": 12,
+        "negative": 13,
         "event_ids_positive": [
           10009
         ],
         "event_ids_negative": [
+          10140,
           10138,
           10131,
           10115,
@@ -234598,11 +234624,11 @@
       "niche_pct": 86.1,
       "mainstream_pct": 13.9,
       "total_sources_used": 72,
-      "articles_processed": 151
+      "articles_processed": 152
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 151,
+      "total_events": 152,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -234854,9 +234880,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 144,
+      "total_mint": 145,
       "direct_action": {
-        "count": 134,
+        "count": 135,
         "pct": 93.1
       },
       "editorial_alarm": {
@@ -234869,9 +234895,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7841,
+      "total_mint": 7842,
       "direct_action": {
-        "count": 7187,
+        "count": 7188,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -234885,8 +234911,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 47,
-      "institutional": 104,
-      "citizen_ratio": 0.311,
+      "institutional": 105,
+      "citizen_ratio": 0.309,
       "daily": [
         {
           "date": "2026-12-01",
@@ -234921,7 +234947,7 @@
         {
           "date": "2026-12-07",
           "citizen": 10,
-          "institutional": 24
+          "institutional": 25
         }
       ],
       "event_ids_citizen": [
@@ -234974,6 +235000,7 @@
         9992
       ],
       "event_ids_institutional": [
+        10140,
         10139,
         10138,
         10137,
