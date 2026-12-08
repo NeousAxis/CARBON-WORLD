@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-08T02:04:50.535000+00:00",
-  "total_events": 10182,
+  "generated_at": "2026-12-08T03:04:32.493836+00:00",
+  "total_events": 10183,
   "total_burned": 8207753295,
-  "total_minted": 12384458074,
+  "total_minted": 12384714824,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10183,
+      "event_title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 256750,
+      "final_score": -2.86,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Sanctions removal enables fossil fuel trade and geopolitical instability, outweighing limited environmental benefits. | The decision to remove sanctions on these tankers presents a trade-off: it may reduce immediate environmental risks from aging vessels but risks enabling continued fossil fuel dependence and geopolitical instability. The negative aspects outweigh the positive,",
+      "tx_hash": "b9tCfPjQ24L1PeTsr1k6ExFoqSN5Ajek7NZBabmCErfpLcM8tmDyeh1VKMyVJJK1ttxz1m3AHDtLeSGbD4mSSTT",
+      "created_at": "2026-12-08T03:04:28.367320+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Removal of sanctions on aged vessels may facilitate their environmentally responsible scrapping, reducing risks of oil spills or abandonment.\", \"affected_sdgs\": [12, 14], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Lifting sanctions on Iran-linked tankers may enable continued fossil fuel trade, undermining climate action and prolonging reliance on high-emission energy sources.\", \"affected_sdgs\": [7, 13, 14, 15], \"violated_rights\": [], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"PB\"]}, {\"description\": \"Potential normalization of trade with Iran-affiliated entities could weaken international sanctions regimes, risking broader geopolitical instability and undermining human rights protections (e.g., UDHR Article 28).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 28\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 10182,
       "event_title": "US lawmakers release transcript of talk with Nvidia's top lawyer Tim Teter",
@@ -234942,8 +234965,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 40,
-        "total_amount": 29335280
+        "count": 41,
+        "total_amount": 29592030
       },
       {
         "country": "United Kingdom",
@@ -235006,8 +235029,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.068,
-        "events": 44
+        "burn_ratio": 0.067,
+        "events": 45
       },
       {
         "region": "Europe",
@@ -235043,8 +235066,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.932,
-        "events": 44
+        "mint_ratio": 0.933,
+        "events": 45
       }
     ],
     "supply_trend_7d": [
@@ -235080,7 +235103,7 @@
       },
       {
         "date": "2026-12-08",
-        "net_minted": 11970700,
+        "net_minted": 12227450,
         "net_burned": 0
       }
     ],
@@ -235098,7 +235121,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 7,
-        "negative": 179,
+        "negative": 180,
         "event_ids_positive": [
           10163,
           10105,
@@ -235109,6 +235132,7 @@
           10009
         ],
         "event_ids_negative": [
+          10183,
           10182,
           10181,
           10180,
@@ -235292,7 +235316,7 @@
       },
       "UDHR": {
         "positive": 5,
-        "negative": 148,
+        "negative": 149,
         "event_ids_positive": [
           10163,
           10105,
@@ -235301,6 +235325,7 @@
           10009
         ],
         "event_ids_negative": [
+          10183,
           10180,
           10179,
           10178,
@@ -235607,7 +235632,7 @@
       },
       "PB": {
         "positive": 5,
-        "negative": 63,
+        "negative": 64,
         "event_ids_positive": [
           10163,
           10070,
@@ -235616,6 +235641,7 @@
           10025
         ],
         "event_ids_negative": [
+          10183,
           10181,
           10180,
           10172,
@@ -235686,11 +235712,11 @@
       "niche_pct": 81.2,
       "mainstream_pct": 18.8,
       "total_sources_used": 80,
-      "articles_processed": 186
+      "articles_processed": 187
     },
     "cache_hit_rate_7d": {
       "hits": 0,
-      "total_events": 186,
+      "total_events": 187,
       "pct": 0.0
     },
     "active_partners_7d": [],
@@ -235813,6 +235839,29 @@
         ]
       },
       {
+        "name": "Energy",
+        "count": 15,
+        "burn_count": 1,
+        "mint_count": 14,
+        "event_ids": [
+          10183,
+          10172,
+          10167,
+          10162,
+          10156,
+          10141,
+          10124,
+          10123,
+          10071,
+          10045,
+          10027,
+          10026,
+          10013,
+          10004,
+          10002
+        ]
+      },
+      {
         "name": "Tech",
         "count": 15,
         "burn_count": 0,
@@ -235856,28 +235905,6 @@
           10045,
           10027,
           10026
-        ]
-      },
-      {
-        "name": "Energy",
-        "count": 14,
-        "burn_count": 1,
-        "mint_count": 13,
-        "event_ids": [
-          10172,
-          10167,
-          10162,
-          10156,
-          10141,
-          10124,
-          10123,
-          10071,
-          10045,
-          10027,
-          10026,
-          10013,
-          10004,
-          10002
         ]
       },
       {
@@ -235982,14 +236009,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 179,
+      "total_mint": 180,
       "direct_action": {
-        "count": 166,
-        "pct": 92.7
+        "count": 167,
+        "pct": 92.8
       },
       "editorial_alarm": {
         "count": 13,
-        "pct": 7.3
+        "pct": 7.2
       },
       "untyped": {
         "count": 0,
@@ -235997,9 +236024,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7883,
+      "total_mint": 7884,
       "direct_action": {
-        "count": 7226,
+        "count": 7227,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -236013,8 +236040,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 54,
-      "institutional": 132,
-      "citizen_ratio": 0.29,
+      "institutional": 133,
+      "citizen_ratio": 0.289,
       "daily": [
         {
           "date": "2026-12-02",
@@ -236049,7 +236076,7 @@
         {
           "date": "2026-12-08",
           "citizen": 3,
-          "institutional": 12
+          "institutional": 13
         }
       ],
       "event_ids_citizen": [
@@ -236109,6 +236136,7 @@
         9999
       ],
       "event_ids_institutional": [
+        10183,
         10182,
         10181,
         10179,
