@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-09T11:04:45.514807+00:00",
-  "total_events": 10273,
+  "generated_at": "2026-12-09T12:05:29.178880+00:00",
+  "total_events": 10275,
   "total_burned": 8208403295,
-  "total_minted": 12445875177,
+  "total_minted": 12446590177,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10275,
+      "event_title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "event_url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+      "event_source": "The Guardian Environment",
+      "decision": "MINT",
+      "amount_crbn": 415000,
+      "final_score": 1.4,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Credible thinktank data publication, but it documents record fossil emissions and a rising trend, so net impact is negative. | The publication is a credible, actor-driven accountability act that makes fossil fuel majors' emissions visible and comparable. However, the data it reports shows emissions rising to record levels and gas being used as a 'transition fuel' that is not delivering the expected decline, so the net trajectory i",
+      "tx_hash": "5pXt7F4j7ukztfaegPNETUiecqLfBETNfkaCwoS2GhCZfVfQARHCcnwomYKaPijRb4k7uaBWTTSMQTNx5LXDRLL8",
+      "created_at": "2026-12-09T12:05:23.683425+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"InfluenceMap's Carbon Majors data update publicly quantifies fossil fuel producers' emissions, improving transparency and accountability for corporate climate impact.\", \"affected_sdgs\": [13, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The data documents record fossil fuel major emissions in 2025, with gas emissions up over 10% since 2015 and coal emissions 7% above the Paris baseline year, indicating the transition away from fossil fuels is stalling.\", \"affected_sdgs\": [13, 7], \"violated_rights\": [\"CRC Article 24\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"CRC\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
+    {
+      "id": 10274,
+      "event_title": "Australia hits TikTok with first penalty under teen social media ban",
+      "event_url": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
+      "event_source": "Nikkei Asia",
+      "decision": "MINT",
+      "amount_crbn": 300000,
+      "final_score": 2.49,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Institutional action punishes harm by enforcing child protection laws, outweighing speculative access risks. | The enforcement of the teen social media ban represents a proactive step toward protecting minors from potential digital harms, aligning with child rights frameworks. However, the policy risks unintended consequences, such as limiting access to educational resources",
+      "tx_hash": "2RKHqjrErqeZndiEKvUeEXGJb4HbAZNRAgH1QyUtBMv71smFCvfbPwndhqBvBnkLJ9ijuhjLCCryaZ8z341RyWzG",
+      "created_at": "2026-12-09T12:05:21.547973+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Australia",
+      "region": "Oceania",
+      "administration": "Australia-Labor",
+      "positive_aspects_json": "[{\"description\": \"Australia imposes first penalty under a new law banning social media access for minors, enforcing age restrictions to protect children from potential harms of unregulated social media use.\", \"affected_sdgs\": [3, 4, 10, 16], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"CRC\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Potential overreach in enforcement could limit digital literacy and access to information for minors, particularly in marginalized communities.\", \"affected_sdgs\": [4, 10], \"violated_rights\": [\"UDHR Article 19\", \"CRC Article 13\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Risk of selective enforcement or lack of clarity in implementation, which may disproportionately affect certain groups or fail to address root causes of harm.\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 7\"], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 38800
+    },
     {
       "id": 10273,
       "event_title": "Poland moves to introduce fast-track residence permits for migrants from developed countries",
@@ -237035,8 +237081,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 53,
-        "total_amount": 33437415
+        "count": 52,
+        "total_amount": 32833415
       },
       {
         "country": "France",
@@ -237054,9 +237100,9 @@
         "total_amount": 3989500
       },
       {
-        "country": "Brazil",
+        "country": "Australia",
         "count": 9,
-        "total_amount": 1357050
+        "total_amount": 804790
       }
     ],
     "top_countries_burn": [
@@ -237099,8 +237145,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.068,
-        "events": 59
+        "burn_ratio": 0.069,
+        "events": 58
       },
       {
         "region": "Europe",
@@ -237108,12 +237154,17 @@
         "events": 86
       },
       {
-        "region": "Asia",
+        "region": "Oceania",
         "burn_ratio": 0.0,
-        "events": 24
+        "events": 13
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "Oceania",
+        "mint_ratio": 1.0,
+        "events": 13
+      },
       {
         "region": "Asia",
         "mint_ratio": 1.0,
@@ -237125,19 +237176,14 @@
         "events": 16
       },
       {
-        "region": "Oceania",
-        "mint_ratio": 1.0,
-        "events": 12
-      },
-      {
         "region": "Europe",
         "mint_ratio": 0.977,
         "events": 86
       },
       {
         "region": "North America",
-        "mint_ratio": 0.932,
-        "events": 59
+        "mint_ratio": 0.931,
+        "events": 58
       }
     ],
     "supply_trend_7d": [
@@ -237173,7 +237219,7 @@
       },
       {
         "date": "2026-12-09",
-        "net_minted": 27685960,
+        "net_minted": 28400960,
         "net_burned": 650000
       }
     ],
@@ -237191,7 +237237,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 9,
-        "negative": 261,
+        "negative": 262,
         "event_ids_positive": [
           10259,
           10253,
@@ -237204,6 +237250,8 @@
           10009
         ],
         "event_ids_negative": [
+          10275,
+          10274,
           10273,
           10272,
           10271,
@@ -237463,8 +237511,7 @@
           10007,
           10006,
           10005,
-          10004,
-          10003
+          10004
         ]
       },
       "UDHR": {
@@ -237480,6 +237527,7 @@
           10009
         ],
         "event_ids_negative": [
+          10274,
           10273,
           10272,
           10271,
@@ -237702,8 +237750,7 @@
           10008,
           10007,
           10006,
-          10005,
-          10003
+          10005
         ]
       },
       "ILO": {
@@ -237752,13 +237799,15 @@
       },
       "CRC": {
         "positive": 3,
-        "negative": 62,
+        "negative": 64,
         "event_ids_positive": [
           10163,
           10105,
           10009
         ],
         "event_ids_negative": [
+          10275,
+          10274,
           10268,
           10265,
           10250,
@@ -237825,7 +237874,7 @@
       },
       "UNDRIP": {
         "positive": 3,
-        "negative": 51,
+        "negative": 50,
         "event_ids_positive": [
           10259,
           10056,
@@ -237881,8 +237930,7 @@
           10026,
           10010,
           10007,
-          10005,
-          10003
+          10005
         ]
       },
       "Animal": {
@@ -237930,7 +237978,7 @@
       },
       "PB": {
         "positive": 6,
-        "negative": 85,
+        "negative": 86,
         "event_ids_positive": [
           10259,
           10163,
@@ -237940,6 +237988,7 @@
           10025
         ],
         "event_ids_negative": [
+          10275,
           10270,
           10268,
           10264,
@@ -238032,11 +238081,11 @@
       "niche_pct": 67.8,
       "mainstream_pct": 32.2,
       "total_sources_used": 87,
-      "articles_processed": 271
+      "articles_processed": 272
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 271,
+      "total_events": 272,
       "pct": 0.4
     },
     "active_partners_7d": [],
@@ -238145,10 +238194,11 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 28,
+        "count": 29,
         "burn_count": 2,
-        "mint_count": 26,
+        "mint_count": 27,
         "event_ids": [
+          10275,
           10271,
           10268,
           10257,
@@ -238212,10 +238262,11 @@
       },
       {
         "name": "Tech",
-        "count": 21,
+        "count": 22,
         "burn_count": 1,
-        "mint_count": 20,
+        "mint_count": 21,
         "event_ids": [
+          10274,
           10269,
           10257,
           10253,
@@ -238382,9 +238433,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 262,
+      "total_mint": 263,
       "direct_action": {
-        "count": 241,
+        "count": 242,
         "pct": 92.0
       },
       "editorial_alarm": {
@@ -238397,9 +238448,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7972,
+      "total_mint": 7974,
       "direct_action": {
-        "count": 7307,
+        "count": 7309,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -238413,8 +238464,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 71,
-      "institutional": 200,
-      "citizen_ratio": 0.262,
+      "institutional": 201,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-12-03",
@@ -238449,7 +238500,7 @@
         {
           "date": "2026-12-09",
           "citizen": 7,
-          "institutional": 27
+          "institutional": 29
         }
       ],
       "event_ids_citizen": [
@@ -238526,6 +238577,8 @@
         10005
       ],
       "event_ids_institutional": [
+        10275,
+        10274,
         10273,
         10271,
         10270,
@@ -238724,8 +238777,7 @@
         10008,
         10007,
         10006,
-        10004,
-        10003
+        10004
       ]
     }
   }
