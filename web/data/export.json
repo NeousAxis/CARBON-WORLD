@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-09T14:07:37.458426+00:00",
-  "total_events": 10280,
+  "generated_at": "2026-12-09T15:04:08.283064+00:00",
+  "total_events": 10282,
   "total_burned": 8208403295,
-  "total_minted": 12448112977,
+  "total_minted": 12448864497,
   "pending_reviews": 1,
   "events": [
+    {
+      "id": 10282,
+      "event_title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+      "event_url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
+      "event_source": "Deutsche Welle World",
+      "decision": "MINT",
+      "amount_crbn": 748000,
+      "final_score": -5.62,
+      "confidence": 8,
+      "justification": "Deportation of Rohingya to Myanmar violates core human rights and enables persecution, warranting MINT. | The deportation plan directly violates core human rights frameworks, including the UDHR and CRC, by forcibly returning refugees to a context of documented genocide and persecution. The action undermines SDGs 10 (Reduced Inequalities) and 16 (Peace and Justice) by enabling impunity and exacerbating vulnerability. No countervailing positive aspects are identified in the decision itself.",
+      "tx_hash": "2sJPgjL5zajxoJfLjCSJgtz2DmPh8r9AM9rGNyX1peq7FxWtij9sebg2FC4sWVWHoisuRi5GaMVFLYQCusRjowTy",
+      "created_at": "2026-12-09T15:04:02.831191+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Malaysia",
+      "region": "Asia",
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Malaysia's plan to deport 6,800 Rohingya refugees back to Myanmar, despite ongoing persecution and an ICJ genocide ruling, forcibly returns a vulnerable population to a high-risk environment.\", \"affected_sdgs\": [1, 10, 16], \"violated_rights\": [\"UDHR Article 3 (Right to Life, Liberty, Security)\", \"UDHR Article 9 (No Arbitrary Detention/Exile)\", \"UDHR Article 14 (Right to Seek Asylum)\", \"CRC Article 22 (Refugee Children Protection)\", \"UNDRIP Article 7 (Right to Life, Physical Integrity)\"], \"magnitude\": 9, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"UNDRIP\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 7480000
+    },
+    {
+      "id": 10281,
+      "event_title": "'Destroy their system': man disrupts Madlanga Commission, forced out while shouting",
+      "event_url": "https://www.dailymaverick.co.za/article/2026-12-09-destroy-their-system-man-disrupts-madlanga-commission-forced-out-while-shouting/",
+      "event_source": "Daily Maverick (South Africa)",
+      "decision": "MINT",
+      "amount_crbn": 3520,
+      "final_score": -1.72,
+      "confidence": 7,
+      "justification": "Disruption harms justice and transparency, warranting a negative (MINT) assessment. | The disruption impedes transparency and the right to a fair public hearing, representing a clear negative impact on justice and accountability.",
+      "tx_hash": "3aCTBuBCHTm2bZsL4XVyYWYEXe6D4zBdCtBgTRB6QcNYEtYmSetDyT2igGfPeQdgZnkgE6RiNTFLnkcQFLGb6xrr",
+      "created_at": "2026-12-09T15:04:00.698499+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "South Africa",
+      "region": "Africa",
+      "administration": "South Africa-ANC",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Man disrupts Madlanga Commission hearing, halting public inquiry and undermining fair and public hearing\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 10\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
     {
       "id": 10280,
       "event_title": "Reserve Bank update 'shows economic decoupling under way'",
@@ -237250,8 +237296,8 @@
     "top_regions_sustainable": [
       {
         "region": "Africa",
-        "burn_ratio": 0.143,
-        "events": 7
+        "burn_ratio": 0.125,
+        "events": 8
       },
       {
         "region": "Latin America",
@@ -237269,21 +237315,21 @@
         "events": 89
       },
       {
-        "region": "Oceania",
+        "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 14
+        "events": 25
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 25
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 14
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 24
       },
       {
         "region": "MENA",
@@ -237334,7 +237380,7 @@
       },
       {
         "date": "2026-12-09",
-        "net_minted": 29923760,
+        "net_minted": 30675280,
         "net_burned": 650000
       }
     ],
@@ -237352,7 +237398,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 9,
-        "negative": 267,
+        "negative": 268,
         "event_ids_positive": [
           10259,
           10253,
@@ -237365,6 +237411,8 @@
           10009
         ],
         "event_ids_negative": [
+          10282,
+          10281,
           10280,
           10279,
           10278,
@@ -237630,13 +237678,12 @@
           10008,
           10007,
           10006,
-          10005,
-          10004
+          10005
         ]
       },
       "UDHR": {
         "positive": 7,
-        "negative": 228,
+        "negative": 230,
         "event_ids_positive": [
           10259,
           10253,
@@ -237647,6 +237694,8 @@
           10009
         ],
         "event_ids_negative": [
+          10282,
+          10281,
           10280,
           10279,
           10277,
@@ -237923,13 +237972,14 @@
       },
       "CRC": {
         "positive": 3,
-        "negative": 65,
+        "negative": 66,
         "event_ids_positive": [
           10163,
           10105,
           10009
         ],
         "event_ids_negative": [
+          10282,
           10279,
           10275,
           10274,
@@ -237999,13 +238049,14 @@
       },
       "UNDRIP": {
         "positive": 3,
-        "negative": 53,
+        "negative": 54,
         "event_ids_positive": [
           10259,
           10056,
           10025
         ],
         "event_ids_negative": [
+          10282,
           10279,
           10277,
           10276,
@@ -238107,7 +238158,7 @@
       },
       "PB": {
         "positive": 6,
-        "negative": 90,
+        "negative": 89,
         "event_ids_positive": [
           10259,
           10163,
@@ -238205,20 +238256,19 @@
           10012,
           10010,
           10007,
-          10005,
-          10004
+          10005
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 67.8,
-      "mainstream_pct": 32.2,
-      "total_sources_used": 87,
-      "articles_processed": 277
+      "niche_pct": 66.3,
+      "mainstream_pct": 33.7,
+      "total_sources_used": 86,
+      "articles_processed": 278
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 277,
+      "total_events": 278,
       "pct": 0.4
     },
     "active_partners_7d": [],
@@ -238244,9 +238294,9 @@
       },
       {
         "name": "EU",
-        "count": 10,
+        "count": 9,
         "burn_count": 0,
-        "mint_count": 10,
+        "mint_count": 9,
         "event_ids": [
           10239,
           10228,
@@ -238256,8 +238306,7 @@
           10135,
           10096,
           10024,
-          10011,
-          10004
+          10011
         ]
       },
       {
@@ -238327,9 +238376,9 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 30,
+        "count": 29,
         "burn_count": 2,
-        "mint_count": 28,
+        "mint_count": 27,
         "event_ids": [
           10276,
           10275,
@@ -238359,8 +238408,7 @@
           10045,
           10027,
           10026,
-          10013,
-          10004
+          10013
         ]
       },
       {
@@ -238570,10 +238618,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 268,
+      "total_mint": 269,
       "direct_action": {
-        "count": 244,
-        "pct": 91.0
+        "count": 245,
+        "pct": 91.1
       },
       "editorial_alarm": {
         "count": 23,
@@ -238585,9 +238633,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 7979,
+      "total_mint": 7981,
       "direct_action": {
-        "count": 7311,
+        "count": 7313,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -238601,8 +238649,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 74,
-      "institutional": 203,
-      "citizen_ratio": 0.267,
+      "institutional": 204,
+      "citizen_ratio": 0.266,
       "daily": [
         {
           "date": "2026-12-03",
@@ -238637,7 +238685,7 @@
         {
           "date": "2026-12-09",
           "citizen": 10,
-          "institutional": 31
+          "institutional": 33
         }
       ],
       "event_ids_citizen": [
@@ -238717,6 +238765,8 @@
         10005
       ],
       "event_ids_institutional": [
+        10282,
+        10281,
         10280,
         10279,
         10275,
@@ -238918,8 +238968,7 @@
         10010,
         10008,
         10007,
-        10006,
-        10004
+        10006
       ]
     }
   }
