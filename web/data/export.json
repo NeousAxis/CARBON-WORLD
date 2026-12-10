@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-10T06:04:18.077824+00:00",
-  "total_events": 10323,
+  "generated_at": "2026-12-10T07:04:10.512461+00:00",
+  "total_events": 10324,
   "total_burned": 8210118295,
-  "total_minted": 12467484082,
+  "total_minted": 12467488862,
   "pending_reviews": 2,
   "events": [
+    {
+      "id": 10324,
+      "event_title": "\"It was through the press that we discovered the lead levels\": contaminated children, prefecture dragging its feet",
+      "event_url": "https://reporterre.net/C-est-par-la-presse-qu-on-a-decouvert-les-taux-de-plomb-des-enfants-contamines-la",
+      "event_source": "Reporterre",
+      "decision": "MINT",
+      "amount_crbn": 4780,
+      "final_score": -2.55,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Press exposes child lead exposure in Saint-Nazaire; prefecture slow to act on industrial soil pollution. Net negative, local scope. | The press investigation is a valid, positive accountability act that makes hidden harm visible. However, the prefecture's inaction and defensiveness toward documented child lead exposure weigh more heavily. The net judgment is negative, with impact concentrated in one city and an incomplete article ",
+      "tx_hash": "5KMVdX7zW52TyGycD6sNvnb1BydmRcp61C5jFFBupNMkB4jYi56HMoQHuW8wd9QqB8q1tLtpVe3njqqgdwggcnJK",
+      "created_at": "2026-12-10T07:04:04.688300+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "France",
+      "region": "Europe",
+      "administration": "France-Renaissance",
+      "positive_aspects_json": "[{\"description\": \"Reporterre's investigative reportage exposed lead contamination in Saint-Nazaire gardens and children's blood, creating public awareness and pressure for action.\", \"affected_sdgs\": [3, 16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Lead contamination of soils and children's blood, linked to decades of industrial pollution that authorities long ignored.\", \"affected_sdgs\": [3, 10, 11], \"violated_rights\": [\"UDHR Article 25\", \"CRC Article 24\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"PB\"]}, {\"description\": \"The prefecture's defensive posture and delayed response to contamination evidence, which postpones protection of exposed residents.\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 8\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "editorial_alarm",
+      "amount_index": 478000
+    },
     {
       "id": 10323,
       "event_title": "In Italy, the steel sector halts due to electricity prices",
@@ -238190,8 +238213,8 @@
       },
       {
         "country": "France",
-        "count": 35,
-        "total_amount": 10978353
+        "count": 36,
+        "total_amount": 10983133
       },
       {
         "country": "Germany",
@@ -238260,7 +238283,7 @@
       {
         "region": "Europe",
         "burn_ratio": 0.019,
-        "events": 105
+        "events": 106
       }
     ],
     "top_regions_destructive": [
@@ -238277,7 +238300,7 @@
       {
         "region": "Europe",
         "mint_ratio": 0.981,
-        "events": 105
+        "events": 106
       },
       {
         "region": "Asia",
@@ -238323,7 +238346,7 @@
       },
       {
         "date": "2026-12-10",
-        "net_minted": 4445575,
+        "net_minted": 4450355,
         "net_burned": 1215000
       }
     ],
@@ -238341,7 +238364,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 13,
-        "negative": 302,
+        "negative": 303,
         "event_ids_positive": [
           10322,
           10313,
@@ -238358,6 +238381,7 @@
           10009
         ],
         "event_ids_negative": [
+          10324,
           10323,
           10321,
           10320,
@@ -238664,7 +238688,7 @@
       },
       "UDHR": {
         "positive": 9,
-        "negative": 260,
+        "negative": 261,
         "event_ids_positive": [
           10313,
           10300,
@@ -238677,6 +238701,7 @@
           10009
         ],
         "event_ids_negative": [
+          10324,
           10323,
           10321,
           10320,
@@ -238993,7 +239018,7 @@
       },
       "CRC": {
         "positive": 5,
-        "negative": 71,
+        "negative": 72,
         "event_ids_positive": [
           10322,
           10306,
@@ -239002,6 +239027,7 @@
           10009
         ],
         "event_ids_negative": [
+          10324,
           10318,
           10317,
           10315,
@@ -239198,7 +239224,7 @@
       },
       "PB": {
         "positive": 9,
-        "negative": 101,
+        "negative": 102,
         "event_ids_positive": [
           10322,
           10306,
@@ -239211,6 +239237,7 @@
           10025
         ],
         "event_ids_negative": [
+          10324,
           10323,
           10312,
           10311,
@@ -239319,11 +239346,11 @@
       "niche_pct": 58.6,
       "mainstream_pct": 41.4,
       "total_sources_used": 87,
-      "articles_processed": 316
+      "articles_processed": 317
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 316,
+      "total_events": 317,
       "pct": 0.3
     },
     "active_partners_7d": [],
@@ -239686,14 +239713,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 303,
+      "total_mint": 304,
       "direct_action": {
         "count": 275,
-        "pct": 90.8
+        "pct": 90.5
       },
       "editorial_alarm": {
-        "count": 27,
-        "pct": 8.9
+        "count": 28,
+        "pct": 9.2
       },
       "untyped": {
         "count": 1,
@@ -239701,13 +239728,13 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8018,
+      "total_mint": 8019,
       "direct_action": {
         "count": 7346,
         "pct": 91.6
       },
       "editorial_alarm": {
-        "count": 569,
+        "count": 570,
         "pct": 7.1
       },
       "untyped": {
@@ -239716,9 +239743,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 86,
+      "citizen": 87,
       "institutional": 230,
-      "citizen_ratio": 0.272,
+      "citizen_ratio": 0.274,
       "daily": [
         {
           "date": "2026-12-04",
@@ -239752,11 +239779,12 @@
         },
         {
           "date": "2026-12-10",
-          "citizen": 6,
+          "citizen": 7,
           "institutional": 8
         }
       ],
       "event_ids_citizen": [
+        10324,
         10322,
         10316,
         10315,
