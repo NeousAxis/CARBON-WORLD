@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-10T23:07:27.502162+00:00",
-  "total_events": 10364,
+  "generated_at": "2026-12-11T00:06:51.345400+00:00",
+  "total_events": 10365,
   "total_burned": 8211154495,
-  "total_minted": 12487804162,
+  "total_minted": 12487905162,
   "pending_reviews": 2,
   "events": [
+    {
+      "id": 10365,
+      "event_title": "Nigeria Targets US$1.5B a Month From Abroad",
+      "event_url": "https://www.riotimesonline.com/nigeria-remittances-target-1-5-billion-month-2027/",
+      "event_source": "The Rio Times (BR EN)",
+      "decision": "MINT",
+      "amount_crbn": 101000,
+      "final_score": 1.01,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Modest, uncertain benefits from a remittance target outweighed by unclear cost and access safeguards; final score 1.01 falls in the MINT range. | The Central Bank target is an official policy goal with a named actor, so the article is valid. Its likely benefit to households is real but indirect, and the article g",
+      "tx_hash": "4HLxbN9FRUtDFHw5x2zdbF34fDnvi4zbUCvaWhr98bKq2biiY8qRrtXxkf5tuhsr1efBNp1KWsGCr3sBmDak6P9",
+      "created_at": "2026-12-11T00:06:44.555309+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Nigeria",
+      "region": "Africa",
+      "administration": "Nigeria-APC",
+      "positive_aspects_json": "[{\"description\": \"Higher formal remittance flows could raise household incomes and consumption for families in Nigeria, supporting poverty reduction and access to basic needs.\", \"affected_sdgs\": [1, 10], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"A stated national target to channel diaspora money through formal channels could improve transparency and foreign-exchange management.\", \"affected_sdgs\": [8, 17], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Pressure to route remittances through formal channels may raise costs or exclude low-income senders who rely on informal or lower-cost routes. The article gives no detail on fees or safeguards.\", \"affected_sdgs\": [10], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 2, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
     {
       "id": 10364,
       "event_title": "Japan eyes new EV tax of about $25 a year",
@@ -239186,14 +239209,14 @@
         "events": 21
       },
       {
-        "region": "Africa",
-        "burn_ratio": 0.071,
-        "events": 14
-      },
-      {
         "region": "North America",
         "burn_ratio": 0.068,
         "events": 73
+      },
+      {
+        "region": "Africa",
+        "burn_ratio": 0.067,
+        "events": 15
       },
       {
         "region": "Asia",
@@ -239228,17 +239251,12 @@
         "events": 31
       },
       {
-        "region": "North America",
-        "mint_ratio": 0.932,
-        "events": 73
+        "region": "Africa",
+        "mint_ratio": 0.933,
+        "events": 15
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-12-04",
-        "net_minted": 610600,
-        "net_burned": 0
-      },
       {
         "date": "2026-12-05",
         "net_minted": 30678780,
@@ -239268,6 +239286,11 @@
         "date": "2026-12-10",
         "net_minted": 23325655,
         "net_burned": 2251200
+      },
+      {
+        "date": "2026-12-11",
+        "net_minted": 101000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -239284,7 +239307,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 14,
-        "negative": 336,
+        "negative": 337,
         "event_ids_positive": [
           10347,
           10344,
@@ -239302,6 +239325,7 @@
           10025
         ],
         "event_ids_negative": [
+          10365,
           10364,
           10363,
           10362,
@@ -239642,7 +239666,7 @@
       },
       "UDHR": {
         "positive": 10,
-        "negative": 286,
+        "negative": 287,
         "event_ids_positive": [
           10347,
           10344,
@@ -239656,6 +239680,7 @@
           10025
         ],
         "event_ids_negative": [
+          10365,
           10363,
           10362,
           10361,
@@ -240363,11 +240388,11 @@
       "niche_pct": 58.9,
       "mainstream_pct": 41.1,
       "total_sources_used": 90,
-      "articles_processed": 351
+      "articles_processed": 352
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 351,
+      "total_events": 352,
       "pct": 0.3
     },
     "active_partners_7d": [],
@@ -240535,10 +240560,11 @@
       },
       {
         "name": "Finance",
-        "count": 30,
+        "count": 31,
         "burn_count": 0,
-        "mint_count": 30,
+        "mint_count": 31,
         "event_ids": [
+          10365,
           10363,
           10359,
           10357,
@@ -240755,9 +240781,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 337,
+      "total_mint": 338,
       "direct_action": {
-        "count": 307,
+        "count": 308,
         "pct": 91.1
       },
       "editorial_alarm": {
@@ -240770,9 +240796,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8056,
+      "total_mint": 8057,
       "direct_action": {
-        "count": 7382,
+        "count": 7383,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -240786,14 +240812,9 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 96,
-      "institutional": 255,
-      "citizen_ratio": 0.274,
+      "institutional": 256,
+      "citizen_ratio": 0.273,
       "daily": [
-        {
-          "date": "2026-12-04",
-          "citizen": 1,
-          "institutional": 1
-        },
         {
           "date": "2026-12-05",
           "citizen": 20,
@@ -240823,6 +240844,11 @@
           "date": "2026-12-10",
           "citizen": 17,
           "institutional": 37
+        },
+        {
+          "date": "2026-12-11",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -240924,6 +240950,7 @@
         10014
       ],
       "event_ids_institutional": [
+        10365,
         10364,
         10363,
         10361,
