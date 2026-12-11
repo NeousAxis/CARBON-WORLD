@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-11T07:06:35.630091+00:00",
-  "total_events": 10382,
+  "generated_at": "2026-12-11T09:05:04.358667+00:00",
+  "total_events": 10383,
   "total_burned": 8211519495,
-  "total_minted": 12502084142,
+  "total_minted": 12502688142,
   "pending_reviews": 3,
   "events": [
+    {
+      "id": 10383,
+      "event_title": "In DRC, Ebola epidemic exceeds 13,000 cases as armed violence complicates health interventions",
+      "event_url": "https://www.letemps.ch/monde/afrique/en-rdc-l-epidemie-d-ebola-depasse-les-13-000-cas-et-les-violences-armees-compliquent-les-interventions-sanitaires",
+      "event_source": "Le Temps (CH)",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -1.74,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Ebola response actions are real but outpaced by armed violence and late reporting; net harm to life and health in DRC outweighs the early measures. | The response actions (vaccine trials, WHO's truce appeal, Nigeria's containment declaration) are real but are outpaced by armed violence and delayed reporting that prevent contact tracing and care. The net position is negative, with concrete harm to life and health outweighing the ea",
+      "tx_hash": "5K6m9rbdCWgSrqRM7ZF8pP9E31fNH55fDdvVhCTJHMs6msZxTuDHeXN71LtFCtVTyUnzNdTXsXATNG9dFDVNwQoV",
+      "created_at": "2026-12-11T09:04:56.891836+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Vaccine trials against the Bundibugyo Ebola strain began the week before the article, a concrete scientific step toward containment.\", \"affected_sdgs\": [3], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"WHO Director-General publicly called before the UN Security Council for a six-month humanitarian truce among all belligerents to enable the health response.\", \"affected_sdgs\": [3, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Nigeria's health ministry formally declared the country Ebola-free after 42 days without new cases, showing containment in some areas.\", \"affected_sdgs\": [3], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Armed violence (ADF attacks, CRP clashes, M23 front lines) blocks contact tracing and care, letting the outbreak grow to over 13,000 confirmed cases and about 6,495 deaths.\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 25\", \"CRC Article 24\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"The DRC declared its outbreak several weeks late, and community distrust leaves cases in eastern and northern provinces under-counted and poorly followed.\", \"affected_sdgs\": [3], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 10382,
       "event_title": "Review decision on Wānaka sewage sludge disposal pushed back",
@@ -239680,7 +239703,7 @@
       },
       {
         "date": "2026-12-11",
-        "net_minted": 14279980,
+        "net_minted": 14883980,
         "net_burned": 365000
       }
     ],
@@ -239698,7 +239721,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 16,
-        "negative": 351,
+        "negative": 352,
         "event_ids_positive": [
           10378,
           10367,
@@ -239718,6 +239741,7 @@
           10025
         ],
         "event_ids_negative": [
+          10383,
           10382,
           10381,
           10380,
@@ -240073,7 +240097,7 @@
       },
       "UDHR": {
         "positive": 12,
-        "negative": 298,
+        "negative": 299,
         "event_ids_positive": [
           10378,
           10367,
@@ -240089,6 +240113,7 @@
           10025
         ],
         "event_ids_negative": [
+          10383,
           10381,
           10380,
           10379,
@@ -240448,7 +240473,7 @@
       },
       "CRC": {
         "positive": 4,
-        "negative": 84,
+        "negative": 85,
         "event_ids_positive": [
           10322,
           10306,
@@ -240456,6 +240481,7 @@
           10105
         ],
         "event_ids_negative": [
+          10383,
           10373,
           10372,
           10361,
@@ -240823,11 +240849,11 @@
       "niche_pct": 59.1,
       "mainstream_pct": 40.9,
       "total_sources_used": 93,
-      "articles_processed": 369
+      "articles_processed": 370
     },
     "cache_hit_rate_7d": {
       "hits": 2,
-      "total_events": 369,
+      "total_events": 370,
       "pct": 0.5
     },
     "active_partners_7d": [],
@@ -240875,10 +240901,11 @@
       },
       {
         "name": "WHO",
-        "count": 8,
+        "count": 9,
         "burn_count": 1,
-        "mint_count": 7,
+        "mint_count": 8,
         "event_ids": [
+          10383,
           10359,
           10294,
           10293,
@@ -241226,10 +241253,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 353,
+      "total_mint": 354,
       "direct_action": {
-        "count": 321,
-        "pct": 90.9
+        "count": 322,
+        "pct": 91.0
       },
       "editorial_alarm": {
         "count": 30,
@@ -241241,9 +241268,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8073,
+      "total_mint": 8074,
       "direct_action": {
-        "count": 7397,
+        "count": 7398,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -241257,8 +241284,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 103,
-      "institutional": 266,
-      "citizen_ratio": 0.279,
+      "institutional": 267,
+      "citizen_ratio": 0.278,
       "daily": [
         {
           "date": "2026-12-05",
@@ -241293,7 +241320,7 @@
         {
           "date": "2026-12-11",
           "citizen": 7,
-          "institutional": 11
+          "institutional": 12
         }
       ],
       "event_ids_citizen": [
@@ -241402,6 +241429,7 @@
         10014
       ],
       "event_ids_institutional": [
+        10383,
         10382,
         10381,
         10377,
