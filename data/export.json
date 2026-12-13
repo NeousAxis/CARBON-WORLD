@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-13T11:03:31.219820+00:00",
-  "total_events": 10475,
+  "generated_at": "2026-12-13T12:04:03.744242+00:00",
+  "total_events": 10476,
   "total_burned": 8220065995,
-  "total_minted": 12551831852,
+  "total_minted": 12552372852,
   "pending_reviews": 4,
   "events": [
+    {
+      "id": 10476,
+      "event_title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -2.34,
+      "confidence": 7,
+      "justification": "Netanyahu's incitement sparked violent protests, harming public safety and violating assembly rights. | While the speech promoted democratic participation, it primarily incited violence that harmed public safety and violated rights to peaceful assembly, resulting in a net negative ethical impact.",
+      "tx_hash": "4pzJfz5h7sVDhfgK8qGSqR4zNBxWugNFSqMMUVwbioxkVRKYX4h4jAM9iNGEVAxQCRbGJQmrSj8iwRxDXKH1HZGf",
+      "created_at": "2026-12-13T12:03:56.690984+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Netanyahu's call encouraged political expression and civic engagement\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Incitement to violent protest caused injuries, arrests and undermined peaceful assembly\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 20\", \"UDHR Article 3\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10475,
       "event_title": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems",
@@ -241761,14 +241784,14 @@
     ],
     "top_regions_destructive": [
       {
-        "region": "Oceania",
-        "mint_ratio": 1.0,
-        "events": 20
-      },
-      {
         "region": "MENA",
         "mint_ratio": 1.0,
         "events": 18
+      },
+      {
+        "region": "Oceania",
+        "mint_ratio": 1.0,
+        "events": 20
       },
       {
         "region": "Europe",
@@ -241819,7 +241842,7 @@
       },
       {
         "date": "2026-12-13",
-        "net_minted": 11822380,
+        "net_minted": 12363380,
         "net_burned": 150000
       }
     ],
@@ -241862,6 +241885,7 @@
           10105
         ],
         "event_ids_negative": [
+          10476,
           10475,
           10474,
           10473,
@@ -242233,8 +242257,7 @@
           10084,
           10083,
           10082,
-          10081,
-          10080
+          10081
         ]
       },
       "UDHR": {
@@ -242260,6 +242283,7 @@
           10105
         ],
         "event_ids_negative": [
+          10476,
           10475,
           10474,
           10473,
@@ -242567,8 +242591,7 @@
           10085,
           10084,
           10082,
-          10081,
-          10080
+          10081
         ]
       },
       "ILO": {
@@ -242631,7 +242654,7 @@
       },
       "CRC": {
         "positive": 6,
-        "negative": 82,
+        "negative": 81,
         "event_ids_positive": [
           10463,
           10399,
@@ -242721,8 +242744,7 @@
           10116,
           10115,
           10110,
-          10109,
-          10080
+          10109
         ]
       },
       "UNDRIP": {
@@ -243327,9 +243349,9 @@
       },
       {
         "name": "Defense",
-        "count": 19,
+        "count": 18,
         "burn_count": 0,
-        "mint_count": 19,
+        "mint_count": 18,
         "event_ids": [
           10475,
           10467,
@@ -243348,8 +243370,7 @@
           10122,
           10112,
           10110,
-          10109,
-          10080
+          10109
         ]
       },
       {
@@ -243459,9 +243480,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8157,
+      "total_mint": 8158,
       "direct_action": {
-        "count": 7473,
+        "count": 7474,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -243474,9 +243495,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 105,
-      "institutional": 291,
-      "citizen_ratio": 0.265,
+      "citizen": 106,
+      "institutional": 290,
+      "citizen_ratio": 0.268,
       "daily": [
         {
           "date": "2026-12-07",
@@ -243510,11 +243531,12 @@
         },
         {
           "date": "2026-12-13",
-          "citizen": 3,
+          "citizen": 4,
           "institutional": 9
         }
       ],
       "event_ids_citizen": [
+        10476,
         10469,
         10467,
         10465,
@@ -243911,8 +243933,7 @@
         10085,
         10084,
         10082,
-        10081,
-        10080
+        10081
       ]
     }
   }
