@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-14T03:04:45.282079+00:00",
-  "total_events": 10496,
+  "generated_at": "2026-12-14T04:05:35.562789+00:00",
+  "total_events": 10498,
   "total_burned": 8221015995,
-  "total_minted": 12562450432,
+  "total_minted": 12563054432,
   "pending_reviews": 5,
   "events": [
+    {
+      "id": 10498,
+      "event_title": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
+      "event_url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 63000,
+      "final_score": 1.26,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Named PM call for AI oversight is modestly positive but non-binding; final score 1.26 falls at or below the 4 threshold, so MINT per the rule. | The article reports a named head of government calling for human oversight of AI-driven cyber operations, a reasonable safeguard. However, it is a call rather than a bin",
+      "tx_hash": "3fB4qC3DuZa1WwBXZJ6JuqDUvYVa98pPJBCZYK8v4iG73QVupvbdHs7BFXGtivrDR1Xam3EmzgebvCbKztKY6BFy",
+      "created_at": "2026-12-14T04:05:28.897550+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Australia",
+      "region": "Oceania",
+      "administration": "Australia-Labor",
+      "positive_aspects_json": "[{\"description\": \"Prime Minister Albanese publicly calls for human oversight of AI in cyber defence, a stated policy position from a named head of government\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Reported exposure of millions of people's data in a wave of hacks; the call itself is not a binding measure and does not yet reduce this harm\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 12\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
+    {
+      "id": 10497,
+      "event_title": "Petroperú Adopts New Management Structure",
+      "event_url": "https://www.riotimesonline.com/petroperu-new-management-structure-reorganisation/",
+      "event_source": "The Rio Times (BR EN)",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -1.67,
+      "confidence": 7,
+      "justification": "Restructuring sustains fossil fuel operations outweighing modest efficiency gains. | While the new management structure may bring modest efficiency gains, it primarily enables ongoing fossil‑fuel extraction, which harms climate goals and undermines sustainable development.",
+      "tx_hash": "67pR5dU3WwarrPqv4Wwqji4S9EwrKZqHkS4Ruv5QfKt3UcCEawzW8aTFrtiUMN2mHMxJUX6ws1kATaANHfJzbhe4",
+      "created_at": "2026-12-14T04:05:26.670566+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Peru",
+      "region": "Latin America",
+      "administration": "Peru-FP",
+      "positive_aspects_json": "[{\"description\": \"Restructuring aims to improve operational efficiency and governance of the state oil company\", \"affected_sdgs\": [8, 9, 12], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Continued operation of a state-owned oil company supports fossil‑fuel production, increasing greenhouse‑gas emissions\", \"affected_sdgs\": [7, 12, 13], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"PB\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10496,
       "event_title": "Queensland government considers renaming K'gari to dual name",
@@ -242179,8 +242225,8 @@
       },
       {
         "country": "Australia",
-        "count": 13,
-        "total_amount": 1406800
+        "count": 14,
+        "total_amount": 1469800
       },
       {
         "country": "United Kingdom",
@@ -242218,8 +242264,8 @@
     "top_regions_sustainable": [
       {
         "region": "Latin America",
-        "burn_ratio": 0.24,
-        "events": 25
+        "burn_ratio": 0.231,
+        "events": 26
       },
       {
         "region": "North America",
@@ -242246,7 +242292,7 @@
       {
         "region": "Oceania",
         "mint_ratio": 1.0,
-        "events": 20
+        "events": 21
       },
       {
         "region": "MENA",
@@ -242302,7 +242348,7 @@
       },
       {
         "date": "2026-12-14",
-        "net_minted": 6845200,
+        "net_minted": 7449200,
         "net_burned": 0
       }
     ],
@@ -242320,7 +242366,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 22,
-        "negative": 359,
+        "negative": 361,
         "event_ids_positive": [
           10491,
           10481,
@@ -242346,6 +242392,8 @@
           10163
         ],
         "event_ids_negative": [
+          10498,
+          10497,
           10496,
           10495,
           10494,
@@ -242709,7 +242757,7 @@
       },
       "UDHR": {
         "positive": 17,
-        "negative": 300,
+        "negative": 302,
         "event_ids_positive": [
           10481,
           10472,
@@ -242730,6 +242778,8 @@
           10163
         ],
         "event_ids_negative": [
+          10498,
+          10497,
           10496,
           10494,
           10493,
@@ -243328,7 +243378,7 @@
       },
       "PB": {
         "positive": 15,
-        "negative": 130,
+        "negative": 131,
         "event_ids_positive": [
           10491,
           10481,
@@ -243347,6 +243397,7 @@
           10163
         ],
         "event_ids_negative": [
+          10497,
           10492,
           10480,
           10479,
@@ -243484,11 +243535,11 @@
       "niche_pct": 58.8,
       "mainstream_pct": 41.2,
       "total_sources_used": 85,
-      "articles_processed": 383
+      "articles_processed": 385
     },
     "cache_hit_rate_7d": {
       "hits": 2,
-      "total_events": 383,
+      "total_events": 385,
       "pct": 0.5
     },
     "active_partners_7d": [],
@@ -243609,10 +243660,11 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 44,
+        "count": 45,
         "burn_count": 3,
-        "mint_count": 41,
+        "mint_count": 42,
         "event_ids": [
+          10497,
           10444,
           10435,
           10411,
@@ -243705,10 +243757,11 @@
       },
       {
         "name": "Tech",
-        "count": 26,
+        "count": 27,
         "burn_count": 3,
-        "mint_count": 23,
+        "mint_count": 24,
         "event_ids": [
+          10498,
           10481,
           10449,
           10440,
@@ -243886,10 +243939,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 361,
+      "total_mint": 363,
       "direct_action": {
-        "count": 325,
-        "pct": 90.0
+        "count": 327,
+        "pct": 90.1
       },
       "editorial_alarm": {
         "count": 34,
@@ -243901,9 +243954,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8176,
+      "total_mint": 8178,
       "direct_action": {
-        "count": 7490,
+        "count": 7492,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -243917,8 +243970,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 103,
-      "institutional": 280,
-      "citizen_ratio": 0.269,
+      "institutional": 282,
+      "citizen_ratio": 0.268,
       "daily": [
         {
           "date": "2026-12-08",
@@ -243953,7 +244006,7 @@
         {
           "date": "2026-12-14",
           "citizen": 2,
-          "institutional": 2
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -244062,6 +244115,8 @@
         10118
       ],
       "event_ids_institutional": [
+        10498,
+        10497,
         10495,
         10493,
         10491,
