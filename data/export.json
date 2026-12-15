@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-15T21:04:55.463256+00:00",
-  "total_events": 10597,
+  "generated_at": "2026-12-15T22:06:56.709280+00:00",
+  "total_events": 10599,
   "total_burned": 8221224995,
-  "total_minted": 12641882752,
+  "total_minted": 12642482252,
   "pending_reviews": 6,
   "events": [
+    {
+      "id": 10599,
+      "event_title": "Trump seeks tariffs on Brazil's jets, which could increase US airfares without boosting US aircraft sales",
+      "event_url": "https://theconversation.com/trump-seeks-tariffs-on-brazils-jets-which-could-increase-us-airfares-without-boosting-us-aircraft-sales-298930",
+      "event_source": "The Conversation US",
+      "decision": "MINT",
+      "amount_crbn": 352000,
+      "final_score": -2.15,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] US move to seek tariffs on Brazilian jets likely raises fares and trade friction with speculative manufacturing benefit; moderate confidence. | The action is a US government move to seek tariffs on Brazilian aircraft. Its likely effects are mostly negative: higher fares for consumers and regional routes, and added trade friction, with only a speculative benefit to US manufacturing. The article's own framing is conditional, so conf",
+      "tx_hash": "5zo5Z1J8ZQfEerVsz6rSWzQYLPUZF7J2qaKkNhf6uPvA96z6tU8m7VxTtwBzmF4uqi7FYmTDwFoE9AiBg5AY1QyL",
+      "created_at": "2026-12-15T22:06:50.440116+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Tariffs could protect US aerospace manufacturing and related jobs by discouraging imports of competing Brazilian aircraft.\", \"affected_sdgs\": [8, 9], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Tariffs could raise US airfares, burdening consumers and short-haul regional travellers who rely on the roughly 800 Embraer E175 jets in service, without clearly boosting US aircraft sales.\", \"affected_sdgs\": [8, 10], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}, {\"description\": \"Escalating trade measures against Brazil weaken multilateral trade cooperation and raise the risk of retaliation and supply-chain disruption.\", \"affected_sdgs\": [17], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
+    {
+      "id": 10598,
+      "event_title": "Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 247500,
+      "final_score": 2.35,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Disbandment reduces militia influence but risks instability and lacks accountability measures. | The disbandment of Kataib Hezbollah-linked brigades strengthens state sovereignty and reduces risks of unchecked militia violence, aligning with SDG 16 (Peace and Justice). However, the action carries risks of short-term instability and lacks clear accountability measures, which cou",
+      "tx_hash": "65yhvN71Dv6wnsQBTcTQtLjJcMmZTkSH5v2qhhusBFGga3Nr51srAbhMqiyvdRVN7Uvd9pd4D3tfFHW37advt7mo",
+      "created_at": "2026-12-15T22:06:48.273265+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Iraq",
+      "region": "MENA",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Disbandment of armed brigades linked to Kataib Hezbollah, reducing unaccountable militia influence and enhancing state control over security forces.\", \"affected_sdgs\": [16, 17], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Transfer of weapons and assets to a state-controlled commission, reinforcing institutional oversight and reducing risks of armed conflict or human rights abuses by non-state actors.\", \"affected_sdgs\": [16], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Potential for short-term instability or backlash from disbanded brigades, risking localized violence or retaliation against state institutions or civilians.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Lack of clarity on reintegration or accountability mechanisms for brigade members, which may perpetuate impunity or enable future recruitment into other armed groups.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 8\", \"UDHR Article 10\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
     {
       "id": 10597,
       "event_title": "Carbon emissions from France's 50 most polluting industrial sites are falling, due to reduced activity",
@@ -244487,8 +244533,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 57,
-        "total_amount": 30618380
+        "count": 55,
+        "total_amount": 29615225
       },
       {
         "country": "France",
@@ -244546,8 +244592,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.092,
-        "events": 65
+        "burn_ratio": 0.095,
+        "events": 63
       },
       {
         "region": "Asia",
@@ -244567,14 +244613,14 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "MENA",
+        "mint_ratio": 1.0,
+        "events": 19
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 23
-      },
-      {
-        "region": "MENA",
-        "mint_ratio": 1.0,
-        "events": 18
       },
       {
         "region": "Europe",
@@ -244625,7 +244671,7 @@
       },
       {
         "date": "2026-12-15",
-        "net_minted": 40783000,
+        "net_minted": 41382500,
         "net_burned": 150000
       }
     ],
@@ -244643,7 +244689,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 23,
-        "negative": 340,
+        "negative": 339,
         "event_ids_positive": [
           10562,
           10527,
@@ -244670,6 +244716,8 @@
           10253
         ],
         "event_ids_negative": [
+          10599,
+          10598,
           10597,
           10596,
           10595,
@@ -245006,15 +245054,12 @@
           10240,
           10239,
           10238,
-          10237,
-          10236,
-          10235,
-          10234
+          10237
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 275,
+        "negative": 273,
         "event_ids_positive": [
           10562,
           10481,
@@ -245035,6 +245080,7 @@
           10253
         ],
         "event_ids_negative": [
+          10598,
           10596,
           10595,
           10593,
@@ -245306,15 +245352,12 @@
           10240,
           10239,
           10238,
-          10237,
-          10236,
-          10235,
-          10234
+          10237
         ]
       },
       "ILO": {
         "positive": 1,
-        "negative": 41,
+        "negative": 39,
         "event_ids_positive": [
           10347
         ],
@@ -245357,14 +245400,12 @@
           10252,
           10249,
           10243,
-          10238,
-          10236,
-          10234
+          10238
         ]
       },
       "CRC": {
         "positive": 4,
-        "negative": 68,
+        "negative": 66,
         "event_ids_positive": [
           10463,
           10399,
@@ -245437,14 +245478,12 @@
           10265,
           10250,
           10243,
-          10238,
-          10236,
-          10234
+          10238
         ]
       },
       "UNDRIP": {
         "positive": 9,
-        "negative": 62,
+        "negative": 61,
         "event_ids_positive": [
           10562,
           10481,
@@ -245517,8 +245556,7 @@
           10247,
           10246,
           10245,
-          10238,
-          10236
+          10238
         ]
       },
       "Animal": {
@@ -245748,11 +245786,11 @@
       "niche_pct": 56.8,
       "mainstream_pct": 43.2,
       "total_sources_used": 88,
-      "articles_processed": 364
+      "articles_processed": 363
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 364,
+      "total_events": 363,
       "pct": 0.3
     },
     "active_partners_7d": [],
@@ -246145,9 +246183,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 341,
+      "total_mint": 340,
       "direct_action": {
-        "count": 308,
+        "count": 307,
         "pct": 90.3
       },
       "editorial_alarm": {
@@ -246160,9 +246198,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8275,
+      "total_mint": 8277,
       "direct_action": {
-        "count": 7578,
+        "count": 7580,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -246176,7 +246214,7 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 100,
-      "institutional": 264,
+      "institutional": 263,
       "citizen_ratio": 0.275,
       "daily": [
         {
@@ -246212,7 +246250,7 @@
         {
           "date": "2026-12-15",
           "citizen": 21,
-          "institutional": 36
+          "institutional": 38
         }
       ],
       "event_ids_citizen": [
@@ -246318,6 +246356,8 @@
         10243
       ],
       "event_ids_institutional": [
+        10599,
+        10598,
         10596,
         10595,
         10593,
@@ -246578,10 +246618,7 @@
         10240,
         10239,
         10238,
-        10237,
-        10236,
-        10235,
-        10234
+        10237
       ]
     }
   }
