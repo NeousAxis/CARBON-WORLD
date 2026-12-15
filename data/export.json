@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-15T00:06:06.480674+00:00",
-  "total_events": 10545,
+  "generated_at": "2026-12-15T01:04:46.496054+00:00",
+  "total_events": 10547,
   "total_burned": 8221074995,
-  "total_minted": 12602379532,
+  "total_minted": 12602989032,
   "pending_reviews": 5,
   "events": [
+    {
+      "id": 10547,
+      "event_title": "Majority of Poles oppose president's decision to veto liberalisation of abortion laws",
+      "event_url": "https://notesfrompoland.com/2026/12/14/majority-of-poles-oppose-presidents-decision-to-veto-liberalisation-of-abortion-laws/",
+      "event_source": "Notes From Poland (EN)",
+      "decision": "MINT",
+      "amount_crbn": 478000,
+      "final_score": -2.44,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Presidential veto keeps restrictive abortion law despite majority public opposition; negative impact on reproductive rights at national scale. | The veto is a binding executive act that preserves restrictive abortion rules against majority public opinion, which weakens reproductive autonomy and health protections for women in Poland. The polls signal civic engagement, but they do not change the law and so offset the harm only marg",
+      "tx_hash": "63ZCpVLtd2HsjgauzjieKFDMoJ41yDEH91BkmYvtmQvxWnmjurKaTXTGX1xCAJsjk1KsGeKheUgrQTfBtzPxSYbZ",
+      "created_at": "2026-12-15T01:04:39.365449+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Poland",
+      "region": "Europe",
+      "administration": "Poland-KO",
+      "positive_aspects_json": "[{\"description\": \"Two polls show a majority of Poles oppose the presidential veto, indicating public engagement with reproductive rights and democratic accountability.\", \"affected_sdgs\": [5, 16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Presidential veto blocks liberalisation of abortion law, maintaining restrictions that limit women's control over reproductive decisions and access to care.\", \"affected_sdgs\": [3, 5], \"violated_rights\": [\"UDHR Article 25\", \"UDHR Article 3\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
+    {
+      "id": 10546,
+      "event_title": "ON! Hitler clip breached journalistic ethics, ombudsman rules",
+      "event_url": "https://www.dutchnews.nl/2026/12/on-hitler-clip-breached-journalistic-ethics-ombudsman-rules/",
+      "event_source": "DutchNews.nl",
+      "decision": "MINT",
+      "amount_crbn": 131500,
+      "final_score": 1.62,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] While the ruling enforces ethics, the initial harm and systemic risks outweigh its corrective impact. | The ombudsman's ruling is a positive enforcement of journalistic ethics, directly addressing the harm caused by the broadcast of extremist content. However, the initial act of airing the clip remains a significant ethical violation, and the ruling's reactive nature highlights",
+      "tx_hash": "2HzH7kgqttVhQBN9TXz6x1Lr7mYpVaTE3dyGCGcCMKcj7xM4QbR8dHMgRa9Ux6ATCbvyFtsRKq3LAnEVEuiWZ25L",
+      "created_at": "2026-12-15T01:04:37.184874+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Netherlands",
+      "region": "Europe",
+      "administration": "Netherlands-PVV",
+      "positive_aspects_json": "[{\"description\": \"Dutch media ombudsman rules that the use of a Hitler speech clip by a broadcaster breached journalistic ethics, reinforcing accountability for hate speech and historical revisionism.\", \"affected_sdgs\": [16], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The initial broadcast of the Hitler clip by Ongehoord Nederland normalizes extremist rhetoric, potentially undermining social cohesion and historical awareness.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 20\", \"UDHR Article 30\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The ombudsman's ruling, while corrective, may be perceived as reactive rather than preventive, leaving room for future ethical breaches by media outlets.\", \"affected_sdgs\": [16], \"violated_rights\": [], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10545,
       "event_title": "Data center in Minas Gerais Cerrado raises biodiversity risk alert",
@@ -243365,8 +243411,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.034,
-        "events": 119
+        "burn_ratio": 0.033,
+        "events": 121
       }
     ],
     "top_regions_destructive": [
@@ -243382,8 +243428,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.966,
-        "events": 119
+        "mint_ratio": 0.967,
+        "events": 121
       },
       {
         "region": "Africa",
@@ -243429,7 +243475,7 @@
       },
       {
         "date": "2026-12-15",
-        "net_minted": 1279780,
+        "net_minted": 1889280,
         "net_burned": 0
       }
     ],
@@ -243447,7 +243493,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 22,
-        "negative": 351,
+        "negative": 353,
         "event_ids_positive": [
           10527,
           10491,
@@ -243473,6 +243519,8 @@
           10253
         ],
         "event_ids_negative": [
+          10547,
+          10546,
           10545,
           10544,
           10543,
@@ -243828,7 +243876,7 @@
       },
       "UDHR": {
         "positive": 16,
-        "negative": 290,
+        "negative": 292,
         "event_ids_positive": [
           10481,
           10472,
@@ -243848,6 +243896,8 @@
           10253
         ],
         "event_ids_negative": [
+          10547,
+          10546,
           10544,
           10542,
           10541,
@@ -244579,14 +244629,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 54.1,
-      "mainstream_pct": 45.9,
+      "niche_pct": 52.9,
+      "mainstream_pct": 47.1,
       "total_sources_used": 85,
-      "articles_processed": 375
+      "articles_processed": 377
     },
     "cache_hit_rate_7d": {
       "hits": 2,
-      "total_events": 375,
+      "total_events": 377,
       "pct": 0.5
     },
     "active_partners_7d": [],
@@ -244984,10 +245034,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 353,
+      "total_mint": 355,
       "direct_action": {
-        "count": 321,
-        "pct": 90.9
+        "count": 323,
+        "pct": 91.0
       },
       "editorial_alarm": {
         "count": 30,
@@ -244999,9 +245049,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8224,
+      "total_mint": 8226,
       "direct_action": {
-        "count": 7536,
+        "count": 7538,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -245015,8 +245065,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 94,
-      "institutional": 281,
-      "citizen_ratio": 0.251,
+      "institutional": 283,
+      "citizen_ratio": 0.249,
       "daily": [
         {
           "date": "2026-12-09",
@@ -245051,7 +245101,7 @@
         {
           "date": "2026-12-15",
           "citizen": 1,
-          "institutional": 4
+          "institutional": 6
         }
       ],
       "event_ids_citizen": [
@@ -245151,6 +245201,8 @@
         10176
       ],
       "event_ids_institutional": [
+        10547,
+        10546,
         10545,
         10544,
         10542,
