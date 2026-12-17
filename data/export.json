@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-17T00:07:47.478520+00:00",
-  "total_events": 10697,
+  "generated_at": "2026-12-17T01:05:02.750312+00:00",
+  "total_events": 10698,
   "total_burned": 8221574995,
-  "total_minted": 12743089580,
+  "total_minted": 12748499580,
   "pending_reviews": 6,
   "events": [
+    {
+      "id": 10698,
+      "event_title": "Israeli attack on UN troops raises questions over Syria mission",
+      "event_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 5410000,
+      "final_score": -4.15,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Deadly Israeli attack on UN peacekeepers in Syria endangers personnel and undermines the mission; only speculative accountability upside offsets the harm. | The attack on UN peacekeepers is a concrete act of violence against personnel serving an international peace mission, weakening protection norms and the mission's future. The only offsetting element is the possibility that the incident prompts accountability and mandate review",
+      "tx_hash": "67Kgi1So1fLe45CmbwL3nDaDVDgr4bdZpwyFscbeR8dPqymrJnYLHaQqGv6sRNYP4PsozGctBoj75eCrmmLJaaQL",
+      "created_at": "2026-12-17T01:04:57.534442+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Attack draws international scrutiny to the protection of UN peacekeepers and may prompt review of the mission's mandate and security arrangements.\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Deadly Israeli military attack on UN peacekeepers in southern Syria, endangering personnel and undermining the UN mission's operational security.\", \"affected_sdgs\": [16, 3], \"violated_rights\": [\"UDHR Article 3\", \"UN Charter Article 2(4)\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10697,
       "event_title": "Maritime sector decarbonisation: Namibia as a testing ground for solutions",
@@ -246806,9 +246829,9 @@
         "total_amount": 1281800
       },
       {
-        "country": "Australia",
+        "country": "Israel",
         "count": 12,
-        "total_amount": 1294700
+        "total_amount": 7078300
       }
     ],
     "top_countries_burn": [
@@ -246867,14 +246890,14 @@
     ],
     "top_regions_destructive": [
       {
+        "region": "MENA",
+        "mint_ratio": 1.0,
+        "events": 18
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 23
-      },
-      {
-        "region": "MENA",
-        "mint_ratio": 1.0,
-        "events": 17
       },
       {
         "region": "Asia",
@@ -246925,7 +246948,7 @@
       },
       {
         "date": "2026-12-17",
-        "net_minted": 4160000,
+        "net_minted": 9570000,
         "net_burned": 0
       }
     ],
@@ -246943,7 +246966,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 20,
-        "negative": 364,
+        "negative": 365,
         "event_ids_positive": [
           10614,
           10562,
@@ -246967,6 +246990,7 @@
           10313
         ],
         "event_ids_negative": [
+          10698,
           10697,
           10696,
           10695,
@@ -247335,7 +247359,7 @@
       },
       "UDHR": {
         "positive": 15,
-        "negative": 292,
+        "negative": 293,
         "event_ids_positive": [
           10614,
           10562,
@@ -247354,6 +247378,7 @@
           10313
         ],
         "event_ids_negative": [
+          10698,
           10695,
           10694,
           10693,
@@ -248112,11 +248137,11 @@
       "niche_pct": 56.5,
       "mainstream_pct": 43.5,
       "total_sources_used": 92,
-      "articles_processed": 385
+      "articles_processed": 386
     },
     "cache_hit_rate_7d": {
       "hits": 1,
-      "total_events": 385,
+      "total_events": 386,
       "pct": 0.3
     },
     "active_partners_7d": [],
@@ -248163,6 +248188,24 @@
         ]
       },
       {
+        "name": "UN",
+        "count": 10,
+        "burn_count": 0,
+        "mint_count": 10,
+        "event_ids": [
+          10698,
+          10636,
+          10594,
+          10526,
+          10519,
+          10439,
+          10436,
+          10421,
+          10418,
+          10356
+        ]
+      },
+      {
         "name": "WHO",
         "count": 9,
         "burn_count": 0,
@@ -248177,23 +248220,6 @@
           10465,
           10383,
           10359
-        ]
-      },
-      {
-        "name": "UN",
-        "count": 9,
-        "burn_count": 0,
-        "mint_count": 9,
-        "event_ids": [
-          10636,
-          10594,
-          10526,
-          10519,
-          10439,
-          10436,
-          10421,
-          10418,
-          10356
         ]
       },
       {
@@ -248526,9 +248552,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 365,
+      "total_mint": 366,
       "direct_action": {
-        "count": 334,
+        "count": 335,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -248541,9 +248567,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8373,
+      "total_mint": 8374,
       "direct_action": {
-        "count": 7670,
+        "count": 7671,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -248557,8 +248583,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 105,
-      "institutional": 280,
-      "citizen_ratio": 0.273,
+      "institutional": 281,
+      "citizen_ratio": 0.272,
       "daily": [
         {
           "date": "2026-12-11",
@@ -248593,7 +248619,7 @@
         {
           "date": "2026-12-17",
           "citizen": 1,
-          "institutional": 5
+          "institutional": 6
         }
       ],
       "event_ids_citizen": [
@@ -248704,6 +248730,7 @@
         10313
       ],
       "event_ids_institutional": [
+        10698,
         10697,
         10696,
         10695,
