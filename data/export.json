@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-18T02:07:18.088340+00:00",
-  "total_events": 10777,
+  "generated_at": "2026-12-18T03:05:00.060895+00:00",
+  "total_events": 10778,
   "total_burned": 8229674995,
-  "total_minted": 12797715105,
+  "total_minted": 12798124105,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10778,
+      "event_title": "In the United States, the House of Representatives adopts a law to ban imports of Chinese vehicles",
+      "event_url": "https://www.ouest-france.fr/economie/transports/aux-etats-unis-la-chambre-des-representants-adopte-une-loi-pour-interdire-les-importations-de-vehicules-chinois-5ae51582-fa76-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "event_source": "Ouest-France",
+      "decision": "MINT",
+      "amount_crbn": 409000,
+      "final_score": -2.99,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Protectionist law undermines global trade cooperation and climate goals with high risk of economic harm. | The law prioritizes geopolitical and economic protectionism over cooperative climate action, violating international trade norms while offering uncertain environmental benefits. Its positive aspects are indirect and speculative, whereas its negative impacts on global trade",
+      "tx_hash": "5tYi9hYgMxBta8n85w9Q9EDm1ur61G5965LDjVKZWqRcMbWEG2dCu8EjiNNUeuqqJpJxsZqhEvPjkAhYaptzoM2W",
+      "created_at": "2026-12-18T03:04:54.876607+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Legislative action to reduce reliance on foreign manufacturing linked to high-emission supply chains, potentially encouraging domestic clean energy vehicle production.\", \"affected_sdgs\": [7, 9, 12, 13], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}, {\"description\": \"Signal of political commitment to domestic industrial policy, which could indirectly support job creation in green technology sectors.\", \"affected_sdgs\": [8, 9], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Protectionist measure that may violate WTO rules (UDHR Article 28 on international order) and undermine global trade cooperation (SDG 17).\", \"affected_sdgs\": [17], \"violated_rights\": [\"UDHR Article 28\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Potential escalation of trade tensions, risking economic instability and reduced access to affordable green technology for U.S. consumers (SDG 1, 8, 10).\", \"affected_sdgs\": [1, 8, 10], \"violated_rights\": [], \"magnitude\": 6, \"frameworks\": [\"SDG\"]}, {\"description\": \"No direct environmental benefit guaranteed; ban targets geopolitical rivalry rather than emissions, risking symbolic climate action without substantive impact (SDG 13).\", \"affected_sdgs\": [13], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10777,
       "event_title": "Britain's Miliband to visit Berlin for Iran talks",
@@ -1142,7 +1165,7 @@
       "final_score": -1.81,
       "confidence": 7,
       "justification": "Semantic cache reuse (cosine=0.997) from event #10688",
-      "tx_hash": null,
+      "tx_hash": "5TgLEqLYEjg9dzZqxMbtxLN6ksRTun6KYyTansZvz14gkq7RFqiZCHCK2tnVj2gNkJNK1aUML7NNfR9wkPZDewXN",
       "created_at": "2026-12-17T11:02:16.793674+00:00",
       "embedding": null,
       "reused_from_event_id": 10688,
@@ -248627,8 +248650,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 70,
-        "total_amount": 31402795
+        "count": 71,
+        "total_amount": 31811795
       },
       {
         "country": "France",
@@ -248701,8 +248724,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.039,
-        "events": 77
+        "burn_ratio": 0.038,
+        "events": 78
       }
     ],
     "top_regions_destructive": [
@@ -248718,8 +248741,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.961,
-        "events": 77
+        "mint_ratio": 0.962,
+        "events": 78
       },
       {
         "region": "Asia",
@@ -248760,12 +248783,12 @@
       },
       {
         "date": "2026-12-17",
-        "net_minted": 56373100,
+        "net_minted": 56452300,
         "net_burned": 8100000
       },
       {
         "date": "2026-12-18",
-        "net_minted": 2333225,
+        "net_minted": 2742225,
         "net_burned": 0
       }
     ],
@@ -248808,6 +248831,7 @@
           10378
         ],
         "event_ids_negative": [
+          10778,
           10777,
           10776,
           10775,
@@ -249193,8 +249217,7 @@
           10372,
           10371,
           10370,
-          10369,
-          10368
+          10369
         ]
       },
       "UDHR": {
@@ -249219,6 +249242,7 @@
           10378
         ],
         "event_ids_negative": [
+          10778,
           10777,
           10776,
           10775,
@@ -249530,8 +249554,7 @@
           10372,
           10371,
           10370,
-          10369,
-          10368
+          10369
         ]
       },
       "ILO": {
@@ -249847,7 +249870,7 @@
       },
       "PB": {
         "positive": 13,
-        "negative": 148,
+        "negative": 147,
         "event_ids_positive": [
           10737,
           10723,
@@ -250010,21 +250033,20 @@
           10387,
           10382,
           10375,
-          10374,
-          10368
+          10374
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 53.3,
-      "mainstream_pct": 46.7,
-      "total_sources_used": 90,
-      "articles_processed": 409
+      "niche_pct": 51.7,
+      "mainstream_pct": 48.3,
+      "total_sources_used": 89,
+      "articles_processed": 410
     },
     "cache_hit_rate_7d": {
-      "hits": 1,
-      "total_events": 409,
-      "pct": 0.2
+      "hits": 2,
+      "total_events": 410,
+      "pct": 0.5
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -250146,17 +250168,6 @@
         ]
       },
       {
-        "name": "COP",
-        "count": 3,
-        "burn_count": 0,
-        "mint_count": 3,
-        "event_ids": [
-          10570,
-          10390,
-          10368
-        ]
-      },
-      {
         "name": "EU Commission",
         "count": 2,
         "burn_count": 1,
@@ -250165,14 +250176,24 @@
           10750,
           10733
         ]
+      },
+      {
+        "name": "COP",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          10570,
+          10390
+        ]
       }
     ],
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 38,
+        "count": 37,
         "burn_count": 1,
-        "mint_count": 37,
+        "mint_count": 36,
         "event_ids": [
           10774,
           10771,
@@ -250210,8 +250231,7 @@
           10402,
           10396,
           10394,
-          10373,
-          10368
+          10373
         ]
       },
       {
@@ -250252,9 +250272,9 @@
       },
       {
         "name": "Finance",
-        "count": 28,
+        "count": 27,
         "burn_count": 0,
-        "mint_count": 28,
+        "mint_count": 27,
         "event_ids": [
           10766,
           10743,
@@ -250282,20 +250302,20 @@
           10424,
           10417,
           10390,
-          10381,
-          10368
+          10381
         ]
       },
       {
         "name": "Tech",
-        "count": 23,
+        "count": 24,
         "burn_count": 3,
-        "mint_count": 20,
+        "mint_count": 21,
         "event_ids": [
           10760,
           10756,
           10738,
           10733,
+          10728,
           10694,
           10673,
           10651,
@@ -250448,24 +250468,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 388,
+      "total_mint": 389,
       "direct_action": {
         "count": 351,
-        "pct": 90.5
+        "pct": 90.2
       },
       "editorial_alarm": {
         "count": 36,
         "pct": 9.3
       },
       "untyped": {
-        "count": 1,
-        "pct": 0.3
+        "count": 2,
+        "pct": 0.5
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8447,
+      "total_mint": 8449,
       "direct_action": {
-        "count": 7735,
+        "count": 7736,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -250473,14 +250493,14 @@
         "pct": 7.2
       },
       "untyped": {
-        "count": 105,
-        "pct": 1.2
+        "count": 106,
+        "pct": 1.3
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 106,
+      "citizen": 107,
       "institutional": 303,
-      "citizen_ratio": 0.259,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-12-12",
@@ -250510,15 +250530,16 @@
         {
           "date": "2026-12-17",
           "citizen": 17,
-          "institutional": 59
+          "institutional": 60
         },
         {
           "date": "2026-12-18",
-          "citizen": 2,
+          "citizen": 3,
           "institutional": 7
         }
       ],
       "event_ids_citizen": [
+        10778,
         10772,
         10771,
         10766,
@@ -250662,6 +250683,7 @@
         10731,
         10730,
         10729,
+        10728,
         10726,
         10725,
         10724,
@@ -250928,8 +250950,7 @@
         10372,
         10371,
         10370,
-        10369,
-        10368
+        10369
       ]
     }
   }
