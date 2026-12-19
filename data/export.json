@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-19T02:04:46.436188+00:00",
-  "total_events": 10849,
+  "generated_at": "2026-12-19T03:04:47.341671+00:00",
+  "total_events": 10850,
   "total_burned": 8230845995,
-  "total_minted": 12830869440,
+  "total_minted": 12831545440,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10850,
+      "event_title": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 676000,
+      "final_score": -4.6,
+      "confidence": 8,
+      "justification": "Approval of offensive weapons undermines peace, enables civilian harm, and bypasses democratic oversight. | The decision to advance offensive weapons to Israel directly undermines peace and justice (SDG 16) and risks exacerbating civilian harm, including violations of the right to life (UDHR Article 3) and protection of children (CRC Article 6). The bypassing of congressional oversight further erodes democratic accountability, compounding the negative ethical impact. No substantive positive aspe",
+      "tx_hash": "qxh4dyoW2ACMiMbTzRhtegaEuSCDvcspdk9GdD4Y34DMrftDE8yCgQ1JbHzmi61q3oiBJn2MCLDaL51jSsAU18o",
+      "created_at": "2026-12-19T03:04:41.866012+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Approval of $7 billion in offensive weapons transfer to Israel, enabling potential escalation of armed conflict and civilian harm in Gaza and the broader region.\", \"affected_sdgs\": [16, 3, 1, 10], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"CRC Article 6\", \"UNDRIP Article 7\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"UNDRIP\"]}, {\"description\": \"Disregard for congressional opposition and democratic oversight, weakening institutional checks on executive power in foreign policy.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 676000
+    },
     {
       "id": 10849,
       "event_title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
@@ -130,7 +153,7 @@
       "final_score": -0.4,
       "confidence": 9,
       "justification": "Semantic cache reuse (cosine=0.927) from event #10840",
-      "tx_hash": null,
+      "tx_hash": "41Sw77pq4hJwN4EALmTiUzNNZtjxVa3878awtfEuHckUA2ZCKZx9rPtXgFzNxDXjpYtpBxQW5XzxYsLKWo5gUrJi",
       "created_at": "2026-12-19T00:02:26.757741+00:00",
       "embedding": null,
       "reused_from_event_id": 10840,
@@ -250283,8 +250306,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 81,
-        "total_amount": 34970705
+        "count": 82,
+        "total_amount": 35646705
       },
       {
         "country": "France",
@@ -250358,7 +250381,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.034,
-        "events": 88
+        "events": 89
       }
     ],
     "top_regions_destructive": [
@@ -250375,7 +250398,7 @@
       {
         "region": "North America",
         "mint_ratio": 0.966,
-        "events": 88
+        "events": 89
       },
       {
         "region": "Asia",
@@ -250421,7 +250444,7 @@
       },
       {
         "date": "2026-12-19",
-        "net_minted": 1952000,
+        "net_minted": 2778000,
         "net_burned": 21000
       }
     ],
@@ -250439,7 +250462,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 394,
+        "negative": 395,
         "event_ids_positive": [
           10848,
           10824,
@@ -250464,6 +250487,7 @@
           10448
         ],
         "event_ids_negative": [
+          10850,
           10849,
           10847,
           10846,
@@ -250862,7 +250886,7 @@
       },
       "UDHR": {
         "positive": 17,
-        "negative": 320,
+        "negative": 321,
         "event_ids_positive": [
           10848,
           10824,
@@ -250883,6 +250907,7 @@
           10448
         ],
         "event_ids_negative": [
+          10850,
           10849,
           10847,
           10846,
@@ -251279,7 +251304,7 @@
       },
       "CRC": {
         "positive": 5,
-        "negative": 85,
+        "negative": 86,
         "event_ids_positive": [
           10768,
           10767,
@@ -251288,6 +251313,7 @@
           10463
         ],
         "event_ids_negative": [
+          10850,
           10849,
           10847,
           10838,
@@ -251377,7 +251403,7 @@
       },
       "UNDRIP": {
         "positive": 6,
-        "negative": 60,
+        "negative": 61,
         "event_ids_positive": [
           10848,
           10614,
@@ -251387,6 +251413,7 @@
           10452
         ],
         "event_ids_negative": [
+          10850,
           10849,
           10845,
           10830,
@@ -251686,12 +251713,12 @@
       "niche_pct": 55.4,
       "mainstream_pct": 44.6,
       "total_sources_used": 92,
-      "articles_processed": 417
+      "articles_processed": 419
     },
     "cache_hit_rate_7d": {
-      "hits": 2,
-      "total_events": 417,
-      "pct": 0.5
+      "hits": 3,
+      "total_events": 419,
+      "pct": 0.7
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -251961,10 +251988,11 @@
       },
       {
         "name": "Defense",
-        "count": 26,
+        "count": 27,
         "burn_count": 0,
-        "mint_count": 26,
+        "mint_count": 27,
         "event_ids": [
+          10850,
           10849,
           10846,
           10832,
@@ -252130,24 +252158,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 396,
+      "total_mint": 398,
       "direct_action": {
-        "count": 357,
-        "pct": 90.2
+        "count": 358,
+        "pct": 89.9
       },
       "editorial_alarm": {
         "count": 37,
         "pct": 9.3
       },
       "untyped": {
-        "count": 2,
-        "pct": 0.5
+        "count": 3,
+        "pct": 0.8
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8515,
+      "total_mint": 8517,
       "direct_action": {
-        "count": 7794,
+        "count": 7795,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -252155,14 +252183,14 @@
         "pct": 7.2
       },
       "untyped": {
-        "count": 106,
-        "pct": 1.2
+        "count": 107,
+        "pct": 1.3
       }
     },
     "citizen_vs_institutional_7d": {
       "citizen": 109,
-      "institutional": 308,
-      "citizen_ratio": 0.261,
+      "institutional": 310,
+      "citizen_ratio": 0.26,
       "daily": [
         {
           "date": "2026-12-13",
@@ -252197,7 +252225,7 @@
         {
           "date": "2026-12-19",
           "citizen": 3,
-          "institutional": 2
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -252312,8 +252340,10 @@
         10433
       ],
       "event_ids_institutional": [
+        10850,
         10849,
         10846,
+        10844,
         10842,
         10840,
         10839,
