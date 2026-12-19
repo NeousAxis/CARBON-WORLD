@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-19T05:03:32.480821+00:00",
-  "total_events": 10854,
+  "generated_at": "2026-12-19T06:03:29.004233+00:00",
+  "total_events": 10855,
   "total_burned": 8230845995,
-  "total_minted": 12833060240,
+  "total_minted": 12833601240,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10855,
+      "event_title": "In Côte d'Ivoire, court invalidates Tidjane Thiam's re-election as head of PDCI-RDA",
+      "event_url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
+      "event_source": "France 24 FR",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -2.42,
+      "confidence": 7,
+      "justification": "Court invalidation undermines party democracy, outweighing limited rule‑of‑law benefit. | While the ruling shows a functioning judiciary, it chiefly curtails democratic participation within the party, harming political rights more than it bolsters rule‑of‑law principles.",
+      "tx_hash": "37gWXYT82hPPvmAV98wUEs5HNViVCTk9hwDjbfi9BHo3aTinVC2XSyewXUfXvzZVxKLznCyCBD6LMHpSFvdwoqNr",
+      "created_at": "2026-12-19T06:03:23.467461+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Ivory Coast",
+      "region": "Africa",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Court exercised judicial oversight, reinforcing the rule of law\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Invalidation of the party leader's re‑election undermines internal party democracy and citizens' political participation\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10854,
       "event_title": "Trump administration approves nearly $7 billion arms sale to Israel",
@@ -250452,13 +250475,13 @@
     "top_regions_sustainable": [
       {
         "region": "Latin America",
-        "burn_ratio": 0.114,
-        "events": 35
+        "burn_ratio": 0.118,
+        "events": 34
       },
       {
         "region": "Africa",
-        "burn_ratio": 0.111,
-        "events": 18
+        "burn_ratio": 0.105,
+        "events": 19
       },
       {
         "region": "Europe",
@@ -250480,7 +250503,7 @@
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 16
+        "events": 15
       },
       {
         "region": "Oceania",
@@ -250536,7 +250559,7 @@
       },
       {
         "date": "2026-12-19",
-        "net_minted": 4292800,
+        "net_minted": 4833800,
         "net_burned": 21000
       }
     ],
@@ -250554,7 +250577,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 396,
+        "negative": 395,
         "event_ids_positive": [
           10848,
           10824,
@@ -250579,6 +250602,7 @@
           10448
         ],
         "event_ids_negative": [
+          10855,
           10854,
           10853,
           10852,
@@ -250972,14 +250996,12 @@
           10440,
           10439,
           10438,
-          10437,
-          10436,
-          10435
+          10437
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 321,
+        "negative": 320,
         "event_ids_positive": [
           10848,
           10824,
@@ -251000,6 +251022,7 @@
           10448
         ],
         "event_ids_negative": [
+          10855,
           10854,
           10853,
           10852,
@@ -251318,9 +251341,7 @@
           10444,
           10443,
           10439,
-          10438,
-          10436,
-          10435
+          10438
         ]
       },
       "ILO": {
@@ -251397,7 +251418,7 @@
       },
       "CRC": {
         "positive": 5,
-        "negative": 87,
+        "negative": 86,
         "event_ids_positive": [
           10768,
           10767,
@@ -251491,13 +251512,12 @@
           10464,
           10459,
           10449,
-          10438,
-          10436
+          10438
         ]
       },
       "UNDRIP": {
         "positive": 6,
-        "negative": 63,
+        "negative": 62,
         "event_ids_positive": [
           10848,
           10614,
@@ -251568,8 +251588,7 @@
           10469,
           10465,
           10460,
-          10444,
-          10436
+          10444
         ]
       },
       "Animal": {
@@ -251636,7 +251655,7 @@
       },
       "PB": {
         "positive": 14,
-        "negative": 146,
+        "negative": 145,
         "event_ids_positive": [
           10848,
           10824,
@@ -251798,8 +251817,7 @@
           10444,
           10442,
           10441,
-          10438,
-          10435
+          10438
         ]
       }
     },
@@ -251807,11 +251825,11 @@
       "niche_pct": 55.9,
       "mainstream_pct": 44.1,
       "total_sources_used": 93,
-      "articles_processed": 420
+      "articles_processed": 419
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 420,
+      "total_events": 419,
       "pct": 0.7
     },
     "active_partners_7d": [],
@@ -251863,9 +251881,9 @@
       },
       {
         "name": "UN",
-        "count": 9,
+        "count": 8,
         "burn_count": 0,
-        "mint_count": 9,
+        "mint_count": 8,
         "event_ids": [
           10826,
           10705,
@@ -251874,8 +251892,7 @@
           10594,
           10526,
           10519,
-          10439,
-          10436
+          10439
         ]
       },
       {
@@ -251959,9 +251976,9 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 41,
+        "count": 40,
         "burn_count": 1,
-        "mint_count": 40,
+        "mint_count": 39,
         "event_ids": [
           10835,
           10828,
@@ -252002,8 +252019,7 @@
           10503,
           10501,
           10497,
-          10444,
-          10435
+          10444
         ]
       },
       {
@@ -252250,9 +252266,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 399,
+      "total_mint": 398,
       "direct_action": {
-        "count": 360,
+        "count": 359,
         "pct": 90.2
       },
       "editorial_alarm": {
@@ -252265,9 +252281,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8521,
+      "total_mint": 8522,
       "direct_action": {
-        "count": 7799,
+        "count": 7800,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -252281,7 +252297,7 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 109,
-      "institutional": 311,
+      "institutional": 310,
       "citizen_ratio": 0.26,
       "daily": [
         {
@@ -252317,7 +252333,7 @@
         {
           "date": "2026-12-19",
           "citizen": 4,
-          "institutional": 7
+          "institutional": 8
         }
       ],
       "event_ids_citizen": [
@@ -252432,6 +252448,7 @@
         10440
       ],
       "event_ids_institutional": [
+        10855,
         10854,
         10853,
         10852,
@@ -252740,9 +252757,7 @@
         10441,
         10439,
         10438,
-        10437,
-        10436,
-        10435
+        10437
       ]
     }
   }
