@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-19T14:04:15.188831+00:00",
-  "total_events": 10871,
+  "generated_at": "2026-12-19T15:04:13.066763+00:00",
+  "total_events": 10873,
   "total_burned": 8230845995,
-  "total_minted": 12839319890,
+  "total_minted": 12839433690,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10873,
+      "event_title": "Merz marks attack anniversary with vow to protect Christmas markets",
+      "event_url": "https://www.thelocal.de/20261219/merz-marks-attack-anniversary-with-vow-to-protect-christmas-markets",
+      "event_source": "The Local Germany (EN)",
+      "decision": "MINT",
+      "amount_crbn": 66000,
+      "final_score": 1.1,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Net score 1.1 falls in the <=4 MINT band per the literal rule; the band thresholds look misconfigured for mildly positive scores. Flagged for review. | The Chancellor's commemoration and pledge is a named, state-backed act that recognises the victims and reaffirms public safety commitments. The article describes ",
+      "tx_hash": "4bsZ8D49eZjq2bckAaBBzMjTED7wxBwyoNkUevdw4LxVMk3TjsWcqGsKJbKot3MNpCVsoFgpTX98hhWpna3A6cpc",
+      "created_at": "2026-12-19T15:04:07.440049+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Germany",
+      "region": "Europe",
+      "administration": "Germany-CDU",
+      "positive_aspects_json": "[{\"description\": \"Chancellor publicly honours the 13 victims and reaffirms state commitment to protecting public Christmas markets on the tenth anniversary.\", \"affected_sdgs\": [16, 11], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
+    {
+      "id": 10872,
+      "event_title": "Bern: Hunting pause in November does not apply to all roe deer",
+      "event_url": "https://wildbeimwild.com/bern-jagdpause-im-november-gilt-nicht-fuer-alle-rehe/",
+      "event_source": "Wild beim Wild",
+      "decision": "MINT",
+      "amount_crbn": 47800,
+      "final_score": -2.05,
+      "confidence": 7,
+      "justification": "Policy weakens wildlife protection by excluding roe deer and removing December pause, outweighing limited conservation benefits. | The decision introduces limited hunting pauses, which aligns with wildlife conservation goals (SDG 15, Animal Rights). However, the exclusion of roe deer from the November pause and the removal of the December pause significantly weaken the policy's ethical standing, as they perpetuate harm to wildlife during critical periods without clear justification.",
+      "tx_hash": "4hqMHHN9iJr6FicqTqNktUraMzfrkc6xgNExiZefbFW3f22FR1UvdMxjLDqgVJNvYZiVgq3zPNmfFTcbh5SwtmJ8",
+      "created_at": "2026-12-19T15:04:05.233328+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Switzerland",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Introduction of three hunting pauses in the canton of Bern, signaling partial recognition of wildlife conservation needs and reducing hunting pressure during critical periods.\", \"affected_sdgs\": [15], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"Animal\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Exclusion of roe deer from the November hunting pause in selected areas, undermining the conservation intent and perpetuating targeted hunting of a specific species.\", \"affected_sdgs\": [15], \"violated_rights\": [], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"Animal\"]}, {\"description\": \"Removal of the planned December hunting pause, increasing the duration of hunting pressure and reducing protection for wildlife during a vulnerable period.\", \"affected_sdgs\": [15], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"Animal\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 10871,
       "event_title": "LIVE - Mobilization of December 19: a 'high-risk' Saturday, follow this new day of protests",
@@ -250804,8 +250850,8 @@
       },
       {
         "country": "Germany",
-        "count": 15,
-        "total_amount": 2644300
+        "count": 16,
+        "total_amount": 2710300
       },
       {
         "country": "Australia",
@@ -250854,7 +250900,7 @@
       {
         "region": "Europe",
         "burn_ratio": 0.042,
-        "events": 118
+        "events": 119
       },
       {
         "region": "Asia",
@@ -250886,7 +250932,7 @@
       {
         "region": "Europe",
         "mint_ratio": 0.958,
-        "events": 118
+        "events": 119
       },
       {
         "region": "Asia",
@@ -250927,7 +250973,7 @@
       },
       {
         "date": "2026-12-19",
-        "net_minted": 10552450,
+        "net_minted": 10666250,
         "net_burned": 21000
       }
     ],
@@ -250945,7 +250991,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 403,
+        "negative": 404,
         "event_ids_positive": [
           10848,
           10824,
@@ -250970,6 +251016,8 @@
           10448
         ],
         "event_ids_negative": [
+          10873,
+          10872,
           10871,
           10870,
           10869,
@@ -251371,8 +251419,7 @@
           10450,
           10449,
           10447,
-          10446,
-          10445
+          10446
         ]
       },
       "UDHR": {
@@ -251398,6 +251445,7 @@
           10448
         ],
         "event_ids_negative": [
+          10873,
           10871,
           10870,
           10869,
@@ -251726,8 +251774,7 @@
           10450,
           10449,
           10447,
-          10446,
-          10445
+          10446
         ]
       },
       "ILO": {
@@ -251997,6 +252044,7 @@
           10452
         ],
         "event_ids_negative": [
+          10872,
           10862,
           10817,
           10816,
@@ -252042,13 +252090,12 @@
           10474,
           10457,
           10456,
-          10455,
-          10445
+          10455
         ]
       },
       "PB": {
         "positive": 14,
-        "negative": 144,
+        "negative": 143,
         "event_ids_positive": [
           10848,
           10824,
@@ -252208,8 +252255,7 @@
           10460,
           10457,
           10456,
-          10455,
-          10445
+          10455
         ]
       }
     },
@@ -252217,11 +252263,11 @@
       "niche_pct": 54.8,
       "mainstream_pct": 45.2,
       "total_sources_used": 93,
-      "articles_processed": 427
+      "articles_processed": 428
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 427,
+      "total_events": 428,
       "pct": 0.7
     },
     "active_partners_7d": [],
@@ -252660,10 +252706,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 406,
+      "total_mint": 407,
       "direct_action": {
-        "count": 366,
-        "pct": 90.1
+        "count": 367,
+        "pct": 90.2
       },
       "editorial_alarm": {
         "count": 37,
@@ -252675,9 +252721,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8538,
+      "total_mint": 8540,
       "direct_action": {
-        "count": 7815,
+        "count": 7817,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -252691,7 +252737,7 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 112,
-      "institutional": 315,
+      "institutional": 316,
       "citizen_ratio": 0.262,
       "daily": [
         {
@@ -252727,7 +252773,7 @@
         {
           "date": "2026-12-19",
           "citizen": 9,
-          "institutional": 19
+          "institutional": 21
         }
       ],
       "event_ids_citizen": [
@@ -252845,6 +252891,8 @@
         10447
       ],
       "event_ids_institutional": [
+        10873,
+        10872,
         10869,
         10867,
         10866,
@@ -253158,8 +253206,7 @@
         10451,
         10450,
         10449,
-        10446,
-        10445
+        10446
       ]
     }
   }
