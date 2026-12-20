@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-19T23:03:31.175120+00:00",
-  "total_events": 10886,
+  "generated_at": "2026-12-20T00:04:58.057001+00:00",
+  "total_events": 10887,
   "total_burned": 8231695995,
-  "total_minted": 12843082690,
+  "total_minted": 12843758690,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10887,
+      "event_title": "Delcy Rodríguez Gets Immunity in US Court",
+      "event_url": "https://www.riotimesonline.com/delcy-rodriguez-immunity-us-torture-lawsuit/",
+      "event_source": "The Rio Times (BR EN)",
+      "decision": "MINT",
+      "amount_crbn": 676000,
+      "final_score": -2.01,
+      "confidence": 8,
+      "justification": "Ruling enables impunity for alleged human rights violations, violating core UDHR protections. | The ruling prioritizes diplomatic norms over individual justice, creating a significant ethical tension. While it avoids immediate diplomatic conflict, it perpetuates impunity for alleged human rights abuses, directly violating core UDHR and CRC protections. The magnitude of harm to victims outweighs the procedural benefits of upholding immunity.",
+      "tx_hash": "2uLByfpaR76cGqQwbviRriC2oQDpxhitDu6F2W3dzBKa9za1uRf24gpGFnWVzgbaUQ8Vnzma97hJHExpnp6NsLpp",
+      "created_at": "2026-12-20T00:04:52.756264+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Judicial process upheld diplomatic immunity norms, preventing potential diplomatic escalation and respecting sovereign state protocols.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Dismissal of torture lawsuit enables impunity for alleged human rights violations, undermining accountability and access to justice for victims.\", \"affected_sdgs\": [16, 10], \"violated_rights\": [\"UDHR Article 5\", \"UDHR Article 8\", \"CRC Article 37\", \"ILO Forced Labor Convention\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\", \"ILO\"]}, {\"description\": \"Temporary nature of immunity ruling allows for future refiling, but delays justice and prolongs suffering for victims.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 10\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 676000
+    },
     {
       "id": 10886,
       "event_title": "UN Monusco mandate extended by one year",
@@ -251134,8 +251157,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 84,
-        "total_amount": 37395405
+        "count": 85,
+        "total_amount": 38071405
       },
       {
         "country": "France",
@@ -251197,14 +251220,14 @@
         "events": 18
       },
       {
+        "region": "North America",
+        "burn_ratio": 0.043,
+        "events": 93
+      },
+      {
         "region": "Europe",
         "burn_ratio": 0.043,
         "events": 115
-      },
-      {
-        "region": "North America",
-        "burn_ratio": 0.043,
-        "events": 92
       },
       {
         "region": "Asia",
@@ -251229,22 +251252,17 @@
         "events": 25
       },
       {
+        "region": "North America",
+        "mint_ratio": 0.957,
+        "events": 93
+      },
+      {
         "region": "Europe",
         "mint_ratio": 0.957,
         "events": 115
-      },
-      {
-        "region": "North America",
-        "mint_ratio": 0.957,
-        "events": 92
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-12-13",
-        "net_minted": 15595760,
-        "net_burned": 1100000
-      },
       {
         "date": "2026-12-14",
         "net_minted": 45494520,
@@ -251274,6 +251292,11 @@
         "date": "2026-12-19",
         "net_minted": 14315250,
         "net_burned": 871000
+      },
+      {
+        "date": "2026-12-20",
+        "net_minted": 676000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -251289,8 +251312,8 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 19,
-        "negative": 402,
+        "positive": 18,
+        "negative": 403,
         "event_ids_positive": [
           10884,
           10882,
@@ -251309,10 +251332,10 @@
           10527,
           10491,
           10481,
-          10472,
-          10463
+          10472
         ],
         "event_ids_negative": [
+          10887,
           10886,
           10885,
           10883,
@@ -251718,8 +251741,8 @@
         ]
       },
       "UDHR": {
-        "positive": 16,
-        "negative": 330,
+        "positive": 15,
+        "negative": 331,
         "event_ids_positive": [
           10884,
           10882,
@@ -251735,10 +251758,10 @@
           10614,
           10562,
           10481,
-          10472,
-          10463
+          10472
         ],
         "event_ids_negative": [
+          10887,
           10886,
           10885,
           10883,
@@ -252073,9 +252096,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 64,
+        "negative": 65,
         "event_ids_positive": [],
         "event_ids_negative": [
+          10887,
           10885,
           10832,
           10821,
@@ -252143,18 +252167,18 @@
         ]
       },
       "CRC": {
-        "positive": 7,
-        "negative": 89,
+        "positive": 6,
+        "negative": 90,
         "event_ids_positive": [
           10884,
           10882,
           10768,
           10767,
           10738,
-          10614,
-          10463
+          10614
         ],
         "event_ids_negative": [
+          10887,
           10886,
           10870,
           10866,
@@ -252544,9 +252568,9 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 53.8,
-      "mainstream_pct": 46.2,
-      "total_sources_used": 93,
+      "niche_pct": 53.3,
+      "mainstream_pct": 46.7,
+      "total_sources_used": 92,
       "articles_processed": 424
     },
     "cache_hit_rate_7d": {
@@ -252964,14 +252988,14 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 19,
+      "total_burn": 18,
       "direct_action": {
-        "count": 18,
-        "pct": 94.7
+        "count": 17,
+        "pct": 94.4
       },
       "editorial_consciousness": {
         "count": 1,
-        "pct": 5.3
+        "pct": 5.6
       },
       "untyped": {
         "count": 0,
@@ -252994,9 +253018,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 405,
+      "total_mint": 406,
       "direct_action": {
-        "count": 365,
+        "count": 366,
         "pct": 90.1
       },
       "editorial_alarm": {
@@ -253009,9 +253033,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8551,
+      "total_mint": 8552,
       "direct_action": {
-        "count": 7827,
+        "count": 7828,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -253028,11 +253052,6 @@
       "institutional": 315,
       "citizen_ratio": 0.257,
       "daily": [
-        {
-          "date": "2026-12-13",
-          "citizen": 7,
-          "institutional": 22
-        },
         {
           "date": "2026-12-14",
           "citizen": 7,
@@ -253062,6 +253081,11 @@
           "date": "2026-12-19",
           "citizen": 12,
           "institutional": 31
+        },
+        {
+          "date": "2026-12-20",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -253176,6 +253200,7 @@
         10465
       ],
       "event_ids_institutional": [
+        10887,
         10886,
         10885,
         10884,
@@ -253489,8 +253514,7 @@
         10470,
         10468,
         10466,
-        10464,
-        10463
+        10464
       ]
     }
   }
