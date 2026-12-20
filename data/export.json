@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-20T02:03:17.991351+00:00",
-  "total_events": 10889,
+  "generated_at": "2026-12-20T03:04:08.982606+00:00",
+  "total_events": 10890,
   "total_burned": 8231695995,
-  "total_minted": 12849916690,
+  "total_minted": 12850186690,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10890,
+      "event_title": "In Israel, Benjamin Netanyahu launches street battle against Eisenkot government",
+      "event_url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+      "event_source": "Le Monde International",
+      "decision": "MINT",
+      "amount_crbn": 270000,
+      "final_score": -2.25,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Peaceful assembly is outweighed by violent clashes and a campaign that questions legitimacy of a government backed by Arab MPs, risking political exclusion. | The mobilization is a legitimate exercise of assembly and political opposition, but it is marred by violence and by a challenge to government legitimacy th",
+      "tx_hash": "4g7xBRVbbE6v4gruhMDsWSPAk1MNNvztANF2gPBHPbCBZyRAcVWAGQ7oDyKLEb1YyZ1ptWJNLLEVUnh2q7fs5TsJ",
+      "created_at": "2026-12-20T03:04:03.385818+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Thousands of citizens exercised freedom of assembly in Tel Aviv over two consecutive Saturdays, a named, repeated mobilization with measurable participation that holds the government to account.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The rally produced violent clashes, creating public-safety risks for participants, counter-protesters, and bystanders.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The campaign contests the legitimacy of a government because it is supported by Arab MPs, which risks normalizing political exclusion of Arab-Israeli citizens and their elected representatives.\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 2\", \"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
     {
       "id": 10889,
       "event_title": "American strike on suspected drug-trafficking boat leaves three survivors",
@@ -251203,8 +251226,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 86,
-        "total_amount": 43481405
+        "count": 85,
+        "total_amount": 43393405
       },
       {
         "country": "France",
@@ -251268,7 +251291,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.043,
-        "events": 94
+        "events": 93
       },
       {
         "region": "Europe",
@@ -251285,7 +251308,7 @@
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 16
+        "events": 17
       },
       {
         "region": "Oceania",
@@ -251300,7 +251323,7 @@
       {
         "region": "North America",
         "mint_ratio": 0.957,
-        "events": 94
+        "events": 93
       },
       {
         "region": "Europe",
@@ -251341,7 +251364,7 @@
       },
       {
         "date": "2026-12-20",
-        "net_minted": 6834000,
+        "net_minted": 7104000,
         "net_burned": 0
       }
     ],
@@ -251381,6 +251404,7 @@
           10472
         ],
         "event_ids_negative": [
+          10890,
           10889,
           10888,
           10887,
@@ -251780,8 +251804,7 @@
           10473,
           10471,
           10470,
-          10469,
-          10468
+          10469
         ]
       },
       "UDHR": {
@@ -251805,6 +251828,7 @@
           10472
         ],
         "event_ids_negative": [
+          10890,
           10889,
           10888,
           10887,
@@ -252133,8 +252157,7 @@
           10473,
           10471,
           10470,
-          10469,
-          10468
+          10469
         ]
       },
       "ILO": {
@@ -252956,30 +252979,6 @@
         ]
       },
       {
-        "name": "Agriculture",
-        "count": 16,
-        "burn_count": 1,
-        "mint_count": 15,
-        "event_ids": [
-          10819,
-          10763,
-          10723,
-          10719,
-          10654,
-          10645,
-          10631,
-          10587,
-          10580,
-          10576,
-          10563,
-          10521,
-          10493,
-          10480,
-          10479,
-          10468
-        ]
-      },
-      {
         "name": "Transport",
         "count": 15,
         "burn_count": 1,
@@ -253000,6 +252999,29 @@
           10515,
           10494,
           10491
+        ]
+      },
+      {
+        "name": "Agriculture",
+        "count": 15,
+        "burn_count": 1,
+        "mint_count": 14,
+        "event_ids": [
+          10819,
+          10763,
+          10723,
+          10719,
+          10654,
+          10645,
+          10631,
+          10587,
+          10580,
+          10576,
+          10563,
+          10521,
+          10493,
+          10480,
+          10479
         ]
       },
       {
@@ -253070,9 +253092,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8554,
+      "total_mint": 8555,
       "direct_action": {
-        "count": 7830,
+        "count": 7831,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -253085,9 +253107,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 108,
-      "institutional": 314,
-      "citizen_ratio": 0.256,
+      "citizen": 109,
+      "institutional": 313,
+      "citizen_ratio": 0.258,
       "daily": [
         {
           "date": "2026-12-14",
@@ -253121,11 +253143,12 @@
         },
         {
           "date": "2026-12-20",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 2
         }
       ],
       "event_ids_citizen": [
+        10890,
         10889,
         10879,
         10878,
@@ -253548,8 +253571,7 @@
         10473,
         10472,
         10471,
-        10470,
-        10468
+        10470
       ]
     }
   }
