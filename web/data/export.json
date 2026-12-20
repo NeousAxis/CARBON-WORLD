@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-20T12:05:06.781029+00:00",
-  "total_events": 10909,
+  "generated_at": "2026-12-20T13:04:04.231832+00:00",
+  "total_events": 10910,
   "total_burned": 8231745995,
-  "total_minted": 12861071950,
+  "total_minted": 12861549950,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10910,
+      "event_title": "Hezbollah stages largest anti-government rally yet in Beirut",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 478000,
+      "final_score": -1.98,
+      "confidence": 7,
+      "justification": "Rally by armed group risks destabilizing governance and peace, outweighing assembly rights. | The rally demonstrates citizen engagement and freedom of assembly (positive), but its organization by an armed group risks undermining institutional stability and democratic governance. The net ethical impact tilts negative due to the potential for escalating conflict and weakening state legitimacy.",
+      "tx_hash": "4wJD7sbHBnDfwqeSoFWxf1JTcu4qyxAbybz9vcMQtqivbayhZbV9gHb8BmGEeEW547AhKhzct6guGBtQL1nrJvKp",
+      "created_at": "2026-12-20T13:03:58.409018+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Lebanon",
+      "region": "MENA",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Large-scale citizen assembly with named organizers (Hezbollah) and measurable participation, exercising freedom of assembly and expression.\", \"affected_sdgs\": [16, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Anti-government rally led by an armed group with a history of undermining state institutions, potentially destabilizing governance and peace (SDG 16).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\", \"UDHR Article 28\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Mobilization by a non-state armed actor may exacerbate sectarian divisions and weaken democratic processes (SDG 10, 16).\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 10909,
       "event_title": "2026, the year fire overflowed Spain with 22 dead and more than 300,000 hectares burned",
@@ -251738,14 +251761,14 @@
       {
         "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 20
+        "events": 21
       }
     ],
     "top_regions_destructive": [
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 20
+        "events": 21
       },
       {
         "region": "Oceania",
@@ -251801,7 +251824,7 @@
       },
       {
         "date": "2026-12-20",
-        "net_minted": 17241260,
+        "net_minted": 17719260,
         "net_burned": 50000
       }
     ],
@@ -251819,7 +251842,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 18,
-        "negative": 411,
+        "negative": 412,
         "event_ids_positive": [
           10893,
           10884,
@@ -251841,6 +251864,7 @@
           10481
         ],
         "event_ids_negative": [
+          10910,
           10909,
           10908,
           10907,
@@ -252256,7 +252280,7 @@
       },
       "UDHR": {
         "positive": 15,
-        "negative": 336,
+        "negative": 337,
         "event_ids_positive": [
           10893,
           10884,
@@ -252275,6 +252299,7 @@
           10481
         ],
         "event_ids_negative": [
+          10910,
           10909,
           10907,
           10906,
@@ -253096,11 +253121,11 @@
       "niche_pct": 53.8,
       "mainstream_pct": 46.2,
       "total_sources_used": 93,
-      "articles_processed": 432
+      "articles_processed": 433
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 432,
+      "total_events": 433,
       "pct": 0.7
     },
     "active_partners_7d": [],
@@ -253542,10 +253567,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 414,
+      "total_mint": 415,
       "direct_action": {
-        "count": 374,
-        "pct": 90.3
+        "count": 375,
+        "pct": 90.4
       },
       "editorial_alarm": {
         "count": 37,
@@ -253557,9 +253582,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8572,
+      "total_mint": 8573,
       "direct_action": {
-        "count": 7848,
+        "count": 7849,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -253572,9 +253597,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 112,
+      "citizen": 113,
       "institutional": 320,
-      "citizen_ratio": 0.259,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-12-14",
@@ -253608,11 +253633,12 @@
         },
         {
           "date": "2026-12-20",
-          "citizen": 7,
+          "citizen": 8,
           "institutional": 15
         }
       ],
       "event_ids_citizen": [
+        10910,
         10907,
         10905,
         10897,
