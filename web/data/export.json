@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-21T05:03:42.357330+00:00",
-  "total_events": 10943,
+  "generated_at": "2026-12-21T06:05:09.015108+00:00",
+  "total_events": 10944,
   "total_burned": 8232095995,
-  "total_minted": 12881589920,
+  "total_minted": 12881604920,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10944,
+      "event_title": "Gobies from Maluku, tiny 21 mm fish newly recognized by science",
+      "event_url": "https://mongabay.co.id/2026/12/21/ikan-gobi-dari-maluku-si-mungil-ukuran-21-milimeter-yang-baru-dikenal-dunia-sains/",
+      "event_source": "Mongabay Indonesia",
+      "decision": "MINT",
+      "amount_crbn": 15000,
+      "final_score": 2.15,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Valid peer-reviewed species description (BRIN); small positive biodiversity impact. Final score 2.15 falls under the <=4 MINT rule. Flagged as a scale anomaly. | A peer-reviewed species description by identifiable Indonesian researchers adds documented marine biodiversity knowledge for a reef fish in the Maluku a",
+      "tx_hash": "26JDVfzR6YaFST8NKbuVpYY5h8fjKnyvfm5FTVSarBXe6sLcoUzBwstzGSYQML45GjBD2oGT1TFhTDNi9S7cWV77",
+      "created_at": "2026-12-21T06:05:03.340605+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Indonesia",
+      "region": "Asia",
+      "administration": "Indonesia-Gerindra",
+      "positive_aspects_json": "[{\"description\": \"Formal scientific description of a new reef goby (Gobiodon limmoni) from Ambon and Seram, published in a peer-reviewed journal by a national research agency (BRIN), expanding documented marine biodiversity in Maluku.\", \"affected_sdgs\": [14, 15], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 35200
+    },
     {
       "id": 10943,
       "event_title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
@@ -252445,8 +252468,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 90,
-        "total_amount": 49211035
+        "count": 89,
+        "total_amount": 48535035
       },
       {
         "country": "France",
@@ -252510,24 +252533,24 @@
       {
         "region": "North America",
         "burn_ratio": 0.041,
-        "events": 98
+        "events": 97
       },
       {
         "region": "Europe",
         "burn_ratio": 0.032,
-        "events": 125
+        "events": 124
       },
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 25
+        "events": 26
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 25
+        "events": 26
       },
       {
         "region": "Oceania",
@@ -252542,12 +252565,12 @@
       {
         "region": "Europe",
         "mint_ratio": 0.968,
-        "events": 125
+        "events": 124
       },
       {
         "region": "North America",
         "mint_ratio": 0.959,
-        "events": 98
+        "events": 97
       }
     ],
     "supply_trend_7d": [
@@ -252583,7 +252606,7 @@
       },
       {
         "date": "2026-12-21",
-        "net_minted": 7399280,
+        "net_minted": 7414280,
         "net_burned": 350000
       }
     ],
@@ -252601,7 +252624,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 424,
+        "negative": 422,
         "event_ids_positive": [
           10936,
           10893,
@@ -252622,6 +252645,7 @@
           10527
         ],
         "event_ids_negative": [
+          10944,
           10943,
           10942,
           10941,
@@ -253042,15 +253066,12 @@
           10505,
           10504,
           10503,
-          10502,
-          10501,
-          10500,
-          10499
+          10502
         ]
       },
       "UDHR": {
         "positive": 14,
-        "negative": 347,
+        "negative": 344,
         "event_ids_positive": [
           10893,
           10884,
@@ -253411,10 +253432,7 @@
           10508,
           10507,
           10506,
-          10505,
-          10501,
-          10500,
-          10499
+          10505
         ]
       },
       "ILO": {
@@ -253494,7 +253512,7 @@
       },
       "CRC": {
         "positive": 6,
-        "negative": 95,
+        "negative": 93,
         "event_ids_positive": [
           10884,
           10882,
@@ -253596,9 +253614,7 @@
           10519,
           10513,
           10510,
-          10509,
-          10501,
-          10500
+          10509
         ]
       },
       "UNDRIP": {
@@ -253740,7 +253756,7 @@
       },
       "PB": {
         "positive": 10,
-        "negative": 148,
+        "negative": 147,
         "event_ids_positive": [
           10936,
           10893,
@@ -253754,6 +253770,7 @@
           10527
         ],
         "event_ids_negative": [
+          10944,
           10939,
           10938,
           10937,
@@ -253899,30 +253916,28 @@
           10511,
           10506,
           10504,
-          10502,
-          10501,
-          10500
+          10502
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 55.9,
-      "mainstream_pct": 44.1,
+      "niche_pct": 57.0,
+      "mainstream_pct": 43.0,
       "total_sources_used": 93,
-      "articles_processed": 445
+      "articles_processed": 443
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 445,
+      "total_events": 443,
       "pct": 0.9
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "EU",
-        "count": 38,
+        "count": 37,
         "burn_count": 3,
-        "mint_count": 35,
+        "mint_count": 34,
         "event_ids": [
           10902,
           10892,
@@ -253960,8 +253975,7 @@
           10584,
           10577,
           10575,
-          10557,
-          10501
+          10557
         ]
       },
       {
@@ -254063,9 +254077,9 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 41,
+        "count": 40,
         "burn_count": 1,
-        "mint_count": 40,
+        "mint_count": 39,
         "event_ids": [
           10931,
           10914,
@@ -254106,8 +254120,7 @@
           10506,
           10505,
           10504,
-          10503,
-          10501
+          10503
         ]
       },
       {
@@ -254151,9 +254164,9 @@
       },
       {
         "name": "Construction",
-        "count": 30,
+        "count": 29,
         "burn_count": 1,
-        "mint_count": 29,
+        "mint_count": 28,
         "event_ids": [
           10938,
           10924,
@@ -254183,15 +254196,14 @@
           10523,
           10505,
           10504,
-          10503,
-          10499
+          10503
         ]
       },
       {
         "name": "Defense",
-        "count": 29,
+        "count": 28,
         "burn_count": 0,
-        "mint_count": 29,
+        "mint_count": 28,
         "event_ids": [
           10941,
           10940,
@@ -254220,8 +254232,7 @@
           10551,
           10523,
           10512,
-          10502,
-          10500
+          10502
         ]
       },
       {
@@ -254355,14 +254366,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 428,
+      "total_mint": 426,
       "direct_action": {
-        "count": 387,
+        "count": 385,
         "pct": 90.4
       },
       "editorial_alarm": {
         "count": 37,
-        "pct": 8.6
+        "pct": 8.7
       },
       "untyped": {
         "count": 4,
@@ -254370,9 +254381,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8606,
+      "total_mint": 8607,
       "direct_action": {
-        "count": 7879,
+        "count": 7880,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -254385,9 +254396,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 116,
-      "institutional": 329,
-      "citizen_ratio": 0.261,
+      "citizen": 115,
+      "institutional": 328,
+      "citizen_ratio": 0.26,
       "daily": [
         {
           "date": "2026-12-15",
@@ -254422,7 +254433,7 @@
         {
           "date": "2026-12-21",
           "citizen": 5,
-          "institutional": 4
+          "institutional": 5
         }
       ],
       "event_ids_citizen": [
@@ -254540,10 +254551,10 @@
         10525,
         10521,
         10520,
-        10519,
-        10499
+        10519
       ],
       "event_ids_institutional": [
+        10944,
         10943,
         10942,
         10941,
@@ -254870,9 +254881,7 @@
         10505,
         10504,
         10503,
-        10502,
-        10501,
-        10500
+        10502
       ]
     }
   }
