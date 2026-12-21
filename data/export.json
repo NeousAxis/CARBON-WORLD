@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-21T03:03:32.395054+00:00",
-  "total_events": 10941,
+  "generated_at": "2026-12-21T04:02:57.621412+00:00",
+  "total_events": 10942,
   "total_burned": 8232095995,
-  "total_minted": 12881300060,
+  "total_minted": 12881589060,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10942,
+      "event_title": "Colombia Coffee Growers Fight Wealth Tax",
+      "event_url": "https://www.riotimesonline.com/colombia-coffee-growers-fight-wealth-tax-rescue-law/",
+      "event_source": "The Rio Times (BR EN)",
+      "decision": "MINT",
+      "amount_crbn": 289000,
+      "final_score": -0.29,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Lobbying to scrap a redistributive wealth tax with an unresolved vote; modest net negative under low-confidence data. Rule-based MINT. | Named business and agricultural bodies are formally pressing Congress on a specific fiscal measure, which counts as a policy submission. The concrete ethical cost is the possible loss of redistributive revenue, weighed against the livelihood concerns of coffee growers. The article is a short desc",
+      "tx_hash": "3BGwvzALCFaoJj6zpH1kp6cDHd3bhjozd1v7zjY3hiD4MUtHvsyUeSfsyDsgM2DmgCkRhgtnRCnrUgWmAYCB3EAV",
+      "created_at": "2026-12-21T04:02:52.023999+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Colombia",
+      "region": "Latin America",
+      "administration": "Colombia-Pacto Historico",
+      "positive_aspects_json": "[{\"description\": \"Federation and ANDI advocacy highlights potential tax burden on coffee-sector smallholders and employment, a livelihood concern for rural households\", \"affected_sdgs\": [1, 8], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Lobbying to scrap a wealth tax before the 21 December vote could reduce progressive revenue available for poverty reduction and inequality-reducing social spending\", \"affected_sdgs\": [1, 10], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
     {
       "id": 10941,
       "event_title": "After explosions in Serbia: Poland's TNT factory in focus",
@@ -252399,8 +252422,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 91,
-        "total_amount": 49711035
+        "count": 90,
+        "total_amount": 49211035
       },
       {
         "country": "France",
@@ -252418,9 +252441,9 @@
         "total_amount": 2699500
       },
       {
-        "country": "Australia",
+        "country": "Brazil",
         "count": 13,
-        "total_amount": 2052400
+        "total_amount": 3343305
       }
     ],
     "top_countries_burn": [
@@ -252458,13 +252481,13 @@
       },
       {
         "region": "Latin America",
-        "burn_ratio": 0.059,
-        "events": 34
+        "burn_ratio": 0.057,
+        "events": 35
       },
       {
         "region": "North America",
-        "burn_ratio": 0.04,
-        "events": 99
+        "burn_ratio": 0.041,
+        "events": 98
       },
       {
         "region": "Europe",
@@ -252486,7 +252509,7 @@
       {
         "region": "Oceania",
         "mint_ratio": 1.0,
-        "events": 27
+        "events": 26
       },
       {
         "region": "MENA",
@@ -252500,8 +252523,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.96,
-        "events": 99
+        "mint_ratio": 0.959,
+        "events": 98
       }
     ],
     "supply_trend_7d": [
@@ -252537,7 +252560,7 @@
       },
       {
         "date": "2026-12-21",
-        "net_minted": 7109420,
+        "net_minted": 7398420,
         "net_burned": 350000
       }
     ],
@@ -252555,7 +252578,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 427,
+        "negative": 425,
         "event_ids_positive": [
           10936,
           10893,
@@ -252576,6 +252599,7 @@
           10527
         ],
         "event_ids_negative": [
+          10942,
           10941,
           10940,
           10939,
@@ -252999,15 +253023,12 @@
           10500,
           10499,
           10498,
-          10497,
-          10496,
-          10495,
-          10494
+          10497
         ]
       },
       "UDHR": {
         "positive": 14,
-        "negative": 350,
+        "negative": 349,
         "event_ids_positive": [
           10893,
           10884,
@@ -253025,6 +253046,7 @@
           10562
         ],
         "event_ids_negative": [
+          10942,
           10941,
           10940,
           10938,
@@ -253372,9 +253394,7 @@
           10500,
           10499,
           10498,
-          10497,
-          10496,
-          10494
+          10497
         ]
       },
       "ILO": {
@@ -253563,7 +253583,7 @@
       },
       "UNDRIP": {
         "positive": 4,
-        "negative": 67,
+        "negative": 65,
         "event_ids_positive": [
           10893,
           10848,
@@ -253635,9 +253655,7 @@
           10530,
           10523,
           10519,
-          10509,
-          10496,
-          10494
+          10509
         ]
       },
       "Animal": {
@@ -253869,14 +253887,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 56.4,
-      "mainstream_pct": 43.6,
-      "total_sources_used": 94,
-      "articles_processed": 448
+      "niche_pct": 55.9,
+      "mainstream_pct": 44.1,
+      "total_sources_used": 93,
+      "articles_processed": 446
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 448,
+      "total_events": 446,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -254076,9 +254094,9 @@
       },
       {
         "name": "Construction",
-        "count": 32,
+        "count": 30,
         "burn_count": 1,
-        "mint_count": 31,
+        "mint_count": 29,
         "event_ids": [
           10938,
           10924,
@@ -254109,16 +254127,14 @@
           10505,
           10504,
           10503,
-          10499,
-          10495,
-          10494
+          10499
         ]
       },
       {
         "name": "Finance",
-        "count": 31,
+        "count": 30,
         "burn_count": 0,
-        "mint_count": 31,
+        "mint_count": 30,
         "event_ids": [
           10927,
           10879,
@@ -254149,8 +254165,7 @@
           10514,
           10512,
           10507,
-          10504,
-          10494
+          10504
         ]
       },
       {
@@ -254225,34 +254240,12 @@
         ]
       },
       {
-        "name": "Transport",
-        "count": 15,
-        "burn_count": 0,
-        "mint_count": 15,
-        "event_ids": [
-          10934,
-          10830,
-          10825,
-          10823,
-          10822,
-          10796,
-          10773,
-          10764,
-          10730,
-          10697,
-          10671,
-          10590,
-          10575,
-          10515,
-          10494
-        ]
-      },
-      {
         "name": "Agriculture",
-        "count": 14,
+        "count": 15,
         "burn_count": 1,
-        "mint_count": 13,
+        "mint_count": 14,
         "event_ids": [
+          10942,
           10923,
           10906,
           10819,
@@ -254267,6 +254260,28 @@
           10576,
           10563,
           10521
+        ]
+      },
+      {
+        "name": "Transport",
+        "count": 14,
+        "burn_count": 0,
+        "mint_count": 14,
+        "event_ids": [
+          10934,
+          10830,
+          10825,
+          10823,
+          10822,
+          10796,
+          10773,
+          10764,
+          10730,
+          10697,
+          10671,
+          10590,
+          10575,
+          10515
         ]
       },
       {
@@ -254322,10 +254337,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 431,
+      "total_mint": 429,
       "direct_action": {
-        "count": 390,
-        "pct": 90.5
+        "count": 388,
+        "pct": 90.4
       },
       "editorial_alarm": {
         "count": 37,
@@ -254337,9 +254352,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8604,
+      "total_mint": 8605,
       "direct_action": {
-        "count": 7877,
+        "count": 7878,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -254352,9 +254367,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 118,
+      "citizen": 116,
       "institutional": 330,
-      "citizen_ratio": 0.263,
+      "citizen_ratio": 0.26,
       "daily": [
         {
           "date": "2026-12-15",
@@ -254389,7 +254404,7 @@
         {
           "date": "2026-12-21",
           "citizen": 5,
-          "institutional": 2
+          "institutional": 3
         }
       ],
       "event_ids_citizen": [
@@ -254508,11 +254523,10 @@
         10521,
         10520,
         10519,
-        10499,
-        10496,
-        10494
+        10499
       ],
       "event_ids_institutional": [
+        10942,
         10941,
         10938,
         10934,
@@ -254841,8 +254855,7 @@
         10501,
         10500,
         10498,
-        10497,
-        10495
+        10497
       ]
     }
   }
