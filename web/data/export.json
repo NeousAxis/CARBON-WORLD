@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-21T01:03:55.204005+00:00",
-  "total_events": 10937,
+  "generated_at": "2026-12-21T02:04:01.521377+00:00",
+  "total_events": 10939,
   "total_burned": 8232095995,
-  "total_minted": 12880935440,
+  "total_minted": 12880996540,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 10939,
+      "event_title": "EV owners on how ditching petrol has improved their finances: 'It's a huge saving'",
+      "event_url": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+      "event_source": "The Guardian Environment",
+      "decision": "MINT",
+      "amount_crbn": 7000,
+      "final_score": 2.39,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Modest citizen EV-adoption benefits, but final score 2.39 falls under the literal <=4 MINT rule; the scale thresholds look inconsistent with positive net impact. | The article reports a citizen-level behaviour shift: UK drivers moving to EVs and reporting lower household costs and climate benefits. Evidence is an",
+      "tx_hash": "egkePE6g9HKPJo1pZVA1e2CC41xSvy2TaCSQ11T2DC1Z2rJQHSTYASLePkZscob7pJ3ZcVTB2A6Z4apS5wrHsn2",
+      "created_at": "2026-12-21T02:03:55.907794+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United Kingdom",
+      "region": "Europe",
+      "administration": "UK-Labour",
+      "positive_aspects_json": "[{\"description\": \"Households switching to battery EVs report lower running costs (cheaper charging, no road tax, some congestion-charge exemptions) and reduced cost-of-living strain, with a grant reducing purchase price.\", \"affected_sdgs\": [7, 1, 13], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"PB\"]}, {\"description\": \"Documented shift of individual drivers toward electric vehicles, reducing tailpipe emissions and reinforcing the broader transport decarbonisation trend in the UK.\", \"affected_sdgs\": [13, 11], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Benefits are concentrated among households able to afford new EVs and home or grant-supported charging; lower-income households without car access or off-street charging may be excluded from the savings, widening inequality.\", \"affected_sdgs\": [10], \"violated_rights\": [], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}, {\"description\": \"The article notes the government may weaken the ZEV mandate target. This is a conditional, unconfirmed policy risk rather than a completed action, so it is a confidence caveat rather than a concrete harm.\", \"affected_sdgs\": [13], \"violated_rights\": [], \"magnitude\": 2, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
+    {
+      "id": 10938,
+      "event_title": "Saipan declares emergency over fire at island's only landfill",
+      "event_url": "https://www.rnz.co.nz/news/pacific/3297744/saipan-declares-emergency-over-fire-at-island-s-only-landfill",
+      "event_source": "RNZ News NZ",
+      "decision": "MINT",
+      "amount_crbn": 54100,
+      "final_score": -1.73,
+      "confidence": 7,
+      "justification": "Emergency declaration is reactive; systemic waste failure undermines rights and SDGs. | The emergency declaration is a necessary reactive measure to address immediate health and environmental risks, reflecting responsible governance. However, the event underscores a deeper failure in waste infrastructure, violating fundamental rights and undermining multiple SDGs. The net ethical judgment tilts negative due to the systemic nature of the issue and its broader ecological impact.",
+      "tx_hash": "3gguv4DtpzS1DgJ3DhCYLH6E7ctsMpispeJ5ZwsS9tJo6YZqmvxuYDGsLGEeo762cwZsQUGp5XYZoQNwETEpWqav",
+      "created_at": "2026-12-21T02:03:53.710257+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Northern Mariana Islands",
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Government declares state of emergency to mobilize resources and coordinate response to landfill fire, aiming to protect public health and environment.\", \"affected_sdgs\": [3, 11, 13, 15], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Emergency declaration enables rapid intervention to mitigate pollution and health risks, aligning with climate action and sustainable cities goals.\", \"affected_sdgs\": [3, 11, 13], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Underlying landfill fire indicates systemic failure in waste management, violating rights to clean environment (UDHR Article 25) and undermining SDGs 3, 6, 11, 13, 14, and 15.\", \"affected_sdgs\": [3, 6, 11, 13, 14, 15], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"PB\"]}, {\"description\": \"Emergency response may divert resources from long-term environmental or social programs, creating opportunity costs for sustainable development.\", \"affected_sdgs\": [1, 3, 8, 11], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 10937,
       "event_title": "COP31 Ends in Deadlock, Young People Demand Fate of Forests and Indigenous Communities",
@@ -252317,8 +252363,8 @@
       },
       {
         "country": "United Kingdom",
-        "count": 22,
-        "total_amount": 6754550
+        "count": 23,
+        "total_amount": 6761550
       },
       {
         "country": "Germany",
@@ -252377,7 +252423,7 @@
       {
         "region": "Europe",
         "burn_ratio": 0.033,
-        "events": 122
+        "events": 123
       },
       {
         "region": "Asia",
@@ -252404,7 +252450,7 @@
       {
         "region": "Europe",
         "mint_ratio": 0.967,
-        "events": 122
+        "events": 123
       },
       {
         "region": "North America",
@@ -252445,7 +252491,7 @@
       },
       {
         "date": "2026-12-21",
-        "net_minted": 6744800,
+        "net_minted": 6805900,
         "net_burned": 350000
       }
     ],
@@ -252463,7 +252509,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 423,
+        "negative": 425,
         "event_ids_positive": [
           10936,
           10893,
@@ -252484,6 +252530,8 @@
           10527
         ],
         "event_ids_negative": [
+          10939,
+          10938,
           10937,
           10935,
           10934,
@@ -252911,7 +252959,7 @@
       },
       "UDHR": {
         "positive": 14,
-        "negative": 347,
+        "negative": 348,
         "event_ids_positive": [
           10893,
           10884,
@@ -252929,6 +252977,7 @@
           10562
         ],
         "event_ids_negative": [
+          10938,
           10937,
           10935,
           10934,
@@ -253601,7 +253650,7 @@
       },
       "PB": {
         "positive": 10,
-        "negative": 147,
+        "negative": 149,
         "event_ids_positive": [
           10936,
           10893,
@@ -253615,6 +253664,8 @@
           10527
         ],
         "event_ids_negative": [
+          10939,
+          10938,
           10937,
           10935,
           10931,
@@ -253769,11 +253820,11 @@
       "niche_pct": 56.4,
       "mainstream_pct": 43.6,
       "total_sources_used": 94,
-      "articles_processed": 443
+      "articles_processed": 445
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 443,
+      "total_events": 445,
       "pct": 0.7
     },
     "active_partners_7d": [],
@@ -253972,6 +254023,46 @@
         ]
       },
       {
+        "name": "Construction",
+        "count": 32,
+        "burn_count": 1,
+        "mint_count": 31,
+        "event_ids": [
+          10938,
+          10924,
+          10914,
+          10899,
+          10877,
+          10841,
+          10835,
+          10796,
+          10779,
+          10774,
+          10771,
+          10737,
+          10734,
+          10709,
+          10688,
+          10682,
+          10677,
+          10674,
+          10647,
+          10634,
+          10617,
+          10588,
+          10571,
+          10564,
+          10563,
+          10523,
+          10505,
+          10504,
+          10503,
+          10499,
+          10495,
+          10494
+        ]
+      },
+      {
         "name": "Finance",
         "count": 31,
         "burn_count": 0,
@@ -254007,45 +254098,6 @@
           10512,
           10507,
           10504,
-          10494
-        ]
-      },
-      {
-        "name": "Construction",
-        "count": 31,
-        "burn_count": 1,
-        "mint_count": 30,
-        "event_ids": [
-          10924,
-          10914,
-          10899,
-          10877,
-          10841,
-          10835,
-          10796,
-          10779,
-          10774,
-          10771,
-          10737,
-          10734,
-          10709,
-          10688,
-          10682,
-          10677,
-          10674,
-          10647,
-          10634,
-          10617,
-          10588,
-          10571,
-          10564,
-          10563,
-          10523,
-          10505,
-          10504,
-          10503,
-          10499,
-          10495,
           10494
         ]
       },
@@ -254216,14 +254268,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 426,
+      "total_mint": 428,
       "direct_action": {
-        "count": 386,
-        "pct": 90.6
+        "count": 388,
+        "pct": 90.7
       },
       "editorial_alarm": {
         "count": 37,
-        "pct": 8.7
+        "pct": 8.6
       },
       "untyped": {
         "count": 3,
@@ -254231,9 +254283,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8599,
+      "total_mint": 8601,
       "direct_action": {
-        "count": 7873,
+        "count": 7875,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -254246,9 +254298,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 116,
-      "institutional": 327,
-      "citizen_ratio": 0.262,
+      "citizen": 117,
+      "institutional": 328,
+      "citizen_ratio": 0.263,
       "daily": [
         {
           "date": "2026-12-15",
@@ -254282,11 +254334,12 @@
         },
         {
           "date": "2026-12-21",
-          "citizen": 3,
-          "institutional": 0
+          "citizen": 4,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
+        10939,
         10937,
         10936,
         10935,
@@ -254405,6 +254458,7 @@
         10494
       ],
       "event_ids_institutional": [
+        10938,
         10934,
         10933,
         10932,
