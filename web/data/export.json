@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-22T08:07:04.794956+00:00",
-  "total_events": 11016,
+  "generated_at": "2026-12-22T09:06:12.183190+00:00",
+  "total_events": 11017,
   "total_burned": 8232245995,
-  "total_minted": 12912094410,
+  "total_minted": 12912698410,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11017,
+      "event_title": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
+      "event_url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
+      "event_source": "South China Morning Post",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -3.96,
+      "confidence": 7,
+      "justification": "Expansion of arms exports undermines peace, enables rights violations, and diverts resources from sustainability. | While the strategy may bolster Japan's industrial and technological base, the overwhelming ethical cost lies in the escalation of regional militarization and the diversion of resources from human development and environmental goals. The potential for enabling human rights violations and armed conflict far outweighs the limited economic benefits, creating a net negative impact on gl",
+      "tx_hash": "5bLMrnXFKxhyAFZxLN3SnsuCn7nfDuz7L7zHmVEj6nL1NteBA2wncAkYZaQmdsEQyfMRSK8hddHtrBDeSYVWvQz7",
+      "created_at": "2026-12-22T09:06:06.335949+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Japan",
+      "region": "Asia",
+      "administration": "Japan-LDP",
+      "positive_aspects_json": "[{\"description\": \"Japan's Defence Industrial Base Strategy formalizes a structured approach to defense industrial policy, potentially enhancing domestic technological innovation and industrial capacity (SDG 9).\", \"affected_sdgs\": [9], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"18-fold increase in arms exports escalates regional militarization, undermining peace and stability (SDG 16) and increasing risks of armed conflict, which violates the spirit of UDHR Article 3 (right to life) and UDHR Article 28 (social order).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 28\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Expansion of arms exports contributes to the proliferation of weapons, potentially enabling human rights violations by recipient states (UDHR Article 4, ILO forced labor, CRC Article 38).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 4\", \"ILO Forced Labor Convention\", \"CRC Article 38\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\", \"CRC\"]}, {\"description\": \"Increased militarization diverts public resources from social and environmental priorities (SDGs 1, 3, 4, 6, 7, 13), undermining sustainable development.\", \"affected_sdgs\": [1, 3, 4, 6, 7, 13], \"magnitude\": 6, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11016,
       "event_title": "Italian MPs approve last budget before 2027 elections",
@@ -254199,14 +254222,14 @@
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 34
+        "events": 35
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 34
+        "events": 35
       },
       {
         "region": "Oceania",
@@ -254262,7 +254285,7 @@
       },
       {
         "date": "2026-12-22",
-        "net_minted": 13209910,
+        "net_minted": 13813910,
         "net_burned": 150000
       }
     ],
@@ -254280,7 +254303,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 434,
+        "negative": 435,
         "event_ids_positive": [
           10995,
           10936,
@@ -254301,6 +254324,7 @@
           10562
         ],
         "event_ids_negative": [
+          11017,
           11016,
           11015,
           11014,
@@ -254739,7 +254763,7 @@
       },
       "UDHR": {
         "positive": 15,
-        "negative": 351,
+        "negative": 352,
         "event_ids_positive": [
           10995,
           10893,
@@ -254758,6 +254782,7 @@
           10562
         ],
         "event_ids_negative": [
+          11017,
           11016,
           11015,
           11014,
@@ -255113,9 +255138,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 66,
+        "negative": 67,
         "event_ids_positive": [],
         "event_ids_negative": [
+          11017,
           10991,
           10987,
           10981,
@@ -255186,7 +255212,7 @@
       },
       "CRC": {
         "positive": 6,
-        "negative": 91,
+        "negative": 92,
         "event_ids_positive": [
           10884,
           10882,
@@ -255196,6 +255222,7 @@
           10614
         ],
         "event_ids_negative": [
+          11017,
           11014,
           10996,
           10981,
@@ -255603,11 +255630,11 @@
       "niche_pct": 53.7,
       "mainstream_pct": 46.3,
       "total_sources_used": 95,
-      "articles_processed": 455
+      "articles_processed": 456
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 455,
+      "total_events": 456,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -256050,9 +256077,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 438,
+      "total_mint": 439,
       "direct_action": {
-        "count": 396,
+        "count": 397,
         "pct": 90.4
       },
       "editorial_alarm": {
@@ -256065,9 +256092,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8678,
+      "total_mint": 8679,
       "direct_action": {
-        "count": 7946,
+        "count": 7947,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -256081,7 +256108,7 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 122,
-      "institutional": 333,
+      "institutional": 334,
       "citizen_ratio": 0.268,
       "daily": [
         {
@@ -256117,7 +256144,7 @@
         {
           "date": "2026-12-22",
           "citizen": 4,
-          "institutional": 22
+          "institutional": 23
         }
       ],
       "event_ids_citizen": [
@@ -256245,6 +256272,7 @@
         10562
       ],
       "event_ids_institutional": [
+        11017,
         11016,
         11015,
         11014,
