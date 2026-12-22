@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-22T10:04:59.108087+00:00",
-  "total_events": 11022,
+  "generated_at": "2026-12-22T11:05:18.751177+00:00",
+  "total_events": 11023,
   "total_burned": 8232245995,
-  "total_minted": 12914061150,
+  "total_minted": 12914065930,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11023,
+      "event_title": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/iran-condemns-us-attack-iraq-killed-three-iranians",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 4780,
+      "final_score": -4.9,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Lethal US drone strike killing three Iranians in Iraq violates life and sovereignty and raises regional escalation risk; attribution remains partly unconfirmed. | The US strike, as reported, is a lethal action against individuals in another state's territory, with attribution still partly anonymous. Its harms to life and sovereignty, and its escalation risk in Iraq, outweigh the modest positive of Iraq's effort to restrain armed m",
+      "tx_hash": "41QeZAMBw58MofqvNQD3goP3c8E3QZTKWbUHK8aXWyqiz6hMJrj33tQDW91mc24Hxv5wkXrEG5fNdWQ2b2rotEsc",
+      "created_at": "2026-12-22T11:05:12.972209+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Iraqi Prime Minister al-Zaidi is attempting to rein in a heavily armed militia, a step toward state control over armed groups and reduced cross-border violence.\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"A drone strike on a vehicle in southern Iraq reportedly killed three Iranian nationals, a lethal action taken without public judicial process and in a sovereign state.\", \"affected_sdgs\": [16, 3], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 9\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The strike raises the risk of retaliation and escalation between the US and Iran in Iraq, a fragile state, undermining peace and stability.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 11022,
       "event_title": "Clean power is growing fast in the US. So are local bans on development.",
@@ -254262,8 +254285,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 102,
-        "total_amount": 52816210
+        "count": 103,
+        "total_amount": 52820990
       },
       {
         "country": "France",
@@ -254271,14 +254294,14 @@
         "total_amount": 10669300
       },
       {
-        "country": "United Kingdom",
-        "count": 18,
-        "total_amount": 5613550
-      },
-      {
         "country": "Germany",
         "count": 17,
         "total_amount": 3143700
+      },
+      {
+        "country": "United Kingdom",
+        "count": 17,
+        "total_amount": 5113550
       },
       {
         "country": "Brazil",
@@ -254327,24 +254350,24 @@
       {
         "region": "Europe",
         "burn_ratio": 0.039,
-        "events": 128
+        "events": 127
       },
       {
         "region": "North America",
         "burn_ratio": 0.027,
-        "events": 110
+        "events": 111
       },
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 35
+        "events": 34
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 35
+        "events": 34
       },
       {
         "region": "MENA",
@@ -254354,17 +254377,17 @@
       {
         "region": "Oceania",
         "mint_ratio": 1.0,
-        "events": 23
+        "events": 22
       },
       {
         "region": "North America",
         "mint_ratio": 0.973,
-        "events": 110
+        "events": 111
       },
       {
         "region": "Europe",
         "mint_ratio": 0.961,
-        "events": 128
+        "events": 127
       }
     ],
     "supply_trend_7d": [
@@ -254400,7 +254423,7 @@
       },
       {
         "date": "2026-12-22",
-        "net_minted": 15176650,
+        "net_minted": 15181430,
         "net_burned": 150000
       }
     ],
@@ -254418,7 +254441,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 16,
-        "negative": 438,
+        "negative": 436,
         "event_ids_positive": [
           10995,
           10936,
@@ -254438,6 +254461,7 @@
           10614
         ],
         "event_ids_negative": [
+          11023,
           11022,
           11021,
           11020,
@@ -254872,15 +254896,12 @@
           10571,
           10570,
           10569,
-          10568,
-          10567,
-          10566,
-          10565
+          10568
         ]
       },
       "UDHR": {
         "positive": 14,
-        "negative": 353,
+        "negative": 352,
         "event_ids_positive": [
           10995,
           10893,
@@ -254898,6 +254919,7 @@
           10614
         ],
         "event_ids_negative": [
+          11023,
           11022,
           11019,
           11018,
@@ -255248,9 +255270,7 @@
           10574,
           10573,
           10569,
-          10568,
-          10567,
-          10565
+          10568
         ]
       },
       "ILO": {
@@ -255512,7 +255532,7 @@
       },
       "Animal": {
         "positive": 5,
-        "negative": 50,
+        "negative": 48,
         "event_ids_positive": [
           10995,
           10936,
@@ -255568,14 +255588,12 @@
           10593,
           10578,
           10576,
-          10572,
-          10566,
-          10565
+          10572
         ]
       },
       "PB": {
         "positive": 8,
-        "negative": 150,
+        "negative": 148,
         "event_ids_positive": [
           10936,
           10893,
@@ -255734,21 +255752,19 @@
           10575,
           10571,
           10570,
-          10568,
-          10566,
-          10565
+          10568
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 52.6,
-      "mainstream_pct": 47.4,
-      "total_sources_used": 95,
-      "articles_processed": 458
+      "niche_pct": 52.1,
+      "mainstream_pct": 47.9,
+      "total_sources_used": 94,
+      "articles_processed": 456
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 458,
+      "total_events": 456,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -256190,9 +256206,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 442,
+      "total_mint": 440,
       "direct_action": {
-        "count": 400,
+        "count": 398,
         "pct": 90.5
       },
       "editorial_alarm": {
@@ -256205,9 +256221,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8684,
+      "total_mint": 8685,
       "direct_action": {
-        "count": 7951,
+        "count": 7952,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -256220,9 +256236,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 121,
+      "citizen": 119,
       "institutional": 337,
-      "citizen_ratio": 0.264,
+      "citizen_ratio": 0.261,
       "daily": [
         {
           "date": "2026-12-16",
@@ -256257,7 +256273,7 @@
         {
           "date": "2026-12-22",
           "citizen": 5,
-          "institutional": 27
+          "institutional": 28
         }
       ],
       "event_ids_citizen": [
@@ -256379,11 +256395,10 @@
         10573,
         10571,
         10569,
-        10568,
-        10566,
-        10565
+        10568
       ],
       "event_ids_institutional": [
+        11023,
         11022,
         11020,
         11019,
@@ -256719,8 +256734,7 @@
         10575,
         10574,
         10572,
-        10570,
-        10567
+        10570
       ]
     }
   }
