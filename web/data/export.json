@@ -1,10 +1,79 @@
 {
-  "generated_at": "2026-12-23T01:04:30.303222+00:00",
-  "total_events": 11051,
-  "total_burned": 8233035995,
-  "total_minted": 12934051130,
+  "generated_at": "2026-12-23T02:04:50.841001+00:00",
+  "total_events": 11054,
+  "total_burned": 8233535995,
+  "total_minted": 12934783130,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11054,
+      "event_title": "Israel's new prime minister Eisenkot received by Trump in Florida",
+      "event_url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "event_source": "Tagesschau (Germany, DE)",
+      "decision": "MINT",
+      "amount_crbn": 232000,
+      "final_score": 0.58,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Near-neutral net (final 0.58): a non-binding de-escalation statement with limited follow-through; literal threshold rule yields MINT, low confidence. | The meeting and the statement signal a short-term de-escalation, which is mildly positive for regional peace and civilian safety. However, the assurance is verbal",
+      "tx_hash": "3aCAexwXR7BU7kNVwaofcboN8bvbZmKLDhpZPRrXbXFmeTbeu222EnS2XNf993WjRqwqqKXPvGbn8y5VBy5uWWCu",
+      "created_at": "2026-12-23T02:04:44.882045+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Trump's public statement of no immediate plans for a further attack on Iran lowers near-term risk of renewed armed conflict and civilian harm in the region.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Direct bilateral leader-level engagement between Israel and the United States creates a channel for de-escalation and diplomacy.\", \"affected_sdgs\": [16, 17], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The assurance is limited to 'immediate' plans and is non-binding, leaving the military posture toward Iran unresolved and the risk of future strikes and civilian harm open.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"violated_rights\": [\"UDHR Article 3\"], \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
+    {
+      "id": 11053,
+      "event_title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+      "event_url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+      "event_source": "France 24 EN",
+      "decision": "MINT",
+      "amount_crbn": 500000,
+      "final_score": -2.56,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] IMF loan averts collapse but conditional austerity likely harms social rights, outweighing short‑term benefits. | The IMF loan averts immediate economic collapse but risks entrenching austerity and structural inequality, disproportionately harming marginalized groups. While debt restructuring could improve fiscal transparency, historical precedent suggests conditionalities m",
+      "tx_hash": "2PARXgfPt5h9DcJwgYDnJoxB4buCqnmnjBopm2ZTotyZVbUtVcwyxx2uWZ7vsuEsNPYVfDLafYo6jv4D8THv8Psv",
+      "created_at": "2026-12-23T02:04:42.763046+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Senegal",
+      "region": "Africa",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"IMF loan provides immediate liquidity to Senegal, preventing sovereign default and stabilizing macroeconomic conditions, supporting public services and poverty reduction.\", \"affected_sdgs\": [1, 8, 10, 17], \"magnitude\": 7, \"frameworks\": [\"SDG\"]}, {\"description\": \"Debt restructuring process may lead to more transparent fiscal governance and long-term debt sustainability, aligning with responsible financial management.\", \"affected_sdgs\": [8, 16, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"IMF loans historically impose austerity measures (e.g., public spending cuts, subsidy reductions) that disproportionately harm vulnerable populations, exacerbating poverty and inequality.\", \"affected_sdgs\": [1, 3, 4, 5, 8, 10], \"violated_rights\": [\"UDHR Article 22\", \"UDHR Article 25\", \"CRC Article 27\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Debt restructuring may prioritize creditor interests over domestic social needs, potentially delaying investments in climate adaptation, education, and healthcare.\", \"affected_sdgs\": [3, 4, 13, 15], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Undisclosed borrowing and fiscal mismanagement signal weak governance, undermining public trust and institutional accountability (SDG 16).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
+    {
+      "id": 11052,
+      "event_title": "CDC outlines its plan to fix America's measles problem",
+      "event_url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "event_source": "Politico Europe (full)",
+      "decision": "BURN",
+      "amount_crbn": 500000,
+      "final_score": 3.99,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=BURN/B=NEUTRAL -> BURN (human chose this in 89% of 85 past reviews)] CDC's plan protects child health and public safety by boosting vaccination, a protective institutional action. | The CDC's plan to restore measles elimination status is a proactive public health measure with clear benefits for child health, education, and equity. While challenges like vaccine hesitancy and implementation barriers exist, the net ethical impact is strongly posi",
+      "tx_hash": "4nDHV5VRLpM1HqDgizebRyEoWv8spdM8ba1pGxJppLDvXKPKZpk5iGzu3fNF2maxrF9g9Sw18oBH7XSDtyZYE6yg",
+      "created_at": "2026-12-23T02:04:40.634577+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"CDC launches a national plan to restore measles elimination status by improving immunization coverage, directly targeting public health outcomes.\", \"affected_sdgs\": [3, 4, 17], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Increased immunization coverage reduces child mortality and morbidity, aligning with SDG 3 (Good Health) and CRC rights to health and survival.\", \"affected_sdgs\": [3], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"CRC\"]}, {\"description\": \"Public health campaigns and partnerships (SDG 17) to address vaccine hesitancy and improve access, fostering community trust and education.\", \"affected_sdgs\": [3, 4, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Potential resistance or backlash from anti-vaccine groups could undermine the plan's effectiveness, delaying progress.\", \"affected_sdgs\": [3], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}, {\"description\": \"Implementation challenges (e.g., funding gaps, logistical barriers) may limit the plan's reach, particularly in underserved communities.\", \"affected_sdgs\": [3, 10], \"violated_rights\": [\"UDHR Article 25\"], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": "direct_action",
+      "mint_subtype": null,
+      "amount_index": 604000
+    },
     {
       "id": 11051,
       "event_title": "ABN Amro plans to cut ties with ICC over US sanctions: Reuters",
@@ -254930,7 +254999,7 @@
       {
         "country": "United States",
         "count": 99,
-        "total_amount": 52907690
+        "total_amount": 52598690
       },
       {
         "country": "France",
@@ -254939,8 +255008,8 @@
       },
       {
         "country": "Germany",
-        "count": 16,
-        "total_amount": 3710500
+        "count": 15,
+        "total_amount": 3657300
       },
       {
         "country": "Brazil",
@@ -254956,8 +255025,8 @@
     "top_countries_burn": [
       {
         "country": "United States",
-        "count": 5,
-        "total_amount": 1811000
+        "count": 6,
+        "total_amount": 2311000
       },
       {
         "country": "Brazil",
@@ -254983,8 +255052,13 @@
     "top_regions_sustainable": [
       {
         "region": "Africa",
-        "burn_ratio": 0.062,
-        "events": 16
+        "burn_ratio": 0.059,
+        "events": 17
+      },
+      {
+        "region": "North America",
+        "burn_ratio": 0.055,
+        "events": 110
       },
       {
         "region": "Latin America",
@@ -254992,14 +255066,9 @@
         "events": 37
       },
       {
-        "region": "North America",
-        "burn_ratio": 0.046,
-        "events": 109
-      },
-      {
         "region": "Europe",
-        "burn_ratio": 0.041,
-        "events": 121
+        "burn_ratio": 0.042,
+        "events": 120
       },
       {
         "region": "Asia",
@@ -255025,13 +255094,13 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.959,
-        "events": 121
+        "mint_ratio": 0.958,
+        "events": 120
       },
       {
-        "region": "North America",
-        "mint_ratio": 0.954,
-        "events": 109
+        "region": "Latin America",
+        "mint_ratio": 0.946,
+        "events": 37
       }
     ],
     "supply_trend_7d": [
@@ -255067,8 +255136,8 @@
       },
       {
         "date": "2026-12-23",
-        "net_minted": 13684800,
-        "net_burned": 0
+        "net_minted": 14416800,
+        "net_burned": 500000
       }
     ],
     "event_of_the_day": {
@@ -255084,9 +255153,10 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 18,
-        "negative": 426,
+        "positive": 19,
+        "negative": 424,
         "event_ids_positive": [
+          11052,
           11034,
           11026,
           10995,
@@ -255107,6 +255177,8 @@
           10614
         ],
         "event_ids_negative": [
+          11054,
+          11053,
           11051,
           11050,
           11049,
@@ -255528,17 +255600,14 @@
           10611,
           10610,
           10609,
-          10608,
-          10607,
-          10606,
-          10605,
-          10604
+          10608
         ]
       },
       "UDHR": {
-        "positive": 16,
-        "negative": 348,
+        "positive": 17,
+        "negative": 346,
         "event_ids_positive": [
+          11052,
           11034,
           11026,
           10995,
@@ -255557,6 +255626,8 @@
           10614
         ],
         "event_ids_negative": [
+          11054,
+          11053,
           11051,
           11050,
           11049,
@@ -255900,16 +255971,12 @@
           10611,
           10610,
           10609,
-          10608,
-          10607,
-          10606,
-          10605,
-          10604
+          10608
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 66,
+        "negative": 65,
         "event_ids_positive": [],
         "event_ids_negative": [
           11050,
@@ -255976,14 +256043,14 @@
           10613,
           10612,
           10611,
-          10610,
-          10606
+          10610
         ]
       },
       "CRC": {
-        "positive": 7,
-        "negative": 91,
+        "positive": 8,
+        "negative": 90,
         "event_ids_positive": [
+          11052,
           11034,
           10884,
           10882,
@@ -255993,6 +256060,7 @@
           10614
         ],
         "event_ids_negative": [
+          11053,
           11051,
           11049,
           11047,
@@ -256081,14 +256149,12 @@
           10620,
           10612,
           10611,
-          10610,
-          10607,
-          10605
+          10610
         ]
       },
       "UNDRIP": {
         "positive": 3,
-        "negative": 63,
+        "negative": 61,
         "event_ids_positive": [
           10893,
           10848,
@@ -256155,9 +256221,7 @@
           10620,
           10612,
           10611,
-          10610,
-          10606,
-          10605
+          10610
         ]
       },
       "Animal": {
@@ -256220,7 +256284,7 @@
       },
       "PB": {
         "positive": 8,
-        "negative": 141,
+        "negative": 140,
         "event_ids_positive": [
           10936,
           10893,
@@ -256371,8 +256435,7 @@
           10616,
           10613,
           10612,
-          10611,
-          10606
+          10611
         ]
       }
     },
@@ -256380,11 +256443,11 @@
       "niche_pct": 53.3,
       "mainstream_pct": 46.7,
       "total_sources_used": 92,
-      "articles_processed": 448
+      "articles_processed": 447
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 448,
+      "total_events": 447,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -256462,29 +256525,15 @@
       },
       {
         "name": "ILO",
-        "count": 6,
+        "count": 5,
         "burn_count": 0,
-        "mint_count": 6,
+        "mint_count": 5,
         "event_ids": [
           11050,
           10976,
           10934,
           10683,
-          10639,
-          10606
-        ]
-      },
-      {
-        "name": "G20",
-        "count": 5,
-        "burn_count": 0,
-        "mint_count": 5,
-        "event_ids": [
-          10753,
-          10628,
-          10624,
-          10605,
-          10604
+          10639
         ]
       },
       {
@@ -256497,6 +256546,17 @@
           10818,
           10779,
           10743
+        ]
+      },
+      {
+        "name": "G20",
+        "count": 3,
+        "burn_count": 0,
+        "mint_count": 3,
+        "event_ids": [
+          10753,
+          10628,
+          10624
         ]
       },
       {
@@ -256609,10 +256669,12 @@
       },
       {
         "name": "Finance",
-        "count": 30,
+        "count": 32,
         "burn_count": 1,
-        "mint_count": 29,
+        "mint_count": 31,
         "event_ids": [
+          11054,
+          11053,
           11051,
           11034,
           11027,
@@ -256684,9 +256746,9 @@
       },
       {
         "name": "Tech",
-        "count": 26,
+        "count": 24,
         "burn_count": 2,
-        "mint_count": 24,
+        "mint_count": 22,
         "event_ids": [
           11039,
           11007,
@@ -256711,9 +256773,7 @@
           10651,
           10627,
           10624,
-          10616,
-          10606,
-          10604
+          10616
         ]
       },
       {
@@ -256782,14 +256842,14 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 18,
+      "total_burn": 19,
       "direct_action": {
-        "count": 17,
-        "pct": 94.4
+        "count": 18,
+        "pct": 94.7
       },
       "editorial_consciousness": {
         "count": 1,
-        "pct": 5.6
+        "pct": 5.3
       },
       "untyped": {
         "count": 0,
@@ -256797,9 +256857,9 @@
       }
     },
     "burn_composition_all_time": {
-      "total_burn": 2332,
+      "total_burn": 2333,
       "direct_action": {
-        "count": 2079,
+        "count": 2080,
         "pct": 89.2
       },
       "editorial_consciousness": {
@@ -256812,9 +256872,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 430,
+      "total_mint": 428,
       "direct_action": {
-        "count": 393,
+        "count": 391,
         "pct": 91.4
       },
       "editorial_alarm": {
@@ -256827,9 +256887,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8711,
+      "total_mint": 8713,
       "direct_action": {
-        "count": 7977,
+        "count": 7979,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -256843,8 +256903,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 116,
-      "institutional": 332,
-      "citizen_ratio": 0.259,
+      "institutional": 331,
+      "citizen_ratio": 0.26,
       "daily": [
         {
           "date": "2026-12-17",
@@ -256879,7 +256939,7 @@
         {
           "date": "2026-12-23",
           "citizen": 1,
-          "institutional": 5
+          "institutional": 8
         }
       ],
       "event_ids_citizen": [
@@ -257001,6 +257061,9 @@
         10611
       ],
       "event_ids_institutional": [
+        11054,
+        11053,
+        11052,
         11051,
         11050,
         11049,
@@ -257328,11 +257391,7 @@
         10613,
         10610,
         10609,
-        10608,
-        10607,
-        10606,
-        10605,
-        10604
+        10608
       ]
     }
   }
