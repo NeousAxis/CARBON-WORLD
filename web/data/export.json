@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-23T13:03:30.638761+00:00",
-  "total_events": 11079,
+  "generated_at": "2026-12-23T14:05:37.646081+00:00",
+  "total_events": 11080,
   "total_burned": 8233715995,
-  "total_minted": 12944773230,
+  "total_minted": 12945188230,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11080,
+      "event_title": "Chinese soldier demoted and discharged for sharing military photos on social media",
+      "event_url": "https://www.scmp.com/news/china/military/article/3379145/chinese-soldier-demoted-and-discharged-sharing-military-photos-social-media",
+      "event_source": "South China Morning Post",
+      "decision": "MINT",
+      "amount_crbn": 415000,
+      "final_score": -1.85,
+      "confidence": 7,
+      "justification": "Punitive enforcement for minor infraction outweighs security benefits, risking rights violations. | The action reinforces critical national security protocols (SDG 16) but risks disproportionate punishment and broader suppression of expression. The net ethical balance tilts slightly negative due to the punitive nature of the enforcement and its implications for individual rights, though the security rationale is substantively valid.",
+      "tx_hash": "37Q8gpA2fVT4GTLPs6WAUZFAoVVDeZP8av8iskzE3KiTtzRthFx83WJodtVqwQd6g15U8jh7Y6gaaGBDYNwjSZRF",
+      "created_at": "2026-12-23T14:05:32.181048+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "China",
+      "region": "Asia",
+      "administration": "China-CPC",
+      "positive_aspects_json": "[{\"description\": \"Enforcement of military information security policies to prevent unauthorized disclosure of sensitive data, protecting national security and reducing risks of espionage or intelligence exploitation.\", \"affected_sdgs\": [16], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Punitive demotion and discharge of a soldier for a non-violent, non-malicious act (sharing photos), potentially violating fair disciplinary procedures and disproportionately impacting individual livelihood (right to work, dignity).\", \"affected_sdgs\": [8, 16], \"violated_rights\": [\"UDHR Article 23\", \"UDHR Article 12\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Potential chilling effect on freedom of expression for military personnel, reinforcing restrictive information controls that may limit transparency and accountability in governance.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 19\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
     {
       "id": 11079,
       "event_title": "Pompeii to the Uffizi: The Italian attractions hiking their entry fees in 2027",
@@ -255573,8 +255596,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 98,
-        "total_amount": 51544250
+        "count": 97,
+        "total_amount": 51277000
       },
       {
         "country": "France",
@@ -255592,9 +255615,9 @@
         "total_amount": 2212025
       },
       {
-        "country": "United Kingdom",
-        "count": 13,
-        "total_amount": 4134150
+        "country": "Switzerland",
+        "count": 12,
+        "total_amount": 2062100
       }
     ],
     "top_countries_burn": [
@@ -255627,8 +255650,8 @@
     "top_regions_sustainable": [
       {
         "region": "North America",
-        "burn_ratio": 0.064,
-        "events": 109
+        "burn_ratio": 0.065,
+        "events": 108
       },
       {
         "region": "Africa",
@@ -255642,16 +255665,21 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.036,
-        "events": 111
+        "burn_ratio": 0.037,
+        "events": 109
       },
       {
-        "region": "MENA",
+        "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 28
+        "events": 38
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 38
+      },
       {
         "region": "MENA",
         "mint_ratio": 1.0,
@@ -255663,14 +255691,9 @@
         "events": 21
       },
       {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 37
-      },
-      {
         "region": "Europe",
-        "mint_ratio": 0.964,
-        "events": 111
+        "mint_ratio": 0.963,
+        "events": 109
       },
       {
         "region": "Latin America",
@@ -255711,7 +255734,7 @@
       },
       {
         "date": "2026-12-23",
-        "net_minted": 24406900,
+        "net_minted": 24821900,
         "net_burned": 680000
       }
     ],
@@ -255729,7 +255752,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 412,
+        "negative": 410,
         "event_ids_positive": [
           11067,
           11061,
@@ -255754,6 +255777,7 @@
           10723
         ],
         "event_ids_negative": [
+          11080,
           11079,
           11078,
           11077,
@@ -256162,15 +256186,12 @@
           10649,
           10648,
           10647,
-          10646,
-          10645,
-          10644,
-          10643
+          10646
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 336,
+        "negative": 334,
         "event_ids_positive": [
           11067,
           11052,
@@ -256191,6 +256212,7 @@
           10733
         ],
         "event_ids_negative": [
+          11080,
           11079,
           11078,
           11075,
@@ -256523,10 +256545,7 @@
           10650,
           10648,
           10647,
-          10646,
-          10645,
-          10644,
-          10643
+          10646
         ]
       },
       "ILO": {
@@ -256828,7 +256847,7 @@
       },
       "PB": {
         "positive": 10,
-        "negative": 136,
+        "negative": 135,
         "event_ids_positive": [
           11067,
           11061,
@@ -256976,20 +256995,19 @@
           10652,
           10651,
           10649,
-          10647,
-          10645
+          10647
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 53.2,
-      "mainstream_pct": 46.8,
+      "niche_pct": 54.3,
+      "mainstream_pct": 45.7,
       "total_sources_used": 94,
-      "articles_processed": 437
+      "articles_processed": 435
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 437,
+      "total_events": 435,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -257164,10 +257182,11 @@
       },
       {
         "name": "Defense",
-        "count": 34,
+        "count": 35,
         "burn_count": 0,
-        "mint_count": 34,
+        "mint_count": 35,
         "event_ids": [
+          11080,
           11058,
           11055,
           11049,
@@ -257286,10 +257305,11 @@
       },
       {
         "name": "Tech",
-        "count": 23,
+        "count": 24,
         "burn_count": 2,
-        "mint_count": 21,
+        "mint_count": 22,
         "event_ids": [
+          11080,
           11062,
           11060,
           11039,
@@ -257341,29 +257361,6 @@
         ]
       },
       {
-        "name": "Agriculture",
-        "count": 15,
-        "burn_count": 1,
-        "mint_count": 14,
-        "event_ids": [
-          11077,
-          11063,
-          11024,
-          10977,
-          10961,
-          10957,
-          10942,
-          10923,
-          10906,
-          10819,
-          10763,
-          10723,
-          10719,
-          10654,
-          10645
-        ]
-      },
-      {
         "name": "Water",
         "count": 15,
         "burn_count": 2,
@@ -257383,6 +257380,28 @@
           10737,
           10725,
           10677,
+          10654
+        ]
+      },
+      {
+        "name": "Agriculture",
+        "count": 14,
+        "burn_count": 1,
+        "mint_count": 13,
+        "event_ids": [
+          11077,
+          11063,
+          11024,
+          10977,
+          10961,
+          10957,
+          10942,
+          10923,
+          10906,
+          10819,
+          10763,
+          10723,
+          10719,
           10654
         ]
       }
@@ -257418,9 +257437,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 416,
+      "total_mint": 414,
       "direct_action": {
-        "count": 380,
+        "count": 378,
         "pct": 91.3
       },
       "editorial_alarm": {
@@ -257433,9 +257452,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8735,
+      "total_mint": 8736,
       "direct_action": {
-        "count": 8000,
+        "count": 8001,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -257449,8 +257468,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 114,
-      "institutional": 323,
-      "citizen_ratio": 0.261,
+      "institutional": 321,
+      "citizen_ratio": 0.262,
       "daily": [
         {
           "date": "2026-12-17",
@@ -257485,7 +257504,7 @@
         {
           "date": "2026-12-23",
           "citizen": 9,
-          "institutional": 25
+          "institutional": 26
         }
       ],
       "event_ids_citizen": [
@@ -257605,6 +257624,7 @@
         10646
       ],
       "event_ids_institutional": [
+        11080,
         11079,
         11078,
         11077,
@@ -257924,10 +257944,7 @@
         10653,
         10650,
         10648,
-        10647,
-        10645,
-        10644,
-        10643
+        10647
       ]
     }
   }
