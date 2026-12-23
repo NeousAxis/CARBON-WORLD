@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-23T10:04:39.966169+00:00",
-  "total_events": 11072,
+  "generated_at": "2026-12-23T11:03:48.520320+00:00",
+  "total_events": 11073,
   "total_burned": 8233715995,
-  "total_minted": 12943473800,
+  "total_minted": 12943625150,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11073,
+      "event_title": "Israeli bus drivers threaten strike after Arab colleague attacked",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 151350,
+      "final_score": -1.75,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] The assault and systemic discrimination outweigh the strike's protective intent, resulting in a net negative impact. | The threatened strike by Israeli bus drivers is a positive act of solidarity against discrimination, aligning with labor rights and anti-violence frameworks. However, the underlying assault and systemic discrimination represent severe violations of human rights",
+      "tx_hash": "2pkmwenp9YoYJLZdP7pgugQmmWZk3m31NrDxGxF7kTrSvK1ACHN5NPhcsTe3f9V3a1MRwq7kosD6LMK6wJcRC1td",
+      "created_at": "2026-12-23T11:03:42.910849+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Israeli bus drivers threaten strike in solidarity with an Arab colleague who was assaulted, signaling collective action against discrimination and violence.\", \"affected_sdgs\": [5, 10, 16], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\"]}, {\"description\": \"Histadrut, Israel's largest trade union, publicly condemns the attack and supports the threatened strike, reinforcing labor rights and anti-discrimination protections.\", \"affected_sdgs\": [8, 10, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The assault on an Arab driver reflects systemic discrimination and rising anti-Arab violence, violating rights to equality and security (UDHR Articles 2, 3, 7).\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 2\", \"UDHR Article 3\", \"UDHR Article 7\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The strike threat, while justified, could disrupt public services, affecting daily commuters and economic activity (SDG 8, 11).\", \"affected_sdgs\": [8, 11], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 532000
+    },
     {
       "id": 11072,
       "event_title": "Megaport threatens mangroves and dolphins on the coast of Santa Catarina",
@@ -255482,19 +255505,19 @@
       {
         "region": "Europe",
         "burn_ratio": 0.035,
-        "events": 114
+        "events": 113
       },
       {
         "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 27
+        "events": 28
       }
     ],
     "top_regions_destructive": [
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 27
+        "events": 28
       },
       {
         "region": "Oceania",
@@ -255504,12 +255527,12 @@
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 38
+        "events": 37
       },
       {
         "region": "Europe",
         "mint_ratio": 0.965,
-        "events": 114
+        "events": 113
       },
       {
         "region": "Latin America",
@@ -255550,7 +255573,7 @@
       },
       {
         "date": "2026-12-23",
-        "net_minted": 23107470,
+        "net_minted": 23258820,
         "net_burned": 680000
       }
     ],
@@ -255568,7 +255591,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 414,
+        "negative": 413,
         "event_ids_positive": [
           11067,
           11061,
@@ -255593,6 +255616,7 @@
           10723
         ],
         "event_ids_negative": [
+          11073,
           11072,
           11071,
           11070,
@@ -256004,14 +256028,12 @@
           10639,
           10638,
           10637,
-          10636,
-          10635,
-          10634
+          10636
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 338,
+        "negative": 339,
         "event_ids_positive": [
           11067,
           11052,
@@ -256032,6 +256054,7 @@
           10733
         ],
         "event_ids_negative": [
+          11073,
           11072,
           11071,
           11070,
@@ -256374,9 +256397,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 60,
+        "negative": 61,
         "event_ids_positive": [],
         "event_ids_negative": [
+          11073,
           11072,
           11069,
           11050,
@@ -256611,7 +256635,7 @@
       },
       "Animal": {
         "positive": 6,
-        "negative": 45,
+        "negative": 44,
         "event_ids_positive": [
           11057,
           10995,
@@ -256664,13 +256688,12 @@
           10678,
           10652,
           10651,
-          10649,
-          10635
+          10649
         ]
       },
       "PB": {
         "positive": 10,
-        "negative": 135,
+        "negative": 133,
         "event_ids_positive": [
           11067,
           11061,
@@ -256816,9 +256839,7 @@
           10651,
           10649,
           10647,
-          10645,
-          10635,
-          10634
+          10645
         ]
       }
     },
@@ -256826,11 +256847,11 @@
       "niche_pct": 52.7,
       "mainstream_pct": 47.3,
       "total_sources_used": 93,
-      "articles_processed": 439
+      "articles_processed": 438
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 439,
+      "total_events": 438,
       "pct": 0.9
     },
     "active_partners_7d": [],
@@ -257088,9 +257109,9 @@
       },
       {
         "name": "Construction",
-        "count": 30,
+        "count": 29,
         "burn_count": 2,
-        "mint_count": 28,
+        "mint_count": 27,
         "event_ids": [
           11068,
           11067,
@@ -257120,8 +257141,7 @@
           10682,
           10677,
           10674,
-          10647,
-          10634
+          10647
         ]
       },
       {
@@ -257257,9 +257277,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 418,
+      "total_mint": 417,
       "direct_action": {
-        "count": 382,
+        "count": 381,
         "pct": 91.4
       },
       "editorial_alarm": {
@@ -257272,9 +257292,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8728,
+      "total_mint": 8729,
       "direct_action": {
-        "count": 7993,
+        "count": 7994,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -257287,9 +257307,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 116,
+      "citizen": 115,
       "institutional": 323,
-      "citizen_ratio": 0.264,
+      "citizen_ratio": 0.263,
       "daily": [
         {
           "date": "2026-12-17",
@@ -257324,7 +257344,7 @@
         {
           "date": "2026-12-23",
           "citizen": 8,
-          "institutional": 19
+          "institutional": 20
         }
       ],
       "event_ids_citizen": [
@@ -257442,10 +257462,10 @@
         10649,
         10646,
         10641,
-        10640,
-        10634
+        10640
       ],
       "event_ids_institutional": [
+        11073,
         11068,
         11066,
         11065,
@@ -257767,8 +257787,7 @@
         10639,
         10638,
         10637,
-        10636,
-        10635
+        10636
       ]
     }
   }
