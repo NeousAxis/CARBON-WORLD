@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-23T18:05:16.793383+00:00",
-  "total_events": 11091,
+  "generated_at": "2026-12-23T19:03:56.429433+00:00",
+  "total_events": 11093,
   "total_burned": 8233715995,
-  "total_minted": 12947933780,
+  "total_minted": 12948341580,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11093,
+      "event_title": "Zelensky says spoke with Pope, Christmas truce could serve as basis for de-escalation",
+      "event_url": "https://www.ansa.it/english/news/vatican/2026/12/23/zelensky-says-spoke-with-popechristmas-truce-could-serve-as-basis-for_292f70af-118d-422a-b9e0-7222e0409c6c.html",
+      "event_source": "ANSA English (Italy)",
+      "decision": "MINT",
+      "amount_crbn": 360000,
+      "final_score": 1.8,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Unagreed truce proposal, weakly positive; the rule maps final 1.8 to MINT since it is at or below 4. Flagged: the threshold scale looks inconsistent with this scoring. | The article reports a concrete diplomatic step, a call with the Pope and a proposed humanitarian truce, with a stated aim of releasing 700 priso",
+      "tx_hash": "5oPRBEv85BgBqwKEBNTvezHkNJhv93jsBtoX4jp2ZoiLaMcQehusibiMGEkWzZrQoJsQ4gendRhM4LHpdMuVA3PR",
+      "created_at": "2026-12-23T19:03:51.057923+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Ukraine",
+      "region": "Europe",
+      "administration": "Ukraine-Servant of the People",
+      "positive_aspects_json": "[{\"description\": \"Zelensky publicly reports a call with Pope Leo and proposes a Christmas truce as a basis for de-escalation, opening a humanitarian diplomatic channel\", \"affected_sdgs\": [16, 17], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}, {\"description\": \"Stated aim to bring 700 prisoners home as soon as possible, if realized, would restore liberty to detained people and reunite families\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Truce is only proposed, unagreed and conditional; hostilities and detention of other people continue in the meantime\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 9\"], \"magnitude\": 2, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
+    {
+      "id": 11092,
+      "event_title": "Vaud budget: the game of losers",
+      "event_url": "https://www.letemps.ch/opinions/editoriaux/budget-vaudois-la-valse-des-perdants",
+      "event_source": "Le Temps (CH)",
+      "decision": "MINT",
+      "amount_crbn": 47800,
+      "final_score": -2.78,
+      "confidence": 6,
+      "justification": "Budget rejection harms vulnerable groups and public services, outweighing limited democratic engagement. | The rejection of the Vaud budget represents a significant ethical failure, as it directly undermines access to healthcare, education, and social services for vulnerable groups, violating core UDHR and CRC rights. While the public protest reflects democratic engagement, the institutional paralysis and canceled educational positions outweigh this positive aspect, creating a net negative impac",
+      "tx_hash": "5ZsyDHG7trCVjY7nWRmt4ZosJUCyhq1rrFExMM7x8tcarE3LcpRXwPVYBzBMRWB6F7t35ocCc2rbYYFJS3irpbvt",
+      "created_at": "2026-12-23T19:03:48.863203+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Switzerland",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Citizen protest and public assembly (cacerolazo) outside parliament, with named political groups (socialists, ecologists) and measurable participation, raising awareness of budgetary priorities and public spending accountability.\", \"affected_sdgs\": [16, 17], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Rejection of the 2027 cantonal budget by Vaud deputies, leading to institutional paralysis and potential cuts to critical public services (healthcare, education, elderly care, and social programs), directly affecting vulnerable populations.\", \"affected_sdgs\": [1, 3, 4, 8, 10, 11], \"violated_rights\": [\"UDHR Article 22\", \"UDHR Article 25\", \"UDHR Article 26\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Cancellation of 60 planned positions for classroom assistants in early education (1-2P), undermining support for young children and potentially exacerbating educational inequalities.\", \"affected_sdgs\": [4, 10], \"violated_rights\": [\"CRC Article 28\", \"UDHR Article 26\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Partisan gridlock and mutual blame-shifting among political parties, eroding public trust in democratic institutions and delaying necessary fiscal adaptations to demographic challenges (aging population, growth).\", \"affected_sdgs\": [16, 17], \"violated_rights\": [], \"magnitude\": 6, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 11091,
       "event_title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
@@ -255864,8 +255910,8 @@
       },
       {
         "country": "Switzerland",
-        "count": 12,
-        "total_amount": 2062100
+        "count": 13,
+        "total_amount": 2109900
       },
       {
         "country": "Australia",
@@ -255918,8 +255964,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.036,
-        "events": 112
+        "burn_ratio": 0.035,
+        "events": 113
       },
       {
         "region": "Asia",
@@ -255945,8 +255991,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.964,
-        "events": 112
+        "mint_ratio": 0.965,
+        "events": 113
       },
       {
         "region": "Latin America",
@@ -255987,7 +256033,7 @@
       },
       {
         "date": "2026-12-23",
-        "net_minted": 27567450,
+        "net_minted": 27975250,
         "net_burned": 680000
       }
     ],
@@ -256005,7 +256051,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 405,
+        "negative": 398,
         "event_ids_positive": [
           11067,
           11061,
@@ -256030,6 +256076,8 @@
           10723
         ],
         "event_ids_negative": [
+          11093,
+          11092,
           11091,
           11090,
           11089,
@@ -256425,21 +256473,12 @@
           10674,
           10673,
           10672,
-          10671,
-          10670,
-          10669,
-          10668,
-          10667,
-          10666,
-          10665,
-          10664,
-          10663,
-          10662
+          10671
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 332,
+        "negative": 326,
         "event_ids_positive": [
           11067,
           11052,
@@ -256460,6 +256499,8 @@
           10733
         ],
         "event_ids_negative": [
+          11093,
+          11092,
           11091,
           11090,
           11089,
@@ -256783,20 +256824,12 @@
           10676,
           10674,
           10672,
-          10671,
-          10669,
-          10668,
-          10667,
-          10666,
-          10665,
-          10664,
-          10663,
-          10662
+          10671
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 57,
+        "negative": 49,
         "event_ids_positive": [],
         "event_ids_negative": [
           11073,
@@ -256847,20 +256880,12 @@
           10688,
           10683,
           10672,
-          10671,
-          10670,
-          10669,
-          10668,
-          10667,
-          10666,
-          10665,
-          10664,
-          10662
+          10671
         ]
       },
       "CRC": {
         "positive": 7,
-        "negative": 82,
+        "negative": 80,
         "event_ids_positive": [
           11052,
           11034,
@@ -256871,6 +256896,7 @@
           10738
         ],
         "event_ids_negative": [
+          11092,
           11090,
           11079,
           11074,
@@ -256949,10 +256975,7 @@
           10680,
           10678,
           10676,
-          10671,
-          10669,
-          10667,
-          10665
+          10671
         ]
       },
       "UNDRIP": {
@@ -257080,7 +257103,7 @@
       },
       "PB": {
         "positive": 10,
-        "negative": 129,
+        "negative": 128,
         "event_ids_positive": [
           11067,
           11061,
@@ -257221,8 +257244,7 @@
           10675,
           10674,
           10673,
-          10671,
-          10670
+          10671
         ]
       }
     },
@@ -257230,20 +257252,20 @@
       "niche_pct": 56.4,
       "mainstream_pct": 43.6,
       "total_sources_used": 94,
-      "articles_processed": 430
+      "articles_processed": 423
     },
     "cache_hit_rate_7d": {
       "hits": 4,
-      "total_events": 430,
+      "total_events": 423,
       "pct": 0.9
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "EU",
-        "count": 27,
+        "count": 19,
         "burn_count": 2,
-        "mint_count": 25,
+        "mint_count": 17,
         "event_ids": [
           11069,
           10902,
@@ -257263,15 +257285,7 @@
           10709,
           10691,
           10690,
-          10684,
-          10670,
-          10669,
-          10668,
-          10667,
-          10666,
-          10665,
-          10664,
-          10662
+          10684
         ]
       },
       {
@@ -257361,9 +257375,9 @@
     "top_sectors_7d": [
       {
         "name": "Energy",
-        "count": 37,
+        "count": 36,
         "burn_count": 1,
-        "mint_count": 36,
+        "mint_count": 35,
         "event_ids": [
           11076,
           11074,
@@ -257400,8 +257414,7 @@
           10707,
           10693,
           10677,
-          10671,
-          10670
+          10671
         ]
       },
       {
@@ -257660,14 +257673,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 409,
+      "total_mint": 402,
       "direct_action": {
-        "count": 376,
-        "pct": 91.9
+        "count": 369,
+        "pct": 91.8
       },
       "editorial_alarm": {
         "count": 29,
-        "pct": 7.1
+        "pct": 7.2
       },
       "untyped": {
         "count": 4,
@@ -257675,9 +257688,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8747,
+      "total_mint": 8749,
       "direct_action": {
-        "count": 8012,
+        "count": 8014,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -257691,8 +257704,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 113,
-      "institutional": 317,
-      "citizen_ratio": 0.263,
+      "institutional": 310,
+      "citizen_ratio": 0.267,
       "daily": [
         {
           "date": "2026-12-17",
@@ -257726,11 +257739,12 @@
         },
         {
           "date": "2026-12-23",
-          "citizen": 13,
-          "institutional": 33
+          "citizen": 14,
+          "institutional": 34
         }
       ],
       "event_ids_citizen": [
+        11092,
         11089,
         11084,
         11083,
@@ -257842,10 +257856,10 @@
         10679,
         10677,
         10672,
-        10671,
-        10664
+        10671
       ],
       "event_ids_institutional": [
+        11093,
         11091,
         11090,
         11088,
@@ -258154,15 +258168,7 @@
         10676,
         10675,
         10674,
-        10673,
-        10670,
-        10669,
-        10668,
-        10667,
-        10666,
-        10665,
-        10663,
-        10662
+        10673
       ]
     }
   }
