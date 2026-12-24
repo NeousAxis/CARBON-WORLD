@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-23T23:04:20.249578+00:00",
-  "total_events": 11102,
+  "generated_at": "2026-12-24T00:04:01.219614+00:00",
+  "total_events": 11103,
   "total_burned": 8233865995,
-  "total_minted": 12951000620,
+  "total_minted": 12952075620,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11103,
+      "event_title": "Kyiv and Moscow warn each other against breaking ceasefire",
+      "event_url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+      "event_source": "Tagesschau (Germany, DE)",
+      "decision": "MINT",
+      "amount_crbn": 1075000,
+      "final_score": -0.77,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Short-term ceasefire reduces immediate harm but lacks durability, enabling continued instability and civilian risk. | The ceasefire represents a critical but fragile step toward reducing immediate harm (SDGs 3, 11, 16; UDHR Articles 3, 25). However, its short duration, lack of enforcement, and underlying distrust undermine its potential for lasting peace, leaving civilians at c",
+      "tx_hash": "4J4nAF1GPBWwhujZnz5FmwgJ3sXSN294Tnc51VXhcakA7ce5Rcu59JQdxZUTTWaav8yXgVww8MsWLipzDmAEgREf",
+      "created_at": "2026-12-24T00:03:55.821074+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Implementation of a two-day ceasefire agreement between Russia and Ukraine, temporarily halting hostilities and reducing immediate harm to civilians and infrastructure.\", \"affected_sdgs\": [3, 11, 16], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Ceasefire is short-term (two days) and lacks binding enforcement mechanisms, risking resumption of violence and undermining long-term peace efforts.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Mutual warnings between parties suggest low trust and potential for rapid escalation, enabling continued instability and civilian vulnerability.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 28\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 424000
+    },
     {
       "id": 11102,
       "event_title": "China and the United States extend their trade truce until July 2027 despite persistent tensions",
@@ -256102,13 +256125,13 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 97,
-        "total_amount": 50744700
+        "count": 96,
+        "total_amount": 49996700
       },
       {
         "country": "France",
-        "count": 33,
-        "total_amount": 9899130
+        "count": 30,
+        "total_amount": 9470180
       },
       {
         "country": "Brazil",
@@ -256162,7 +256185,7 @@
       {
         "region": "North America",
         "burn_ratio": 0.065,
-        "events": 108
+        "events": 107
       },
       {
         "region": "Latin America",
@@ -256171,8 +256194,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.036,
-        "events": 111
+        "burn_ratio": 0.037,
+        "events": 107
       },
       {
         "region": "Asia",
@@ -256198,8 +256221,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.964,
-        "events": 111
+        "mint_ratio": 0.963,
+        "events": 107
       },
       {
         "region": "Latin America",
@@ -256208,11 +256231,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-12-17",
-        "net_minted": 56452300,
-        "net_burned": 8100000
-      },
       {
         "date": "2026-12-18",
         "net_minted": 33385560,
@@ -256242,6 +256260,11 @@
         "date": "2026-12-23",
         "net_minted": 30634290,
         "net_burned": 830000
+      },
+      {
+        "date": "2026-12-24",
+        "net_minted": 1075000,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -256258,7 +256281,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 22,
-        "negative": 393,
+        "negative": 387,
         "event_ids_positive": [
           11099,
           11067,
@@ -256284,6 +256307,7 @@
           10723
         ],
         "event_ids_negative": [
+          11103,
           11102,
           11101,
           11100,
@@ -256669,19 +256693,12 @@
           10695,
           10694,
           10693,
-          10692,
-          10691,
-          10690,
-          10689,
-          10688,
-          10687,
-          10686,
-          10685
+          10692
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 323,
+        "negative": 317,
         "event_ids_positive": [
           11067,
           11052,
@@ -256702,6 +256719,7 @@
           10733
         ],
         "event_ids_negative": [
+          11103,
           11101,
           11100,
           11098,
@@ -257017,19 +257035,12 @@
           10695,
           10694,
           10693,
-          10692,
-          10691,
-          10690,
-          10689,
-          10688,
-          10687,
-          10686,
-          10685
+          10692
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 47,
+        "negative": 44,
         "event_ids_positive": [],
         "event_ids_negative": [
           11100,
@@ -257075,15 +257086,12 @@
           10745,
           10735,
           10724,
-          10704,
-          10691,
-          10690,
-          10688
+          10704
         ]
       },
       "CRC": {
         "positive": 8,
-        "negative": 79,
+        "negative": 78,
         "event_ids_positive": [
           11099,
           11052,
@@ -257095,6 +257103,7 @@
           10738
         ],
         "event_ids_negative": [
+          11103,
           11100,
           11096,
           11095,
@@ -257171,14 +257180,12 @@
           10711,
           10708,
           10707,
-          10694,
-          10689,
-          10685
+          10694
         ]
       },
       "UNDRIP": {
         "positive": 3,
-        "negative": 57,
+        "negative": 56,
         "event_ids_positive": [
           11099,
           10893,
@@ -257240,8 +257247,7 @@
           10727,
           10711,
           10707,
-          10700,
-          10685
+          10700
         ]
       },
       "Animal": {
@@ -257302,7 +257308,7 @@
       },
       "PB": {
         "positive": 11,
-        "negative": 124,
+        "negative": 122,
         "event_ids_positive": [
           11099,
           11067,
@@ -257438,30 +257444,28 @@
           10700,
           10697,
           10696,
-          10693,
-          10691,
-          10690
+          10693
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 61.1,
-      "mainstream_pct": 38.9,
+      "niche_pct": 62.1,
+      "mainstream_pct": 37.9,
       "total_sources_used": 95,
-      "articles_processed": 418
+      "articles_processed": 412
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 418,
+      "total_events": 412,
       "pct": 0.7
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "EU",
-        "count": 18,
+        "count": 16,
         "burn_count": 2,
-        "mint_count": 16,
+        "mint_count": 14,
         "event_ids": [
           11069,
           10902,
@@ -257478,24 +257482,7 @@
           10738,
           10733,
           10710,
-          10709,
-          10691,
-          10690
-        ]
-      },
-      {
-        "name": "WHO",
-        "count": 7,
-        "burn_count": 0,
-        "mint_count": 7,
-        "event_ids": [
-          11097,
-          11029,
-          10954,
-          10921,
-          10863,
-          10793,
-          10688
+          10709
         ]
       },
       {
@@ -257511,6 +257498,20 @@
           10826,
           10705,
           10698
+        ]
+      },
+      {
+        "name": "WHO",
+        "count": 6,
+        "burn_count": 0,
+        "mint_count": 6,
+        "event_ids": [
+          11097,
+          11029,
+          10954,
+          10921,
+          10863,
+          10793
         ]
       },
       {
@@ -257656,9 +257657,9 @@
       },
       {
         "name": "Finance",
-        "count": 31,
+        "count": 30,
         "burn_count": 1,
-        "mint_count": 30,
+        "mint_count": 29,
         "event_ids": [
           11090,
           11088,
@@ -257689,15 +257690,14 @@
           10786,
           10766,
           10743,
-          10720,
-          10686
+          10720
         ]
       },
       {
         "name": "Construction",
-        "count": 28,
+        "count": 27,
         "burn_count": 2,
-        "mint_count": 26,
+        "mint_count": 25,
         "event_ids": [
           11101,
           11076,
@@ -257725,8 +257725,7 @@
           10771,
           10737,
           10734,
-          10709,
-          10688
+          10709
         ]
       },
       {
@@ -257860,14 +257859,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 396,
+      "total_mint": 390,
       "direct_action": {
-        "count": 363,
-        "pct": 91.7
+        "count": 357,
+        "pct": 91.5
       },
       "editorial_alarm": {
         "count": 30,
-        "pct": 7.6
+        "pct": 7.7
       },
       "untyped": {
         "count": 3,
@@ -257875,9 +257874,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8757,
+      "total_mint": 8758,
       "direct_action": {
-        "count": 8020,
+        "count": 8021,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -257891,14 +257890,9 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 111,
-      "institutional": 307,
-      "citizen_ratio": 0.266,
+      "institutional": 301,
+      "citizen_ratio": 0.269,
       "daily": [
-        {
-          "date": "2026-12-17",
-          "citizen": 17,
-          "institutional": 60
-        },
         {
           "date": "2026-12-18",
           "citizen": 23,
@@ -257928,6 +257922,11 @@
           "date": "2026-12-23",
           "citizen": 18,
           "institutional": 39
+        },
+        {
+          "date": "2026-12-24",
+          "citizen": 0,
+          "institutional": 1
         }
       ],
       "event_ids_citizen": [
@@ -258044,6 +258043,7 @@
         10692
       ],
       "event_ids_institutional": [
+        11103,
         11102,
         11101,
         11100,
@@ -258343,14 +258343,7 @@
         10696,
         10695,
         10694,
-        10693,
-        10691,
-        10690,
-        10689,
-        10688,
-        10687,
-        10686,
-        10685
+        10693
       ]
     }
   }
