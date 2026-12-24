@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-24T18:04:19.883287+00:00",
-  "total_events": 11135,
+  "generated_at": "2026-12-24T19:03:58.188283+00:00",
+  "total_events": 11137,
   "total_burned": 8234730995,
-  "total_minted": 12963006620,
+  "total_minted": 12964760620,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11137,
+      "event_title": "Nigeria closes its border with Niger in the face of an influx of Mahamid refugees",
+      "event_url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+      "event_source": "France 24 FR",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -4.28,
+      "confidence": 7,
+      "justification": "Border closure violates asylum rights and fuels discrimination, outweighing short-term security benefits. | The Nigerian government's decision prioritizes short-term security over humanitarian obligations, violating core rights to asylum and non-discrimination. While national security concerns are valid, the blanket closure risks collective punishment and exacerbates suffering for a vulnerable ethnic group, outweighing any perceived benefits. The action undermines multiple SDGs and human rights ",
+      "tx_hash": "5wLhoDSD1A5cz2hjjNrGYPZyDYgmgHbS9aZ2CBALByzj6hQmPMfSD1NtBRXnDfou2Ld8Nkj9KTfxRLMRDGX2RRiC",
+      "created_at": "2026-12-24T19:03:53.084755+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Nigeria",
+      "region": "Africa",
+      "administration": "Nigeria-APC",
+      "positive_aspects_json": "[{\"description\": \"Border closure may temporarily reduce immediate security risks posed by armed groups, aligning with state sovereignty and national security interests.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Partial border closure denies refuge to Mahamid community, violating the right to seek asylum (UDHR Article 14) and exacerbating humanitarian suffering (SDG 1, 2, 3, 10).\", \"affected_sdgs\": [1, 2, 3, 10, 16], \"violated_rights\": [\"UDHR Article 14\", \"CRC Article 22\", \"UDHR Article 3\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}, {\"description\": \"Action may fuel ethnic discrimination and collective punishment, violating UDHR Article 2 (non-discrimination) and UNDRIP principles.\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 2\", \"UNDRIP\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"UNDRIP\"]}, {\"description\": \"Closure disrupts cross-border trade and livelihoods, undermining SDG 8 (decent work) and SDG 1 (no poverty) for border communities.\", \"affected_sdgs\": [1, 8], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
+    {
+      "id": 11136,
+      "event_title": "European powers call to extend Ukraine Christmas truce",
+      "event_url": "https://www.thelocal.it/20261224/european-powers-call-to-extend-ukraine-christmas-truce",
+      "event_source": "The Local Italy (EN)",
+      "decision": "MINT",
+      "amount_crbn": 1150000,
+      "final_score": 2.2,
+      "confidence": 7,
+      "justification": "Semantic cache reuse (cosine=1.000) from event #11133",
+      "tx_hash": null,
+      "created_at": "2026-12-24T19:02:00.024994+00:00",
+      "embedding": null,
+      "reused_from_event_id": 11133,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": null,
+      "amount_index": 41500
+    },
     {
       "id": 11135,
       "event_title": "Trump Executive Order Offsets SNAP Cuts Delay in Farm Bill, Critics Say",
@@ -256861,13 +256907,13 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 87,
-        "total_amount": 43799600
+        "count": 86,
+        "total_amount": 43372100
       },
       {
         "country": "France",
-        "count": 27,
-        "total_amount": 7903980
+        "count": 26,
+        "total_amount": 7299980
       },
       {
         "country": "Brazil",
@@ -256915,18 +256961,18 @@
     "top_regions_sustainable": [
       {
         "region": "Africa",
-        "burn_ratio": 0.143,
-        "events": 14
+        "burn_ratio": 0.133,
+        "events": 15
       },
       {
         "region": "North America",
-        "burn_ratio": 0.071,
-        "events": 98
+        "burn_ratio": 0.072,
+        "events": 97
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.058,
-        "events": 103
+        "burn_ratio": 0.059,
+        "events": 102
       },
       {
         "region": "Latin America",
@@ -256962,8 +257008,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.942,
-        "events": 103
+        "mint_ratio": 0.941,
+        "events": 102
       }
     ],
     "supply_trend_7d": [
@@ -256999,7 +257045,7 @@
       },
       {
         "date": "2026-12-24",
-        "net_minted": 12006000,
+        "net_minted": 12610000,
         "net_burned": 865000
       }
     ],
@@ -257017,7 +257063,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 22,
-        "negative": 362,
+        "negative": 359,
         "event_ids_positive": [
           11125,
           11122,
@@ -257043,6 +257089,7 @@
           10767
         ],
         "event_ids_negative": [
+          11137,
           11135,
           11134,
           11133,
@@ -257400,16 +257447,12 @@
           10757,
           10756,
           10755,
-          10754,
-          10753,
-          10752,
-          10751,
-          10750
+          10754
         ]
       },
       "UDHR": {
         "positive": 17,
-        "negative": 294,
+        "negative": 292,
         "event_ids_positive": [
           11122,
           11111,
@@ -257430,6 +257473,7 @@
           10767
         ],
         "event_ids_negative": [
+          11137,
           11135,
           11134,
           11133,
@@ -257720,15 +257764,12 @@
           10757,
           10756,
           10755,
-          10754,
-          10752,
-          10751,
-          10750
+          10754
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 40,
+        "negative": 39,
         "event_ids_positive": [],
         "event_ids_negative": [
           11126,
@@ -257769,8 +257810,7 @@
           10773,
           10770,
           10763,
-          10755,
-          10751
+          10755
         ]
       },
       "CRC": {
@@ -257786,6 +257826,7 @@
           10767
         ],
         "event_ids_negative": [
+          11137,
           11131,
           11130,
           11116,
@@ -257854,13 +257895,12 @@
           10765,
           10758,
           10757,
-          10754,
-          10752
+          10754
         ]
       },
       "UNDRIP": {
         "positive": 5,
-        "negative": 50,
+        "negative": 51,
         "event_ids_positive": [
           11111,
           11106,
@@ -257869,6 +257909,7 @@
           10848
         ],
         "event_ids_negative": [
+          11137,
           11121,
           11100,
           11095,
@@ -257976,7 +258017,7 @@
       },
       "PB": {
         "positive": 12,
-        "negative": 114,
+        "negative": 112,
         "event_ids_positive": [
           11125,
           11111,
@@ -258103,9 +258144,7 @@
           10760,
           10759,
           10758,
-          10757,
-          10753,
-          10752
+          10757
         ]
       }
     },
@@ -258113,20 +258152,20 @@
       "niche_pct": 60.0,
       "mainstream_pct": 40.0,
       "total_sources_used": 95,
-      "articles_processed": 386
+      "articles_processed": 383
     },
     "cache_hit_rate_7d": {
       "hits": 2,
-      "total_events": 386,
+      "total_events": 383,
       "pct": 0.5
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "EU",
-        "count": 11,
+        "count": 10,
         "burn_count": 0,
-        "mint_count": 11,
+        "mint_count": 10,
         "event_ids": [
           11124,
           11069,
@@ -258137,8 +258176,7 @@
           10815,
           10813,
           10808,
-          10797,
-          10750
+          10797
         ]
       },
       {
@@ -258265,9 +258303,9 @@
       },
       {
         "name": "Energy",
-        "count": 32,
+        "count": 30,
         "burn_count": 1,
-        "mint_count": 31,
+        "mint_count": 29,
         "event_ids": [
           11127,
           11121,
@@ -258298,9 +258336,7 @@
           10774,
           10771,
           10760,
-          10759,
-          10752,
-          10751
+          10759
         ]
       },
       {
@@ -258432,27 +258468,6 @@
         ]
       },
       {
-        "name": "Water",
-        "count": 13,
-        "burn_count": 2,
-        "mint_count": 11,
-        "event_ids": [
-          11111,
-          11108,
-          11061,
-          11060,
-          11056,
-          11029,
-          11008,
-          11006,
-          10885,
-          10812,
-          10759,
-          10758,
-          10752
-        ]
-      },
-      {
         "name": "Agriculture",
         "count": 12,
         "burn_count": 0,
@@ -258470,6 +258485,26 @@
           10906,
           10819,
           10763
+        ]
+      },
+      {
+        "name": "Water",
+        "count": 12,
+        "burn_count": 2,
+        "mint_count": 10,
+        "event_ids": [
+          11111,
+          11108,
+          11061,
+          11060,
+          11056,
+          11029,
+          11008,
+          11006,
+          10885,
+          10812,
+          10759,
+          10758
         ]
       }
     ],
@@ -258504,24 +258539,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 364,
+      "total_mint": 361,
       "direct_action": {
-        "count": 332,
-        "pct": 91.2
+        "count": 329,
+        "pct": 91.1
       },
       "editorial_alarm": {
         "count": 30,
-        "pct": 8.2
+        "pct": 8.3
       },
       "untyped": {
         "count": 2,
-        "pct": 0.5
+        "pct": 0.6
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8786,
+      "total_mint": 8787,
       "direct_action": {
-        "count": 8046,
+        "count": 8047,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -258534,8 +258569,8 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 110,
-      "institutional": 276,
+      "citizen": 109,
+      "institutional": 274,
       "citizen_ratio": 0.285,
       "daily": [
         {
@@ -258571,7 +258606,7 @@
         {
           "date": "2026-12-24",
           "citizen": 9,
-          "institutional": 24
+          "institutional": 25
         }
       ],
       "event_ids_citizen": [
@@ -258683,10 +258718,10 @@
         10761,
         10760,
         10758,
-        10757,
-        10750
+        10757
       ],
       "event_ids_institutional": [
+        11137,
         11135,
         11133,
         11132,
@@ -258959,10 +258994,7 @@
         10759,
         10756,
         10755,
-        10754,
-        10753,
-        10752,
-        10751
+        10754
       ]
     }
   }
