@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-24T06:03:26.867478+00:00",
-  "total_events": 11111,
+  "generated_at": "2026-12-24T07:04:07.530233+00:00",
+  "total_events": 11112,
   "total_burned": 8234565995,
-  "total_minted": 12953496420,
+  "total_minted": 12953796420,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11112,
+      "event_title": "United Kingdom bans drone overflight of more than 150 new military sites after a series of incidents",
+      "event_url": "https://www.letemps.ch/monde/europe/le-royaume-uni-interdit-le-survol-de-plus-de-150-nouveaux-sites-militaires-par-des-drones-apres-une-serie-d-incidents",
+      "event_source": "Le Temps (CH)",
+      "decision": "MINT",
+      "amount_crbn": 300000,
+      "final_score": -2.15,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Action protects critical infrastructure and deters hostile drones, outweighing procedural concerns. | The UK's decision to ban drone overflights of military sites addresses legitimate security concerns (SDG 16, UDHR) but risks overreach by granting unilateral authority to destroy drones without judicial oversight. While the measure enhances protection of critical infrastruct",
+      "tx_hash": "4sUrszKzgiNJ7k514em6RhvzNkp46Un9RnW6LmYehC9GGzAxuoVT4HAqNXdBU6ZHJEA61UkvfBGjw8eyGiZVaYzP",
+      "created_at": "2026-12-24T07:04:02.125256+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United Kingdom",
+      "region": "Europe",
+      "administration": "UK-Labour",
+      "positive_aspects_json": "[{\"description\": \"Expansion of protected military sites (199 total) to prevent unauthorized drone overflights, reducing risks of espionage, sabotage, or attacks on critical defense infrastructure.\", \"affected_sdgs\": [16, 9], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Empowerment of security agents to act immediately against unauthorized drones, potentially reducing response time and enhancing protection of military assets and personnel.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Investment of €560 million over four years to secure defense installations, signaling long-term commitment to infrastructure protection and national security.\", \"affected_sdgs\": [9, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Potential overreach in authority granted to security agents to destroy drones without police intervention, risking misuse or disproportionate responses to non-threatening drones (e.g., civilian or journalistic use).\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 12\", \"UDHR Article 19\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Expansion of restricted airspace may limit civilian access to public airspace, impacting industries like journalism, environmental monitoring, or commercial drone operations without clear safeguards.\", \"affected_sdgs\": [9, 11, 16], \"violated_rights\": [\"UDHR Article 19\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Militarization of airspace could set a precedent for further restrictions, normalizing surveillance and control measures that may erode civil liberties over time.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 12\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11111,
       "event_title": "Court suspends installation license for Araguaia-Tocantins waterway in Pará",
@@ -256309,8 +256332,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 91,
-        "total_amount": 47647700
+        "count": 88,
+        "total_amount": 45547700
       },
       {
         "country": "France",
@@ -256373,25 +256396,25 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.069,
-        "events": 102
+        "burn_ratio": 0.071,
+        "events": 99
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.039,
-        "events": 103
+        "burn_ratio": 0.038,
+        "events": 104
       },
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 40
+        "events": 39
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 40
+        "events": 39
       },
       {
         "region": "Oceania",
@@ -256405,13 +256428,13 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.961,
-        "events": 103
+        "mint_ratio": 0.962,
+        "events": 104
       },
       {
         "region": "North America",
-        "mint_ratio": 0.931,
-        "events": 102
+        "mint_ratio": 0.929,
+        "events": 99
       }
     ],
     "supply_trend_7d": [
@@ -256447,7 +256470,7 @@
       },
       {
         "date": "2026-12-24",
-        "net_minted": 2495800,
+        "net_minted": 2795800,
         "net_burned": 700000
       }
     ],
@@ -256465,7 +256488,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 24,
-        "negative": 373,
+        "negative": 368,
         "event_ids_positive": [
           11111,
           11106,
@@ -256493,6 +256516,7 @@
           10723
         ],
         "event_ids_negative": [
+          11112,
           11110,
           11109,
           11108,
@@ -256859,18 +256883,12 @@
           10721,
           10720,
           10719,
-          10718,
-          10717,
-          10716,
-          10715,
-          10714,
-          10713,
-          10712
+          10718
         ]
       },
       "UDHR": {
         "positive": 19,
-        "negative": 304,
+        "negative": 300,
         "event_ids_positive": [
           11111,
           11106,
@@ -256893,6 +256911,7 @@
           10733
         ],
         "event_ids_negative": [
+          11112,
           11110,
           11108,
           11105,
@@ -257191,12 +257210,7 @@
           10721,
           10720,
           10719,
-          10718,
-          10716,
-          10715,
-          10714,
-          10713,
-          10712
+          10718
         ]
       },
       "ILO": {
@@ -257253,7 +257267,7 @@
       },
       "CRC": {
         "positive": 8,
-        "negative": 74,
+        "negative": 72,
         "event_ids_positive": [
           11099,
           11052,
@@ -257336,9 +257350,7 @@
           10742,
           10741,
           10739,
-          10729,
-          10715,
-          10713
+          10729
         ]
       },
       "UNDRIP": {
@@ -257409,7 +257421,7 @@
       },
       "Animal": {
         "positive": 8,
-        "negative": 42,
+        "negative": 41,
         "event_ids_positive": [
           11111,
           11106,
@@ -257461,13 +257473,12 @@
           10740,
           10732,
           10727,
-          10722,
-          10717
+          10722
         ]
       },
       "PB": {
         "positive": 13,
-        "negative": 118,
+        "negative": 117,
         "event_ids_positive": [
           11111,
           11106,
@@ -257600,20 +257611,19 @@
           10732,
           10727,
           10725,
-          10722,
-          10717
+          10722
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 60.6,
-      "mainstream_pct": 39.4,
+      "niche_pct": 61.7,
+      "mainstream_pct": 38.3,
       "total_sources_used": 94,
-      "articles_processed": 400
+      "articles_processed": 395
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 400,
+      "total_events": 395,
       "pct": 0.8
     },
     "active_partners_7d": [],
@@ -257723,6 +257733,47 @@
     ],
     "top_sectors_7d": [
       {
+        "name": "Defense",
+        "count": 33,
+        "burn_count": 0,
+        "mint_count": 33,
+        "event_ids": [
+          11112,
+          11080,
+          11058,
+          11055,
+          11049,
+          11027,
+          11020,
+          11005,
+          11004,
+          10992,
+          10982,
+          10978,
+          10965,
+          10960,
+          10958,
+          10950,
+          10941,
+          10940,
+          10901,
+          10889,
+          10880,
+          10866,
+          10850,
+          10849,
+          10846,
+          10832,
+          10805,
+          10802,
+          10796,
+          10788,
+          10765,
+          10762,
+          10748
+        ]
+      },
+      {
         "name": "Energy",
         "count": 32,
         "burn_count": 1,
@@ -257760,46 +257811,6 @@
           10751,
           10743,
           10734
-        ]
-      },
-      {
-        "name": "Defense",
-        "count": 32,
-        "burn_count": 0,
-        "mint_count": 32,
-        "event_ids": [
-          11080,
-          11058,
-          11055,
-          11049,
-          11027,
-          11020,
-          11005,
-          11004,
-          10992,
-          10982,
-          10978,
-          10965,
-          10960,
-          10958,
-          10950,
-          10941,
-          10940,
-          10901,
-          10889,
-          10880,
-          10866,
-          10850,
-          10849,
-          10846,
-          10832,
-          10805,
-          10802,
-          10796,
-          10788,
-          10765,
-          10762,
-          10748
         ]
       },
       {
@@ -257842,10 +257853,11 @@
       },
       {
         "name": "Construction",
-        "count": 28,
+        "count": 29,
         "burn_count": 3,
-        "mint_count": 25,
+        "mint_count": 26,
         "event_ids": [
+          11112,
           11111,
           11110,
           11101,
@@ -258007,14 +258019,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 376,
+      "total_mint": 371,
       "direct_action": {
-        "count": 343,
-        "pct": 91.2
+        "count": 339,
+        "pct": 91.4
       },
       "editorial_alarm": {
-        "count": 30,
-        "pct": 8.0
+        "count": 29,
+        "pct": 7.8
       },
       "untyped": {
         "count": 3,
@@ -258022,9 +258034,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8764,
+      "total_mint": 8765,
       "direct_action": {
-        "count": 8026,
+        "count": 8027,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -258037,8 +258049,8 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 111,
-      "institutional": 289,
+      "citizen": 110,
+      "institutional": 285,
       "citizen_ratio": 0.278,
       "daily": [
         {
@@ -258074,7 +258086,7 @@
         {
           "date": "2026-12-24",
           "citizen": 3,
-          "institutional": 6
+          "institutional": 7
         }
       ],
       "event_ids_citizen": [
@@ -258187,10 +258199,10 @@
         10740,
         10735,
         10734,
-        10727,
-        10717
+        10727
       ],
       "event_ids_institutional": [
+        11112,
         11110,
         11109,
         11107,
@@ -258474,12 +258486,7 @@
         10721,
         10720,
         10719,
-        10718,
-        10716,
-        10715,
-        10714,
-        10713,
-        10712
+        10718
       ]
     }
   }
