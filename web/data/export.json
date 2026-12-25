@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-25T10:04:01.142692+00:00",
-  "total_events": 11158,
+  "generated_at": "2026-12-25T11:03:26.941965+00:00",
+  "total_events": 11159,
   "total_burned": 8235243995,
-  "total_minted": 12975570220,
+  "total_minted": 12979810220,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11159,
+      "event_title": "European food producers outraged at US law allowing American 'Camembert'",
+      "event_url": "https://www.thelocal.de/20261225/european-food-producers-outraged-at-us-law-allowing-american-camembert",
+      "event_source": "The Local Germany (EN)",
+      "decision": "MINT",
+      "amount_crbn": 4240000,
+      "final_score": -2.42,
+      "confidence": 6,
+      "justification": "US law enabling use of protected European food names undermines intellectual property, cultural rights, and trade fairness. | The US law enabling American producers to use protected European food names prioritizes short-term economic gains for domestic farmers over the intellectual and cultural rights of European producers. While it may boost US agricultural trade, the decision undermines long-standing protections for geographical indications, which are critical to sustainable rural economies an",
+      "tx_hash": "5qXXu2fmn5uvGUkEd17nkYXQZ7V5jUiq87xFdNnopyqoVrt8xRLLQQZdmfyebVpyUHeuAVd91nL9x2nEyz9DdHEw",
+      "created_at": "2026-12-25T11:03:21.789542+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"US law may reduce trade barriers for American agricultural producers, potentially increasing market access and economic opportunities for domestic farmers.\", \"affected_sdgs\": [8, 9, 17], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Undermines geographical indications (GIs) protected under EU law, weakening intellectual property rights for European producers and potentially enabling consumer deception.\", \"affected_sdgs\": [2, 8, 9, 10, 12], \"violated_rights\": [\"UDHR Article 27 (Intellectual Property)\", \"UNDRIP (cultural heritage)\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\", \"UNDRIP\"]}, {\"description\": \"Risks diluting the cultural and traditional significance of protected European food names, harming heritage-based livelihoods and regional identities.\", \"affected_sdgs\": [11, 12, 15], \"violated_rights\": [\"UNDRIP (cultural rights)\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UNDRIP\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 424000
+    },
     {
       "id": 11158,
       "event_title": "Suspected cyberattack on traffic fine processing system, access to website suspended",
@@ -257390,13 +257413,13 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 81,
-        "total_amount": 42038540
+        "count": 82,
+        "total_amount": 46278540
       },
       {
         "country": "France",
-        "count": 25,
-        "total_amount": 6934880
+        "count": 24,
+        "total_amount": 6760380
       },
       {
         "country": "Brazil",
@@ -257449,8 +257472,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.076,
-        "events": 92
+        "burn_ratio": 0.075,
+        "events": 93
       },
       {
         "region": "Latin America",
@@ -257459,8 +257482,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.06,
-        "events": 100
+        "burn_ratio": 0.061,
+        "events": 99
       },
       {
         "region": "Asia",
@@ -257486,8 +257509,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.94,
-        "events": 100
+        "mint_ratio": 0.939,
+        "events": 99
       },
       {
         "region": "Latin America",
@@ -257528,7 +257551,7 @@
       },
       {
         "date": "2026-12-25",
-        "net_minted": 5321500,
+        "net_minted": 9561500,
         "net_burned": 513000
       }
     ],
@@ -257546,7 +257569,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 343,
+        "negative": 342,
         "event_ids_positive": [
           11156,
           11148,
@@ -257571,6 +257594,7 @@
           10800
         ],
         "event_ids_negative": [
+          11159,
           11158,
           11157,
           11155,
@@ -257911,14 +257935,12 @@
           10797,
           10796,
           10795,
-          10794,
-          10793,
-          10792
+          10794
         ]
       },
       "UDHR": {
         "positive": 15,
-        "negative": 281,
+        "negative": 280,
         "event_ids_positive": [
           11148,
           11122,
@@ -257937,6 +257959,7 @@
           10800
         ],
         "event_ids_negative": [
+          11159,
           11158,
           11157,
           11155,
@@ -258215,9 +258238,7 @@
           10797,
           10796,
           10795,
-          10794,
-          10793,
-          10792
+          10794
         ]
       },
       "ILO": {
@@ -258342,7 +258363,7 @@
       },
       "UNDRIP": {
         "positive": 5,
-        "negative": 46,
+        "negative": 47,
         "event_ids_positive": [
           11111,
           11106,
@@ -258351,6 +258372,7 @@
           10848
         ],
         "event_ids_negative": [
+          11159,
           11157,
           11154,
           11137,
@@ -258580,14 +258602,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 63.5,
-      "mainstream_pct": 36.5,
-      "total_sources_used": 96,
-      "articles_processed": 367
+      "niche_pct": 63.2,
+      "mainstream_pct": 36.8,
+      "total_sources_used": 95,
+      "articles_processed": 366
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 367,
+      "total_events": 366,
       "pct": 0.8
     },
     "active_partners_7d": [],
@@ -258612,17 +258634,16 @@
       },
       {
         "name": "WHO",
-        "count": 7,
+        "count": 6,
         "burn_count": 0,
-        "mint_count": 7,
+        "mint_count": 6,
         "event_ids": [
           11139,
           11097,
           11029,
           10954,
           10921,
-          10863,
-          10793
+          10863
         ]
       },
       {
@@ -258890,10 +258911,11 @@
       },
       {
         "name": "Agriculture",
-        "count": 12,
+        "count": 13,
         "burn_count": 0,
-        "mint_count": 12,
+        "mint_count": 13,
         "event_ids": [
+          11159,
           11154,
           11135,
           11077,
@@ -258959,9 +258981,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 346,
+      "total_mint": 345,
       "direct_action": {
-        "count": 317,
+        "count": 316,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -258974,9 +258996,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8807,
+      "total_mint": 8808,
       "direct_action": {
-        "count": 8065,
+        "count": 8066,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -258990,8 +259012,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 104,
-      "institutional": 263,
-      "citizen_ratio": 0.283,
+      "institutional": 262,
+      "citizen_ratio": 0.284,
       "daily": [
         {
           "date": "2026-12-19",
@@ -259026,7 +259048,7 @@
         {
           "date": "2026-12-25",
           "citizen": 3,
-          "institutional": 14
+          "institutional": 15
         }
       ],
       "event_ids_citizen": [
@@ -259136,6 +259158,7 @@
         10798
       ],
       "event_ids_institutional": [
+        11159,
         11158,
         11155,
         11153,
@@ -259396,9 +259419,7 @@
         10797,
         10796,
         10795,
-        10794,
-        10793,
-        10792
+        10794
       ]
     }
   }
