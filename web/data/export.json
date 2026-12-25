@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-25T07:04:11.163168+00:00",
-  "total_events": 11154,
+  "generated_at": "2026-12-25T08:03:17.812957+00:00",
+  "total_events": 11155,
   "total_burned": 8235030995,
-  "total_minted": 12974275220,
+  "total_minted": 12974879220,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11155,
+      "event_title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "event_url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -2.47,
+      "confidence": 8,
+      "justification": "Military spending increase undermines SDGs by diverting critical resources from social and environmental needs. | While the spending boost may reinforce short-term regional stability, the diversion of $10.25bn from social and environmental programs constitutes a significant ethical cost. The action prioritizes military security over human development and climate goals, with potential long-term consequences for sustainable peace and equity.",
+      "tx_hash": "59XMSbqsN6LRPZi3cwuf381KdgaeKieob2Tmr9iBvwqj75GkwHzHwGQChK5jyz2UdSQe1yTtEmjd9tYb62Vapr3G",
+      "created_at": "2026-12-25T08:03:12.840135+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Japan",
+      "region": "Asia",
+      "administration": "Japan-LDP",
+      "positive_aspects_json": "[{\"description\": \"Increased financial commitment to a long-standing security alliance may enhance regional stability and deter potential conflicts, indirectly supporting peace and economic stability.\", \"affected_sdgs\": [16], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Significant reallocation of public funds to military spending (51% increase) diverts resources from social, environmental, and development priorities, undermining SDGs 1, 3, 4, 6, 7, 13, and 15.\", \"affected_sdgs\": [1, 3, 4, 6, 7, 13, 15], \"violated_rights\": [], \"magnitude\": 7, \"frameworks\": [\"SDG\"]}, {\"description\": \"Perpetuates reliance on military alliances over diplomatic or cooperative security frameworks, potentially entrenching geopolitical tensions and reducing incentives for peaceful conflict resolution.\", \"affected_sdgs\": [16], \"violated_rights\": [], \"magnitude\": 6, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11154,
       "event_title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
@@ -257313,8 +257336,8 @@
       },
       {
         "country": "Japan",
-        "count": 12,
-        "total_amount": 5050860
+        "count": 13,
+        "total_amount": 5654860
       },
       {
         "country": "Indonesia",
@@ -257362,8 +257385,8 @@
       },
       {
         "region": "Latin America",
-        "burn_ratio": 0.069,
-        "events": 29
+        "burn_ratio": 0.071,
+        "events": 28
       },
       {
         "region": "Europe",
@@ -257371,21 +257394,21 @@
         "events": 98
       },
       {
-        "region": "Oceania",
+        "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 15
+        "events": 42
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 42
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 15
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 41
       },
       {
         "region": "MENA",
@@ -257399,8 +257422,8 @@
       },
       {
         "region": "Latin America",
-        "mint_ratio": 0.931,
-        "events": 29
+        "mint_ratio": 0.929,
+        "events": 28
       }
     ],
     "supply_trend_7d": [
@@ -257436,7 +257459,7 @@
       },
       {
         "date": "2026-12-25",
-        "net_minted": 4026500,
+        "net_minted": 4630500,
         "net_burned": 300000
       }
     ],
@@ -257454,7 +257477,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 21,
-        "negative": 346,
+        "negative": 345,
         "event_ids_positive": [
           11148,
           11125,
@@ -257479,6 +257502,7 @@
           10787
         ],
         "event_ids_negative": [
+          11155,
           11154,
           11153,
           11152,
@@ -257822,9 +257846,7 @@
           10791,
           10790,
           10789,
-          10788,
-          10786,
-          10785
+          10788
         ]
       },
       "UDHR": {
@@ -257849,6 +257871,7 @@
           10787
         ],
         "event_ids_negative": [
+          11155,
           11154,
           11153,
           11152,
@@ -258129,8 +258152,7 @@
           10792,
           10791,
           10790,
-          10788,
-          10785
+          10788
         ]
       },
       "ILO": {
@@ -258494,11 +258516,11 @@
       "niche_pct": 62.5,
       "mainstream_pct": 37.5,
       "total_sources_used": 96,
-      "articles_processed": 370
+      "articles_processed": 369
     },
     "cache_hit_rate_7d": {
       "hits": 3,
-      "total_events": 370,
+      "total_events": 369,
       "pct": 0.8
     },
     "active_partners_7d": [],
@@ -258605,10 +258627,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 32,
+        "count": 33,
         "burn_count": 0,
-        "mint_count": 32,
+        "mint_count": 33,
         "event_ids": [
+          11155,
           11147,
           11131,
           11112,
@@ -258645,9 +258668,9 @@
       },
       {
         "name": "Finance",
-        "count": 29,
+        "count": 28,
         "burn_count": 1,
-        "mint_count": 28,
+        "mint_count": 27,
         "event_ids": [
           11114,
           11113,
@@ -258676,8 +258699,7 @@
           10836,
           10823,
           10808,
-          10798,
-          10786
+          10798
         ]
       },
       {
@@ -258869,14 +258891,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 349,
+      "total_mint": 348,
       "direct_action": {
-        "count": 320,
+        "count": 319,
         "pct": 91.7
       },
       "editorial_alarm": {
         "count": 26,
-        "pct": 7.4
+        "pct": 7.5
       },
       "untyped": {
         "count": 3,
@@ -258884,9 +258906,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8804,
+      "total_mint": 8805,
       "direct_action": {
-        "count": 8062,
+        "count": 8063,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -258900,8 +258922,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 103,
-      "institutional": 267,
-      "citizen_ratio": 0.278,
+      "institutional": 266,
+      "citizen_ratio": 0.279,
       "daily": [
         {
           "date": "2026-12-19",
@@ -258936,7 +258958,7 @@
         {
           "date": "2026-12-25",
           "citizen": 1,
-          "institutional": 12
+          "institutional": 13
         }
       ],
       "event_ids_citizen": [
@@ -259045,6 +259067,7 @@
         10787
       ],
       "event_ids_institutional": [
+        11155,
         11153,
         11152,
         11151,
@@ -259309,9 +259332,7 @@
         10791,
         10790,
         10789,
-        10788,
-        10786,
-        10785
+        10788
       ]
     }
   }
