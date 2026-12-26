@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-26T11:02:14.378851+00:00",
-  "total_events": 11194,
+  "generated_at": "2026-12-26T12:03:52.916883+00:00",
+  "total_events": 11195,
   "total_burned": 8235265590,
-  "total_minted": 13027625370,
+  "total_minted": 13028166370,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11195,
+      "event_title": "US warship spotted off the coast of Cuba amid mounting tensions",
+      "event_url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "event_source": "France 24 EN",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -3.66,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] US naval deployment and a pending threat of military operations against Cuba escalate coercion and risk civilian harm; decision rests on unconfirmed action. | The deployment is a concrete state act, but the decision to launch military operations is explicitly pending, and the only verified fact is a warship sighting by cruise passengers. The net judgment is negative because a military threat against a civilian population and the u",
+      "tx_hash": "3nKWCoUS7RvvNQjtDY1pZHkd6f5D7J5A6ik58HNjv4pux5tbgkq2mfLEiAfyu3eEBdcTco5qTJuZvaHM6UwKGWVc",
+      "created_at": "2026-12-26T12:03:48.255872+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Press reporting and public scrutiny of the naval deployment near Cuba, enabling civilian and institutional oversight of escalation\", \"affected_sdgs\": [16], \"magnitude\": 1, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Naval positioning near Cuba combined with a presidential statement that military operations against the island are under consideration raises the risk of armed conflict and threatens the civilian population of about 11 million people\", \"affected_sdgs\": [16, 3], \"violated_rights\": [\"UDHR Article 3\", \"UN Charter Article 2(4)\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11194,
       "event_title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
@@ -258218,8 +258241,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 61,
-        "total_amount": 39417590
+        "count": 62,
+        "total_amount": 39958590
       },
       {
         "country": "France",
@@ -258277,8 +258300,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.099,
-        "events": 71
+        "burn_ratio": 0.097,
+        "events": 72
       },
       {
         "region": "Latin America",
@@ -258287,25 +258310,25 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.06,
-        "events": 83
+        "burn_ratio": 0.061,
+        "events": 82
       },
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 44
+        "events": 43
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 44
+        "events": 43
       },
       {
         "region": "Oceania",
         "mint_ratio": 1.0,
-        "events": 14
+        "events": 13
       },
       {
         "region": "MENA",
@@ -258314,8 +258337,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.94,
-        "events": 83
+        "mint_ratio": 0.939,
+        "events": 82
       },
       {
         "region": "Latin America",
@@ -258356,7 +258379,7 @@
       },
       {
         "date": "2026-12-26",
-        "net_minted": 1305740,
+        "net_minted": 1846740,
         "net_burned": 21595
       }
     ],
@@ -258374,7 +258397,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 19,
-        "negative": 303,
+        "negative": 301,
         "event_ids_positive": [
           11184,
           11156,
@@ -258397,6 +258420,7 @@
           10882
         ],
         "event_ids_negative": [
+          11195,
           11194,
           11193,
           11192,
@@ -258696,15 +258720,12 @@
           10871,
           10870,
           10869,
-          10868,
-          10867,
-          10866,
-          10865
+          10868
         ]
       },
       "UDHR": {
         "positive": 13,
-        "negative": 251,
+        "negative": 250,
         "event_ids_positive": [
           11184,
           11148,
@@ -258721,6 +258742,7 @@
           10882
         ],
         "event_ids_negative": [
+          11195,
           11194,
           11193,
           11192,
@@ -258969,9 +258991,7 @@
           10871,
           10870,
           10869,
-          10868,
-          10866,
-          10865
+          10868
         ]
       },
       "ILO": {
@@ -259011,7 +259031,7 @@
       },
       "CRC": {
         "positive": 7,
-        "negative": 58,
+        "negative": 56,
         "event_ids_positive": [
           11184,
           11156,
@@ -259077,14 +259097,12 @@
           10895,
           10887,
           10886,
-          10870,
-          10866,
-          10865
+          10870
         ]
       },
       "UNDRIP": {
         "positive": 4,
-        "negative": 38,
+        "negative": 37,
         "event_ids_positive": [
           11111,
           11106,
@@ -259128,8 +259146,7 @@
           10904,
           10886,
           10877,
-          10870,
-          10866
+          10870
         ]
       },
       "Animal": {
@@ -259185,7 +259202,7 @@
       },
       "PB": {
         "positive": 9,
-        "negative": 87,
+        "negative": 86,
         "event_ids_positive": [
           11156,
           11125,
@@ -259283,8 +259300,7 @@
           10892,
           10885,
           10877,
-          10876,
-          10866
+          10876
         ]
       }
     },
@@ -259292,11 +259308,11 @@
       "niche_pct": 58.3,
       "mainstream_pct": 41.7,
       "total_sources_used": 84,
-      "articles_processed": 330
+      "articles_processed": 328
     },
     "cache_hit_rate_7d": {
       "hits": 8,
-      "total_events": 330,
+      "total_events": 328,
       "pct": 2.4
     },
     "active_partners_7d": [],
@@ -259395,6 +259411,41 @@
     ],
     "top_sectors_7d": [
       {
+        "name": "Defense",
+        "count": 27,
+        "burn_count": 0,
+        "mint_count": 27,
+        "event_ids": [
+          11195,
+          11187,
+          11186,
+          11155,
+          11147,
+          11131,
+          11112,
+          11080,
+          11058,
+          11055,
+          11049,
+          11027,
+          11020,
+          11005,
+          11004,
+          10992,
+          10982,
+          10978,
+          10965,
+          10960,
+          10958,
+          10950,
+          10941,
+          10940,
+          10901,
+          10889,
+          10880
+        ]
+      },
+      {
         "name": "Construction",
         "count": 27,
         "burn_count": 2,
@@ -259430,45 +259481,10 @@
         ]
       },
       {
-        "name": "Defense",
-        "count": 27,
-        "burn_count": 0,
-        "mint_count": 27,
-        "event_ids": [
-          11187,
-          11186,
-          11155,
-          11147,
-          11131,
-          11112,
-          11080,
-          11058,
-          11055,
-          11049,
-          11027,
-          11020,
-          11005,
-          11004,
-          10992,
-          10982,
-          10978,
-          10965,
-          10960,
-          10958,
-          10950,
-          10941,
-          10940,
-          10901,
-          10889,
-          10880,
-          10866
-        ]
-      },
-      {
         "name": "Finance",
-        "count": 23,
+        "count": 22,
         "burn_count": 1,
-        "mint_count": 22,
+        "mint_count": 21,
         "event_ids": [
           11177,
           11171,
@@ -259491,8 +259507,7 @@
           10927,
           10879,
           10877,
-          10869,
-          10867
+          10869
         ]
       },
       {
@@ -259525,9 +259540,9 @@
       },
       {
         "name": "Tech",
-        "count": 16,
+        "count": 15,
         "burn_count": 0,
-        "mint_count": 16,
+        "mint_count": 15,
         "event_ids": [
           11167,
           11151,
@@ -259543,8 +259558,7 @@
           11005,
           11002,
           10945,
-          10930,
-          10865
+          10930
         ]
       },
       {
@@ -259640,9 +259654,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 311,
+      "total_mint": 309,
       "direct_action": {
-        "count": 285,
+        "count": 283,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -259655,9 +259669,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8842,
+      "total_mint": 8843,
       "direct_action": {
-        "count": 8093,
+        "count": 8094,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -259671,8 +259685,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 85,
-      "institutional": 245,
-      "citizen_ratio": 0.258,
+      "institutional": 243,
+      "citizen_ratio": 0.259,
       "daily": [
         {
           "date": "2026-12-20",
@@ -259707,7 +259721,7 @@
         {
           "date": "2026-12-26",
           "citizen": 4,
-          "institutional": 7
+          "institutional": 8
         }
       ],
       "event_ids_citizen": [
@@ -259798,6 +259812,7 @@
         10868
       ],
       "event_ids_institutional": [
+        11195,
         11192,
         11191,
         11189,
@@ -260039,10 +260054,7 @@
         10874,
         10873,
         10872,
-        10869,
-        10867,
-        10866,
-        10865
+        10869
       ]
     }
   }
