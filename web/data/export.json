@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-26T05:03:19.423180+00:00",
-  "total_events": 11187,
+  "generated_at": "2026-12-26T06:04:53.641555+00:00",
+  "total_events": 11188,
   "total_burned": 8235265590,
-  "total_minted": 13026483780,
+  "total_minted": 13026489820,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11188,
+      "event_title": "Ukraine: Bombs fall again right after ceasefire",
+      "event_url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "event_source": "Tagesschau (Germany, DE)",
+      "decision": "MINT",
+      "amount_crbn": 6040,
+      "final_score": -4.9,
+      "confidence": 8,
+      "justification": "Ceasefire breach and civilian harm justify a MINT decision. | The ceasefire violation directly harms civilians, breaches fundamental human rights, and undermines peace and sustainable urban development. No compensating positive actions are evident, leading to a net negative ethical assessment.",
+      "tx_hash": "3k5HG3YhPRB2t4f1LjJktAT4N62WEFWWHVmcaHUMC7rQahwBHoPsWXSaZdzoTCQHxYxBVkCv19ajTdQQZ5v3KKo9",
+      "created_at": "2026-12-26T06:04:48.715629+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Russia",
+      "region": "Europe",
+      "administration": "Russia-United Russia",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Russian rocket attacks on Kyiv after a ceasefire breach cause civilian casualties and infrastructure damage.\", \"affected_sdgs\": [3, 11, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"CRC Article 6\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11187,
       "event_title": "Ukraine war: end of 48-hour Christmas truce, Russian missile strikes resume on Kyiv",
@@ -258057,8 +258080,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 64,
-        "total_amount": 40963240
+        "count": 63,
+        "total_amount": 40287240
       },
       {
         "country": "France",
@@ -258111,13 +258134,13 @@
     "top_regions_sustainable": [
       {
         "region": "Africa",
-        "burn_ratio": 0.125,
-        "events": 16
+        "burn_ratio": 0.133,
+        "events": 15
       },
       {
         "region": "North America",
-        "burn_ratio": 0.095,
-        "events": 74
+        "burn_ratio": 0.096,
+        "events": 73
       },
       {
         "region": "Latin America",
@@ -258126,8 +258149,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.058,
-        "events": 86
+        "burn_ratio": 0.057,
+        "events": 87
       },
       {
         "region": "Asia",
@@ -258153,8 +258176,8 @@
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.942,
-        "events": 86
+        "mint_ratio": 0.943,
+        "events": 87
       },
       {
         "region": "Latin America",
@@ -258195,7 +258218,7 @@
       },
       {
         "date": "2026-12-26",
-        "net_minted": 164150,
+        "net_minted": 170190,
         "net_burned": 21595
       }
     ],
@@ -258213,7 +258236,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 19,
-        "negative": 307,
+        "negative": 306,
         "event_ids_positive": [
           11184,
           11156,
@@ -258236,6 +258259,7 @@
           10882
         ],
         "event_ids_negative": [
+          11188,
           11187,
           11186,
           11185,
@@ -258540,14 +258564,12 @@
           10859,
           10858,
           10857,
-          10856,
-          10855,
-          10854
+          10856
         ]
       },
       "UDHR": {
         "positive": 13,
-        "negative": 255,
+        "negative": 254,
         "event_ids_positive": [
           11184,
           11148,
@@ -258564,6 +258586,7 @@
           10882
         ],
         "event_ids_negative": [
+          11188,
           11187,
           11186,
           11185,
@@ -258816,9 +258839,7 @@
           10859,
           10858,
           10857,
-          10856,
-          10855,
-          10854
+          10856
         ]
       },
       "ILO": {
@@ -258869,6 +258890,7 @@
           10882
         ],
         "event_ids_negative": [
+          11188,
           11187,
           11183,
           11181,
@@ -258927,13 +258949,12 @@
           10866,
           10865,
           10860,
-          10856,
-          10854
+          10856
         ]
       },
       "UNDRIP": {
         "positive": 4,
-        "negative": 40,
+        "negative": 39,
         "event_ids_positive": [
           11111,
           11106,
@@ -258979,8 +259000,7 @@
           10870,
           10866,
           10860,
-          10856,
-          10854
+          10856
         ]
       },
       "Animal": {
@@ -259139,11 +259159,11 @@
       "niche_pct": 58.3,
       "mainstream_pct": 41.7,
       "total_sources_used": 84,
-      "articles_processed": 334
+      "articles_processed": 333
     },
     "cache_hit_rate_7d": {
       "hits": 8,
-      "total_events": 334,
+      "total_events": 333,
       "pct": 2.4
     },
     "active_partners_7d": [],
@@ -259243,6 +259263,41 @@
     ],
     "top_sectors_7d": [
       {
+        "name": "Construction",
+        "count": 27,
+        "burn_count": 2,
+        "mint_count": 25,
+        "event_ids": [
+          11188,
+          11186,
+          11183,
+          11177,
+          11158,
+          11130,
+          11112,
+          11111,
+          11110,
+          11101,
+          11076,
+          11074,
+          11068,
+          11067,
+          11041,
+          11036,
+          11009,
+          11002,
+          10994,
+          10985,
+          10978,
+          10965,
+          10938,
+          10924,
+          10914,
+          10899,
+          10877
+        ]
+      },
+      {
         "name": "Defense",
         "count": 27,
         "burn_count": 0,
@@ -259275,40 +259330,6 @@
           10889,
           10880,
           10866
-        ]
-      },
-      {
-        "name": "Construction",
-        "count": 26,
-        "burn_count": 2,
-        "mint_count": 24,
-        "event_ids": [
-          11186,
-          11183,
-          11177,
-          11158,
-          11130,
-          11112,
-          11111,
-          11110,
-          11101,
-          11076,
-          11074,
-          11068,
-          11067,
-          11041,
-          11036,
-          11009,
-          11002,
-          10994,
-          10985,
-          10978,
-          10965,
-          10938,
-          10924,
-          10914,
-          10899,
-          10877
         ]
       },
       {
@@ -259487,9 +259508,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 315,
+      "total_mint": 314,
       "direct_action": {
-        "count": 289,
+        "count": 288,
         "pct": 91.7
       },
       "editorial_alarm": {
@@ -259502,9 +259523,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8835,
+      "total_mint": 8836,
       "direct_action": {
-        "count": 8087,
+        "count": 8088,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -259518,8 +259539,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 84,
-      "institutional": 250,
-      "citizen_ratio": 0.251,
+      "institutional": 249,
+      "citizen_ratio": 0.252,
       "daily": [
         {
           "date": "2026-12-20",
@@ -259554,7 +259575,7 @@
         {
           "date": "2026-12-26",
           "citizen": 1,
-          "institutional": 3
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -259644,6 +259665,7 @@
         10861
       ],
       "event_ids_institutional": [
+        11188,
         11187,
         11186,
         11185,
@@ -259891,9 +259913,7 @@
         10859,
         10858,
         10857,
-        10856,
-        10855,
-        10854
+        10856
       ]
     }
   }
