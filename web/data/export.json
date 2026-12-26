@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-26T13:03:23.354343+00:00",
-  "total_events": 11196,
+  "generated_at": "2026-12-26T14:03:46.208862+00:00",
+  "total_events": 11197,
   "total_burned": 8235265590,
-  "total_minted": 13028220470,
+  "total_minted": 13028824470,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11197,
+      "event_title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/iraq-militia-warns-residents-near-us-embassy-move-away-security-tightened-baghdad",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -2.96,
+      "confidence": 7,
+      "justification": "Militia threats undermine state sovereignty and human rights, outweighing limited security measures. | The Iraqi government's deployment of security forces is a positive step toward restoring order and protecting civilians, aligning with SDG 16 (Peace and Justice). However, the militia's threats significantly undermine state sovereignty, human rights, and stability, creating a net negative ethical impact. The erosion of rule of law and potential for violence outweigh the stabilizing measures tak",
+      "tx_hash": "2f9XqLiWyeo7WeE5Fkbvo5DQd5PsRR87Y6zL9y7ZqLxCWfrZawHDgU2wRf2EffVXTrhsjiWZmHK68dPjY9WEQeX5",
+      "created_at": "2026-12-26T14:03:41.461763+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Iraq",
+      "region": "MENA",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Iraqi Interior Minister directs security forces to deploy across Baghdad, potentially reducing immediate risk of violence and stabilizing the capital.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Kataib Hezbollah militia issues threats to residents near the US embassy and business partners of the Prime Minister, undermining state authority and fostering fear.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 9\", \"UDHR Article 20\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Militia actions challenge the sovereignty of the Iraqi government and weaken the rule of law, enabling impunity and instability.\", \"affected_sdgs\": [16, 17], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11196,
       "event_title": "Sauve-qui-peut in Formosa over the fight between Insfrán and the Nation: \"The abandonment is total\"",
@@ -258318,8 +258341,8 @@
     "top_regions_sustainable": [
       {
         "region": "Africa",
-        "burn_ratio": 0.133,
-        "events": 15
+        "burn_ratio": 0.143,
+        "events": 14
       },
       {
         "region": "North America",
@@ -258337,12 +258360,17 @@
         "events": 81
       },
       {
-        "region": "Asia",
+        "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 43
+        "events": 26
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "MENA",
+        "mint_ratio": 1.0,
+        "events": 26
+      },
       {
         "region": "Asia",
         "mint_ratio": 1.0,
@@ -258352,11 +258380,6 @@
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 13
-      },
-      {
-        "region": "MENA",
-        "mint_ratio": 1.0,
-        "events": 25
       },
       {
         "region": "Europe",
@@ -258402,7 +258425,7 @@
       },
       {
         "date": "2026-12-26",
-        "net_minted": 1900840,
+        "net_minted": 2504840,
         "net_burned": 21595
       }
     ],
@@ -258443,6 +258466,7 @@
           10882
         ],
         "event_ids_negative": [
+          11197,
           11196,
           11195,
           11194,
@@ -258741,8 +258765,7 @@
           10874,
           10873,
           10872,
-          10871,
-          10870
+          10871
         ]
       },
       "UDHR": {
@@ -258764,6 +258787,7 @@
           10882
         ],
         "event_ids_negative": [
+          11197,
           11196,
           11195,
           11194,
@@ -259011,8 +259035,7 @@
           10875,
           10874,
           10873,
-          10871,
-          10870
+          10871
         ]
       },
       "ILO": {
@@ -259052,7 +259075,7 @@
       },
       "CRC": {
         "positive": 7,
-        "negative": 56,
+        "negative": 55,
         "event_ids_positive": [
           11184,
           11156,
@@ -259117,13 +259140,12 @@
           10902,
           10895,
           10887,
-          10886,
-          10870
+          10886
         ]
       },
       "UNDRIP": {
         "positive": 4,
-        "negative": 37,
+        "negative": 36,
         "event_ids_positive": [
           11111,
           11106,
@@ -259166,8 +259188,7 @@
           10913,
           10904,
           10886,
-          10877,
-          10870
+          10877
         ]
       },
       "Animal": {
@@ -259690,9 +259711,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8844,
+      "total_mint": 8845,
       "direct_action": {
-        "count": 8095,
+        "count": 8096,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -259705,9 +259726,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 84,
-      "institutional": 243,
-      "citizen_ratio": 0.257,
+      "citizen": 83,
+      "institutional": 244,
+      "citizen_ratio": 0.254,
       "daily": [
         {
           "date": "2026-12-20",
@@ -259742,7 +259763,7 @@
         {
           "date": "2026-12-26",
           "citizen": 4,
-          "institutional": 9
+          "institutional": 10
         }
       ],
       "event_ids_citizen": [
@@ -259828,10 +259849,10 @@
         10879,
         10878,
         10877,
-        10871,
-        10870
+        10871
       ],
       "event_ids_institutional": [
+        11197,
         11196,
         11195,
         11192,
