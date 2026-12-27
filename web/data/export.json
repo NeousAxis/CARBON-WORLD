@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-26T23:03:54.423099+00:00",
-  "total_events": 11221,
+  "generated_at": "2026-12-27T00:05:24.384546+00:00",
+  "total_events": 11222,
   "total_burned": 8235415590,
-  "total_minted": 13050666920,
+  "total_minted": 13050714720,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11222,
+      "event_title": "Israel: clashes between police and protesters at new Tel Aviv rally against the Eisenkot government",
+      "event_url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+      "event_source": "Le Monde International",
+      "decision": "MINT",
+      "amount_crbn": 47800,
+      "final_score": -2.6,
+      "confidence": 6,
+      "justification": "Violence and arrests during protests undermine peace and justice, outweighing democratic expression. | The protest represents a legitimate exercise of democratic rights (UDHR Article 20), but the accompanying violence and arrests undermine peace and justice (SDG 16). The net ethical impact is negative due to the immediate harm to individuals and the broader risk to institutional stability, outweighing the symbolic value of dissent.",
+      "tx_hash": "4yjKNMBT5q7GenGMmZkKRV1TiGb6CJ9sfdekbjbMbKTX2ZnB9xjymz6Am7RTQNJgS4dMgXAYcUgmRWt7VPSdeDUP",
+      "created_at": "2026-12-27T00:05:19.659371+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": "[{\"description\": \"Citizen-led protest against government policies, exercising freedom of assembly and expression (UDHR Article 20).\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Clashes between police and protesters resulting in injuries to 31 officers and 29 arrests, indicating escalation of violence and potential suppression of dissent.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 9\", \"UDHR Article 20\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Political instability and polarization exacerbated by opposition-led protests, risking erosion of democratic norms and social cohesion.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 11221,
       "event_title": "Gaza: nine killed in Israeli strikes, including a Hamas leader",
@@ -258839,8 +258862,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 65,
-        "total_amount": 46211590
+        "count": 64,
+        "total_amount": 45535590
       },
       {
         "country": "France",
@@ -258898,8 +258921,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.081,
-        "events": 74
+        "burn_ratio": 0.082,
+        "events": 73
       },
       {
         "region": "Latin America",
@@ -258914,14 +258937,14 @@
       {
         "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 28
+        "events": 29
       }
     ],
     "top_regions_destructive": [
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 28
+        "events": 29
       },
       {
         "region": "Asia",
@@ -258945,11 +258968,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-12-20",
-        "net_minted": 31107950,
-        "net_burned": 50000
-      },
       {
         "date": "2026-12-21",
         "net_minted": 24693860,
@@ -258979,18 +258997,23 @@
         "date": "2026-12-26",
         "net_minted": 18467290,
         "net_burned": 171595
+      },
+      {
+        "date": "2026-12-27",
+        "net_minted": 47800,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 11184,
-      "event_title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-      "decision": "BURN",
-      "amount_crbn": 21595,
-      "final_score": 6.31,
+      "id": 11216,
+      "event_title": "Mada Masr case puts press freedom on trial in Egypt",
+      "decision": "MINT",
+      "amount_crbn": 748000,
+      "final_score": -6.02,
       "confidence": 8,
-      "country": "United States",
-      "region": "North America",
-      "created_at": "2026-12-26T00:04:38.304228+00:00"
+      "country": "Egypt",
+      "region": "MENA",
+      "created_at": "2026-12-26T20:04:34.540792+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
@@ -259017,6 +259040,7 @@
           10893
         ],
         "event_ids_negative": [
+          11222,
           11221,
           11220,
           11219,
@@ -259317,8 +259341,7 @@
           10891,
           10890,
           10889,
-          10888,
-          10887
+          10888
         ]
       },
       "UDHR": {
@@ -259339,6 +259362,7 @@
           10893
         ],
         "event_ids_negative": [
+          11222,
           11221,
           11220,
           11219,
@@ -259589,13 +259613,12 @@
           10891,
           10890,
           10889,
-          10888,
-          10887
+          10888
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 28,
+        "negative": 27,
         "event_ids_positive": [],
         "event_ids_negative": [
           11215,
@@ -259624,13 +259647,12 @@
           10922,
           10921,
           10917,
-          10891,
-          10887
+          10891
         ]
       },
       "CRC": {
         "positive": 5,
-        "negative": 58,
+        "negative": 57,
         "event_ids_positive": [
           11184,
           11156,
@@ -259695,8 +259717,7 @@
           10911,
           10906,
           10902,
-          10895,
-          10887
+          10895
         ]
       },
       "UNDRIP": {
@@ -260271,9 +260292,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8861,
+      "total_mint": 8862,
       "direct_action": {
-        "count": 8111,
+        "count": 8112,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -260286,15 +260307,10 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 81,
-      "institutional": 247,
-      "citizen_ratio": 0.247,
+      "citizen": 82,
+      "institutional": 246,
+      "citizen_ratio": 0.25,
       "daily": [
-        {
-          "date": "2026-12-20",
-          "citizen": 11,
-          "institutional": 37
-        },
         {
           "date": "2026-12-21",
           "citizen": 18,
@@ -260324,9 +260340,15 @@
           "date": "2026-12-26",
           "citizen": 6,
           "institutional": 25
+        },
+        {
+          "date": "2026-12-27",
+          "citizen": 1,
+          "institutional": 0
         }
       ],
       "event_ids_citizen": [
+        11222,
         11214,
         11213,
         11194,
@@ -260655,8 +260677,7 @@
         10895,
         10894,
         10892,
-        10888,
-        10887
+        10888
       ]
     }
   }
