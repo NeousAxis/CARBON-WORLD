@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-27T07:03:37.088858+00:00",
-  "total_events": 11227,
+  "generated_at": "2026-12-27T08:03:27.752382+00:00",
+  "total_events": 11228,
   "total_burned": 8235415590,
-  "total_minted": 13057060240,
+  "total_minted": 13057120640,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11228,
+      "event_title": "Israeli military kills Hezbollah commander, group says",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-hezbollah-commander-group-says",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 60400,
+      "final_score": -4.47,
+      "confidence": 7,
+      "justification": "Targeted killing escalates conflict, violates rights, and undermines peace efforts with high regional risk. | The targeted killing of a senior Hezbollah commander by the Israeli military constitutes a direct violation of the right to life and regional stability. It undermines peace efforts and risks escalating conflict, with potential cascading effects on civilian populations. The action lacks substantive positive ethical dimensions under the referenced frameworks.",
+      "tx_hash": "sG2jjXkZVTa3TXvYCzJKqcrjDXXkkMz9L5EypWsXN1C8JccdmdPrtZXAcdmy3WJCPjvTo9BynAj8sbfdfPVmVYs",
+      "created_at": "2026-12-27T08:03:22.871106+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Israel",
+      "region": "MENA",
+      "administration": "Israel-Likud",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Targeted killing of a senior Hezbollah military commander by the Israeli military, escalating hostilities and undermining ceasefire agreements.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 6\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Strike occurred near Beirut, risking broader regional conflict and civilian casualties in densely populated areas.\", \"affected_sdgs\": [11, 16], \"violated_rights\": [\"UDHR Article 28\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Undermines the US-brokered ceasefire, increasing instability and reducing prospects for peace and justice in the region.\", \"affected_sdgs\": [16], \"magnitude\": 6, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11227,
       "event_title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
@@ -259052,14 +259075,14 @@
       {
         "region": "MENA",
         "burn_ratio": 0.0,
-        "events": 28
+        "events": 29
       }
     ],
     "top_regions_destructive": [
       {
         "region": "MENA",
         "mint_ratio": 1.0,
-        "events": 28
+        "events": 29
       },
       {
         "region": "Asia",
@@ -259115,7 +259138,7 @@
       },
       {
         "date": "2026-12-27",
-        "net_minted": 6393320,
+        "net_minted": 6453720,
         "net_burned": 0
       }
     ],
@@ -259133,7 +259156,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 300,
+        "negative": 301,
         "event_ids_positive": [
           11214,
           11184,
@@ -259154,6 +259177,7 @@
           10936
         ],
         "event_ids_negative": [
+          11228,
           11227,
           11226,
           11225,
@@ -259458,7 +259482,7 @@
       },
       "UDHR": {
         "positive": 11,
-        "negative": 251,
+        "negative": 252,
         "event_ids_positive": [
           11214,
           11184,
@@ -259473,6 +259497,7 @@
           10995
         ],
         "event_ids_negative": [
+          11228,
           11227,
           11226,
           11225,
@@ -260036,11 +260061,11 @@
       "niche_pct": 57.6,
       "mainstream_pct": 42.4,
       "total_sources_used": 85,
-      "articles_processed": 331
+      "articles_processed": 332
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 331,
+      "total_events": 332,
       "pct": 4.2
     },
     "active_partners_7d": [],
@@ -260138,10 +260163,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 30,
+        "count": 31,
         "burn_count": 0,
-        "mint_count": 30,
+        "mint_count": 31,
         "event_ids": [
+          11228,
           11220,
           11219,
           11218,
@@ -260385,9 +260411,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 314,
+      "total_mint": 315,
       "direct_action": {
-        "count": 282,
+        "count": 283,
         "pct": 89.8
       },
       "editorial_alarm": {
@@ -260396,13 +260422,13 @@
       },
       "untyped": {
         "count": 14,
-        "pct": 4.5
+        "pct": 4.4
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8874,
+      "total_mint": 8875,
       "direct_action": {
-        "count": 8117,
+        "count": 8118,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -260416,8 +260442,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 79,
-      "institutional": 252,
-      "citizen_ratio": 0.239,
+      "institutional": 253,
+      "citizen_ratio": 0.238,
       "daily": [
         {
           "date": "2026-12-21",
@@ -260452,7 +260478,7 @@
         {
           "date": "2026-12-27",
           "citizen": 2,
-          "institutional": 4
+          "institutional": 5
         }
       ],
       "event_ids_citizen": [
@@ -260537,6 +260563,7 @@
         10897
       ],
       "event_ids_institutional": [
+        11228,
         11227,
         11226,
         11224,
