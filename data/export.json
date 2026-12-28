@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-27T23:05:11.024182+00:00",
-  "total_events": 11254,
+  "generated_at": "2026-12-28T00:04:26.038517+00:00",
+  "total_events": 11256,
   "total_burned": 8235565590,
-  "total_minted": 13075029340,
+  "total_minted": 13075563840,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11256,
+      "event_title": "Export restriction on chips: Trump will not sign the law but will let it take effect",
+      "event_url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+      "event_source": "France 24 FR",
+      "decision": "MINT",
+      "amount_crbn": 500000,
+      "final_score": -2.25,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=NEUTRAL -> MINT (human chose this in 93% of 255 past reviews)] Export restrictions curb AI chip misuse, protecting security and human rights despite geopolitical tensions. | The legislation itself represents a proactive step to curb potential misuse of AI technology, aligning with security and human rights frameworks. However, the lack of presidential endorsement undermines its legitimacy and risks escalating geopolitical tensions, whil",
+      "tx_hash": "2dTbD1YzRSucYhswjgUoxNnW5uZBhuhnzgc2Rrnt2zDNQTGSsDnLSdzZRVBTXnCadMGbUK1pbjsod2fct2qQHZkN",
+      "created_at": "2026-12-28T00:04:21.337897+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Congress passes legislation to restrict export of AI-related chips to China, aiming to limit technological advancements that could undermine national security or human rights.\", \"affected_sdgs\": [9, 16, 17], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"President Trump allows the law to take effect without signing it, signaling weak political commitment and potential undermining of diplomatic relations with China, risking trade retaliation and geopolitical instability.\", \"affected_sdgs\": [8, 9, 16, 17], \"violated_rights\": [\"UDHR Article 28\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The law may disproportionately affect global supply chains, potentially violating ILO labor standards by disrupting employment in tech manufacturing sectors.\", \"affected_sdgs\": [8, 9], \"violated_rights\": [\"ILO Freedom of Association\", \"ILO Non-Discrimination\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"ILO\"]}, {\"description\": \"Trump's public opposition to the law, despite allowing it to pass, creates policy uncertainty, which could weaken international partnerships (SDG 17) and undermine trust in U.S. governance.\", \"affected_sdgs\": [16, 17], \"violated_rights\": [], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
+    {
+      "id": 11255,
+      "event_title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "event_url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "event_source": "France 24 EN",
+      "decision": "MINT",
+      "amount_crbn": 34500,
+      "final_score": -1.15,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Security tightening curtails rights more than it protects order, leading to a negative net impact. | While the security measures aim to maintain order, they also curtail fundamental freedoms, resulting in a net negative ethical impact.",
+      "tx_hash": "PNdRTGY7h7qyHdTsTsGgAkxsdif4n6n9Hd8ZR9BWaXkrZW1GQXeKWF33JVYinTnJfM2UyhNR8inrrdCqcD8LtUF",
+      "created_at": "2026-12-28T00:04:19.205028+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Bangladesh",
+      "region": "Asia",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Bangladesh authorities tightened security at Benapole border to prevent potential unrest and protect public safety.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The security tightening restricts freedom of movement and assembly, potentially violating UDHR Articles 13 and 20 and suppressing political dissent.\", \"affected_sdgs\": [16, 10], \"violated_rights\": [\"UDHR Article 13\", \"UDHR Article 20\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11254,
       "event_title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
@@ -259598,8 +259644,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 61,
-        "total_amount": 45708260
+        "count": 62,
+        "total_amount": 46208260
       },
       {
         "country": "Brazil",
@@ -259657,8 +259703,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.086,
-        "events": 70
+        "burn_ratio": 0.085,
+        "events": 71
       },
       {
         "region": "Europe",
@@ -259671,21 +259717,21 @@
         "events": 29
       },
       {
-        "region": "MENA",
+        "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 26
+        "events": 43
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 43
+      },
+      {
         "region": "MENA",
         "mint_ratio": 1.0,
         "events": 26
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 42
       },
       {
         "region": "Oceania",
@@ -259704,11 +259750,6 @@
       }
     ],
     "supply_trend_7d": [
-      {
-        "date": "2026-12-21",
-        "net_minted": 24693860,
-        "net_burned": 350000
-      },
       {
         "date": "2026-12-22",
         "net_minted": 21481830,
@@ -259738,6 +259779,11 @@
         "date": "2026-12-27",
         "net_minted": 24362420,
         "net_burned": 150000
+      },
+      {
+        "date": "2026-12-28",
+        "net_minted": 534500,
+        "net_burned": 0
       }
     ],
     "event_of_the_day": {
@@ -259754,7 +259800,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 18,
-        "negative": 288,
+        "negative": 290,
         "event_ids_positive": [
           11234,
           11214,
@@ -259776,6 +259822,8 @@
           10936
         ],
         "event_ids_negative": [
+          11256,
+          11255,
           11254,
           11253,
           11252,
@@ -260068,7 +260116,7 @@
       },
       "UDHR": {
         "positive": 11,
-        "negative": 244,
+        "negative": 246,
         "event_ids_positive": [
           11214,
           11184,
@@ -260083,6 +260131,8 @@
           10995
         ],
         "event_ids_negative": [
+          11256,
+          11255,
           11254,
           11253,
           11252,
@@ -260331,9 +260381,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 25,
+        "negative": 26,
         "event_ids_positive": [],
         "event_ids_negative": [
+          11256,
           11254,
           11245,
           11237,
@@ -260629,12 +260680,12 @@
       "niche_pct": 57.8,
       "mainstream_pct": 42.2,
       "total_sources_used": 83,
-      "articles_processed": 320
+      "articles_processed": 322
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 320,
-      "pct": 4.4
+      "total_events": 322,
+      "pct": 4.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -260864,10 +260915,11 @@
       },
       {
         "name": "Tech",
-        "count": 17,
+        "count": 18,
         "burn_count": 1,
-        "mint_count": 16,
+        "mint_count": 17,
         "event_ids": [
+          11256,
           11252,
           11214,
           11200,
@@ -260980,9 +261032,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 302,
+      "total_mint": 304,
       "direct_action": {
-        "count": 272,
+        "count": 274,
         "pct": 90.1
       },
       "editorial_alarm": {
@@ -260995,9 +261047,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8900,
+      "total_mint": 8902,
       "direct_action": {
-        "count": 8143,
+        "count": 8145,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -261011,14 +261063,9 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 77,
-      "institutional": 243,
-      "citizen_ratio": 0.241,
+      "institutional": 245,
+      "citizen_ratio": 0.239,
       "daily": [
-        {
-          "date": "2026-12-21",
-          "citizen": 18,
-          "institutional": 38
-        },
         {
           "date": "2026-12-22",
           "citizen": 12,
@@ -261048,6 +261095,11 @@
           "date": "2026-12-27",
           "citizen": 7,
           "institutional": 26
+        },
+        {
+          "date": "2026-12-28",
+          "citizen": 0,
+          "institutional": 2
         }
       ],
       "event_ids_citizen": [
@@ -261130,6 +261182,8 @@
         10935
       ],
       "event_ids_institutional": [
+        11256,
+        11255,
         11254,
         11253,
         11252,
