@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-28T02:03:18.093379+00:00",
-  "total_events": 11258,
+  "generated_at": "2026-12-28T03:03:10.613564+00:00",
+  "total_events": 11260,
   "total_burned": 8235565590,
-  "total_minted": 13076117940,
+  "total_minted": 13077195440,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11260,
+      "event_title": "Donald Trump calls chip export restriction law 'extremely dangerous'",
+      "event_url": "https://www.letemps.ch/cyber/intelligence-artificielle/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse",
+      "event_source": "Le Temps (CH)",
+      "decision": "MINT",
+      "amount_crbn": 473500,
+      "final_score": -4.49,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Blocking export restrictions enables tech transfers that undermine global security and SDGs 16/17. | The decision to block the semiconductor export restrictions prioritizes short-term economic and diplomatic relations over long-term global security and technological stability. While avoiding immediate conflict, it risks enabling China's military and AI advancements, undermining",
+      "tx_hash": "5yEurSTEysNY8yrxMUTRYw5YezceEW2yE8SHygYVVfBZKMeVny7uNnv9SCxihxcvV5VZiRvfe4iak3betPraVnaj",
+      "created_at": "2026-12-28T03:03:05.780880+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"Donald Trump refuses to sign a bipartisan congressional bill restricting semiconductor exports to China, citing national security risks and potential damage to US-China relations. The bill aims to curb technology transfers that could enhance China's AI and military capabilities.\", \"affected_sdgs\": [9, 16, 17], \"violated_rights\": [\"UDHR Article 28 (international order)\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The refusal to sign the bill undermines efforts to prevent technology diversion to China, potentially enabling advancements in AI and military applications that could destabilize global security (e.g., Planetary Boundaries: novel entities, geopolitical tensions).\", \"affected_sdgs\": [13, 16], \"violated_rights\": [], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"PB\"]}, {\"description\": \"Trump's rhetoric frames the bill as a catalyst for China's technological independence, which could accelerate a global arms race in AI and semiconductors, increasing systemic risks (e.g., SDG 16: Peace and Justice).\", \"affected_sdgs\": [9, 16], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
+    {
+      "id": 11259,
+      "event_title": "The Pacific highway: How international drug syndicates are targeting NZ",
+      "event_url": "https://www.rnz.co.nz/news/crime-and-justice/3373089/the-pacific-highway-how-international-drug-syndicates-are-targeting-nz",
+      "event_source": "RNZ News NZ",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -2.5,
+      "confidence": 7,
+      "justification": "The action increases drug‑related harm nationally, outweighing any potential benefits. | The reported expansion of illicit drug trafficking into New Zealand poses significant health, safety, and social risks, violating fundamental human rights and undermining several SDGs. No mitigating positive actions are identified, leading to a net negative ethical assessment.",
+      "tx_hash": "4uaKWoi2CBFwWugHTBnjC36e1vm4QDwBTG7CjThNpcN3NFeUgSKU5SKfa6Kf1qbNx8d27cqMZH4k9Vcq6wHxUKHz",
+      "created_at": "2026-12-28T03:03:03.611531+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "New Zealand",
+      "region": "Oceania",
+      "administration": null,
+      "positive_aspects_json": null,
+      "negative_aspects_json": "[{\"description\": \"International drug syndicates expanding trafficking routes into New Zealand, increasing drug availability and associated harms.\", \"affected_sdgs\": [3, 10, 16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11258,
       "event_title": "Global call: Against the blockade and military intervention: the peasants of the world stand with Cuba",
@@ -259690,8 +259736,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 62,
-        "total_amount": 46208260
+        "count": 63,
+        "total_amount": 46681760
       },
       {
         "country": "Brazil",
@@ -259749,13 +259795,13 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.085,
-        "events": 71
+        "burn_ratio": 0.083,
+        "events": 72
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.079,
-        "events": 76
+        "burn_ratio": 0.08,
+        "events": 75
       },
       {
         "region": "Latin America",
@@ -259763,12 +259809,17 @@
         "events": 28
       },
       {
-        "region": "Asia",
+        "region": "Oceania",
         "burn_ratio": 0.0,
-        "events": 43
+        "events": 9
       }
     ],
     "top_regions_destructive": [
+      {
+        "region": "Oceania",
+        "mint_ratio": 1.0,
+        "events": 9
+      },
       {
         "region": "Asia",
         "mint_ratio": 1.0,
@@ -259780,19 +259831,14 @@
         "events": 26
       },
       {
-        "region": "Oceania",
-        "mint_ratio": 1.0,
-        "events": 8
-      },
-      {
         "region": "Latin America",
         "mint_ratio": 0.964,
         "events": 28
       },
       {
         "region": "Europe",
-        "mint_ratio": 0.921,
-        "events": 76
+        "mint_ratio": 0.92,
+        "events": 75
       }
     ],
     "supply_trend_7d": [
@@ -259828,7 +259874,7 @@
       },
       {
         "date": "2026-12-28",
-        "net_minted": 1088600,
+        "net_minted": 2166100,
         "net_burned": 0
       }
     ],
@@ -259867,6 +259913,8 @@
           10995
         ],
         "event_ids_negative": [
+          11260,
+          11259,
           11258,
           11257,
           11256,
@@ -260154,14 +260202,12 @@
           10943,
           10942,
           10941,
-          10940,
-          10939,
-          10938
+          10940
         ]
       },
       "UDHR": {
         "positive": 11,
-        "negative": 246,
+        "negative": 247,
         "event_ids_positive": [
           11214,
           11184,
@@ -260176,6 +260222,8 @@
           10995
         ],
         "event_ids_negative": [
+          11260,
+          11259,
           11258,
           11257,
           11256,
@@ -260420,8 +260468,7 @@
           10945,
           10942,
           10941,
-          10940,
-          10938
+          10940
         ]
       },
       "ILO": {
@@ -260459,7 +260506,7 @@
       },
       "CRC": {
         "positive": 5,
-        "negative": 54,
+        "negative": 55,
         "event_ids_positive": [
           11184,
           11156,
@@ -260468,6 +260515,7 @@
           11034
         ],
         "event_ids_negative": [
+          11259,
           11254,
           11242,
           11241,
@@ -260618,7 +260666,7 @@
       },
       "PB": {
         "positive": 8,
-        "negative": 81,
+        "negative": 80,
         "event_ids_positive": [
           11214,
           11156,
@@ -260630,6 +260678,7 @@
           11061
         ],
         "event_ids_negative": [
+          11260,
           11250,
           11245,
           11243,
@@ -260708,9 +260757,7 @@
           10957,
           10953,
           10952,
-          10944,
-          10939,
-          10938
+          10944
         ]
       }
     },
@@ -260817,10 +260864,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 39,
+        "count": 40,
         "burn_count": 0,
-        "mint_count": 39,
+        "mint_count": 40,
         "event_ids": [
+          11260,
           11258,
           11250,
           11248,
@@ -260864,9 +260912,9 @@
       },
       {
         "name": "Construction",
-        "count": 26,
+        "count": 25,
         "burn_count": 3,
-        "mint_count": 23,
+        "mint_count": 22,
         "event_ids": [
           11242,
           11237,
@@ -260892,8 +260940,7 @@
           10994,
           10985,
           10978,
-          10965,
-          10938
+          10965
         ]
       },
       {
@@ -260955,10 +261002,11 @@
       },
       {
         "name": "Tech",
-        "count": 18,
+        "count": 19,
         "burn_count": 1,
-        "mint_count": 17,
+        "mint_count": 18,
         "event_ids": [
+          11260,
           11256,
           11252,
           11214,
@@ -260981,10 +261029,11 @@
       },
       {
         "name": "Transport",
-        "count": 14,
+        "count": 15,
         "burn_count": 0,
-        "mint_count": 14,
+        "mint_count": 15,
         "event_ids": [
+          11259,
           11233,
           11218,
           11168,
@@ -261090,9 +261139,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8904,
+      "total_mint": 8906,
       "direct_action": {
-        "count": 8147,
+        "count": 8149,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -261105,9 +261154,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 76,
-      "institutional": 245,
-      "citizen_ratio": 0.237,
+      "citizen": 75,
+      "institutional": 246,
+      "citizen_ratio": 0.234,
       "daily": [
         {
           "date": "2026-12-22",
@@ -261142,7 +261191,7 @@
         {
           "date": "2026-12-28",
           "citizen": 2,
-          "institutional": 2
+          "institutional": 4
         }
       ],
       "event_ids_citizen": [
@@ -261220,10 +261269,11 @@
         10955,
         10953,
         10950,
-        10940,
-        10939
+        10940
       ],
       "event_ids_institutional": [
+        11260,
+        11259,
         11256,
         11255,
         11254,
@@ -261467,8 +261517,7 @@
         10944,
         10943,
         10942,
-        10941,
-        10938
+        10941
       ]
     }
   }
