@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-28T19:03:43.011929+00:00",
-  "total_events": 11301,
+  "generated_at": "2026-12-28T20:03:33.345549+00:00",
+  "total_events": 11302,
   "total_burned": 8235565590,
-  "total_minted": 13106817370,
+  "total_minted": 13107358370,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11302,
+      "event_title": "Deepening a Hunger Crisis: U.S. Aggression Against Cuba",
+      "event_url": "https://foodtank.com/news/2026/12/deepening-a-hunger-crisis-u-s-aggression-against-cuba/",
+      "event_source": "Food Tank",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -5.05,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] U.S. military action threatens food security for nearly a million Cubans already reliant on aid; limited detail in source lowers confidence. | The article reports that new U.S. military action threatens to worsen a severe hunger crisis affecting a population already dependent on food aid, a concrete harm to food security and the right to an adequate standard of living. The only positive elements are awareness-raising and the exist",
+      "tx_hash": "3De9ZmnwHeGYF1Ck5dwALSgzZnP9oFRzVAoR5svwZDKNCqc3MbkEtb2DBFNbivguntiWfc7xX9V14G7v1x7vjhmJ",
+      "created_at": "2026-12-28T20:03:28.772849+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"Food Tank's coverage raises awareness of hunger in Cuba, where nearly one million people rely on food assistance.\", \"affected_sdgs\": [2, 17], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}, {\"description\": \"Existing food assistance programs reach nearly one million Cubans, a safety net the article says is at risk.\", \"affected_sdgs\": [2, 1], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"New U.S. military action threatens to deepen an already severe food crisis in Cuba, endangering the food security of the country's population.\", \"affected_sdgs\": [2, 3, 16], \"violated_rights\": [\"UDHR Article 25\", \"UN Charter Article 2(4)\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11301,
       "event_title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
@@ -260679,8 +260702,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 74,
-        "total_amount": 62932690
+        "count": 73,
+        "total_amount": 62928540
       },
       {
         "country": "Brazil",
@@ -260743,8 +260766,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.071,
-        "events": 84
+        "burn_ratio": 0.072,
+        "events": 83
       },
       {
         "region": "Latin America",
@@ -260754,14 +260777,14 @@
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 40
+        "events": 39
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 40
+        "events": 39
       },
       {
         "region": "Oceania",
@@ -260780,8 +260803,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.929,
-        "events": 84
+        "mint_ratio": 0.928,
+        "events": 83
       }
     ],
     "supply_trend_7d": [
@@ -260817,7 +260840,7 @@
       },
       {
         "date": "2026-12-28",
-        "net_minted": 31788030,
+        "net_minted": 32329030,
         "net_burned": 0
       }
     ],
@@ -260835,7 +260858,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 17,
-        "negative": 291,
+        "negative": 289,
         "event_ids_positive": [
           11234,
           11214,
@@ -260856,6 +260879,7 @@
           10995
         ],
         "event_ids_negative": [
+          11302,
           11301,
           11300,
           11299,
@@ -261143,15 +261167,12 @@
           10986,
           10985,
           10984,
-          10983,
-          10982,
-          10981,
-          10980
+          10983
         ]
       },
       "UDHR": {
         "positive": 11,
-        "negative": 252,
+        "negative": 250,
         "event_ids_positive": [
           11214,
           11184,
@@ -261166,6 +261187,7 @@
           10995
         ],
         "event_ids_negative": [
+          11302,
           11301,
           11300,
           11299,
@@ -261414,15 +261436,12 @@
           10987,
           10985,
           10984,
-          10983,
-          10982,
-          10981,
-          10980
+          10983
         ]
       },
       "ILO": {
         "positive": 0,
-        "negative": 24,
+        "negative": 23,
         "event_ids_positive": [],
         "event_ids_negative": [
           11294,
@@ -261447,13 +261466,12 @@
           11029,
           11017,
           10991,
-          10987,
-          10981
+          10987
         ]
       },
       "CRC": {
         "positive": 5,
-        "negative": 54,
+        "negative": 53,
         "event_ids_positive": [
           11184,
           11156,
@@ -261514,8 +261532,7 @@
           11027,
           11017,
           11014,
-          10996,
-          10981
+          10996
         ]
       },
       "UNDRIP": {
@@ -261614,7 +261631,7 @@
       },
       "PB": {
         "positive": 8,
-        "negative": 79,
+        "negative": 78,
         "event_ids_positive": [
           11214,
           11156,
@@ -261703,8 +261720,7 @@
           10988,
           10987,
           10986,
-          10984,
-          10980
+          10984
         ]
       }
     },
@@ -261712,12 +261728,12 @@
       "niche_pct": 64.2,
       "mainstream_pct": 35.8,
       "total_sources_used": 81,
-      "articles_processed": 322
+      "articles_processed": 320
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 322,
-      "pct": 4.3
+      "total_events": 320,
+      "pct": 4.4
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -261819,6 +261835,7 @@
         "burn_count": 0,
         "mint_count": 45,
         "event_ids": [
+          11302,
           11301,
           11298,
           11297,
@@ -261862,8 +261879,7 @@
           11020,
           11005,
           11004,
-          10992,
-          10982
+          10992
         ]
       },
       {
@@ -262034,10 +262050,11 @@
       },
       {
         "name": "Agriculture",
-        "count": 10,
+        "count": 11,
         "burn_count": 0,
-        "mint_count": 10,
+        "mint_count": 11,
         "event_ids": [
+          11302,
           11285,
           11258,
           11257,
@@ -262082,14 +262099,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 305,
+      "total_mint": 303,
       "direct_action": {
-        "count": 275,
-        "pct": 90.2
+        "count": 273,
+        "pct": 90.1
       },
       "editorial_alarm": {
         "count": 16,
-        "pct": 5.2
+        "pct": 5.3
       },
       "untyped": {
         "count": 14,
@@ -262097,9 +262114,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8947,
+      "total_mint": 8948,
       "direct_action": {
-        "count": 8188,
+        "count": 8189,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -262113,8 +262130,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 73,
-      "institutional": 249,
-      "citizen_ratio": 0.227,
+      "institutional": 247,
+      "citizen_ratio": 0.228,
       "daily": [
         {
           "date": "2026-12-22",
@@ -262149,7 +262166,7 @@
         {
           "date": "2026-12-28",
           "citizen": 10,
-          "institutional": 37
+          "institutional": 38
         }
       ],
       "event_ids_citizen": [
@@ -262228,6 +262245,7 @@
         10984
       ],
       "event_ids_institutional": [
+        11302,
         11301,
         11300,
         11299,
@@ -262473,10 +262491,7 @@
         10989,
         10988,
         10985,
-        10983,
-        10982,
-        10981,
-        10980
+        10983
       ]
     }
   }
