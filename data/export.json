@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-29T06:03:57.220872+00:00",
-  "total_events": 11334,
+  "generated_at": "2026-12-29T07:02:22.069323+00:00",
+  "total_events": 11335,
   "total_burned": 8235565590,
-  "total_minted": 13152857670,
+  "total_minted": 13153461670,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11335,
+      "event_title": "LIVE Attack on Cuba: Security Council meeting this Tuesday, 'unjustified and unacceptable' aggression for Havana",
+      "event_url": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149",
+      "event_source": "20 Minutes FR",
+      "decision": "MINT",
+      "amount_crbn": 604000,
+      "final_score": -5.25,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] US military offensive against Cuba, per live feed: severe harm to civilians and the use-of-force norm. Limited verified detail lowers confidence. | The event is an armed offensive by a state against another state's territory, which is a severe negative action with direct risks to civilian life, health, and the international use-of-force norm. The Security Council meeting is a modest counterweight but does not offset the primary ha",
+      "tx_hash": "5YVjYFWXgsuJzxrmevMPvcXwbyrsWJyi5uCSECrvoLfS1oRi1KiDMhHvUuqyfyYtyxqS4YmvVKCcBDegVT1QwxgU",
+      "created_at": "2026-12-29T07:02:17.043157+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"The Security Council convening a meeting on the crisis provides a formal multilateral forum for de-escalation and accountability.\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"A US military offensive against Cuba, as described in the live feed, threatens civilian lives, sovereignty, and the prohibition on the use of force.\", \"affected_sdgs\": [3, 11, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 25\", \"UN Charter Article 2(4)\", \"CRC Article 6\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\", \"CRC\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11334,
       "event_title": "Cuba: U.S. military aggression directly violates international law – Latest Statement by ANAP",
@@ -261438,8 +261461,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 76,
-        "total_amount": 95742340
+        "count": 77,
+        "total_amount": 96346340
       },
       {
         "country": "Indonesia",
@@ -261502,8 +261525,8 @@
       },
       {
         "region": "North America",
-        "burn_ratio": 0.07,
-        "events": 86
+        "burn_ratio": 0.069,
+        "events": 87
       },
       {
         "region": "Latin America",
@@ -261539,8 +261562,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.93,
-        "events": 86
+        "mint_ratio": 0.931,
+        "events": 87
       }
     ],
     "supply_trend_7d": [
@@ -261576,7 +261599,7 @@
       },
       {
         "date": "2026-12-29",
-        "net_minted": 24922220,
+        "net_minted": 25526220,
         "net_burned": 0
       }
     ],
@@ -261594,7 +261617,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 16,
-        "negative": 292,
+        "negative": 293,
         "event_ids_positive": [
           11234,
           11214,
@@ -261614,6 +261637,7 @@
           11026
         ],
         "event_ids_negative": [
+          11335,
           11334,
           11333,
           11332,
@@ -261910,7 +261934,7 @@
       },
       "UDHR": {
         "positive": 10,
-        "negative": 259,
+        "negative": 260,
         "event_ids_positive": [
           11214,
           11184,
@@ -261924,6 +261948,7 @@
           11026
         ],
         "event_ids_negative": [
+          11335,
           11334,
           11333,
           11332,
@@ -262217,7 +262242,7 @@
       },
       "CRC": {
         "positive": 5,
-        "negative": 56,
+        "negative": 57,
         "event_ids_positive": [
           11184,
           11156,
@@ -262226,6 +262251,7 @@
           11034
         ],
         "event_ids_negative": [
+          11335,
           11325,
           11319,
           11317,
@@ -262474,11 +262500,11 @@
       "niche_pct": 61.0,
       "mainstream_pct": 39.0,
       "total_sources_used": 77,
-      "articles_processed": 322
+      "articles_processed": 323
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 322,
+      "total_events": 323,
       "pct": 4.3
     },
     "active_partners_7d": [],
@@ -262546,6 +262572,16 @@
         ]
       },
       {
+        "name": "UN Security Council",
+        "count": 2,
+        "burn_count": 0,
+        "mint_count": 2,
+        "event_ids": [
+          11335,
+          11330
+        ]
+      },
+      {
         "name": "EU Commission",
         "count": 2,
         "burn_count": 0,
@@ -262553,15 +262589,6 @@
         "event_ids": [
           11295,
           11143
-        ]
-      },
-      {
-        "name": "UN Security Council",
-        "count": 1,
-        "burn_count": 0,
-        "mint_count": 1,
-        "event_ids": [
-          11330
         ]
       },
       {
@@ -262577,10 +262604,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 56,
+        "count": 57,
         "burn_count": 0,
-        "mint_count": 56,
+        "mint_count": 57,
         "event_ids": [
+          11335,
           11334,
           11331,
           11329,
@@ -262845,10 +262873,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 306,
+      "total_mint": 307,
       "direct_action": {
-        "count": 277,
-        "pct": 90.5
+        "count": 278,
+        "pct": 90.6
       },
       "editorial_alarm": {
         "count": 15,
@@ -262860,9 +262888,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8980,
+      "total_mint": 8981,
       "direct_action": {
-        "count": 8219,
+        "count": 8220,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -262876,8 +262904,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 76,
-      "institutional": 246,
-      "citizen_ratio": 0.236,
+      "institutional": 247,
+      "citizen_ratio": 0.235,
       "daily": [
         {
           "date": "2026-12-23",
@@ -262912,7 +262940,7 @@
         {
           "date": "2026-12-29",
           "citizen": 9,
-          "institutional": 11
+          "institutional": 12
         }
       ],
       "event_ids_citizen": [
@@ -262994,6 +263022,7 @@
         11021
       ],
       "event_ids_institutional": [
+        11335,
         11333,
         11332,
         11331,
