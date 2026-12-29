@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-29T16:05:09.646564+00:00",
-  "total_events": 11356,
+  "generated_at": "2026-12-29T17:04:04.928377+00:00",
+  "total_events": 11357,
   "total_burned": 8235565590,
-  "total_minted": 13166332740,
+  "total_minted": 13166380540,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11357,
+      "event_title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+      "event_url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+      "event_source": "Mongabay",
+      "decision": "MINT",
+      "amount_crbn": 47800,
+      "final_score": -2.7,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] State dredging of the Paraná threatens 105 fishing families' livelihoods and river biodiversity, outweighing modest logistics gains. | The waterway deepening delivers trade and logistics gains, but its concrete costs fall on a specific artisanal fishing community and on river ecosystems. Displacement of livelihoods and habitat disruption outweigh the economic benefits on a rights-based and planetary-boundary view. The article is a",
+      "tx_hash": "3iWgHK2143AUeF6DoDj1cchibrZaZU2JmwVqSc82SxucydDxZCG85tByymMVRJDXMhqA9CYpGLEqwGaA8UTrqCZq",
+      "created_at": "2026-12-29T17:04:00.061465+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Argentina",
+      "region": "Latin America",
+      "administration": "Argentina-La Libertad Avanza",
+      "positive_aspects_json": "[{\"description\": \"Deeper navigation channel improves freight logistics and trade capacity for the Paraná-Paraguay waterway, supporting export and transport infrastructure.\", \"affected_sdgs\": [9, 8], \"magnitude\": 4, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Dredging threatens the artisanal fishing livelihoods of about 105 families in La Florida, whose income and community depend on local freshwater species such as sábalo, dorado and boga.\", \"affected_sdgs\": [1, 8, 10, 14], \"violated_rights\": [\"UDHR Article 23\", \"UDHR Article 25\", \"ILO Discrimination Convention (employment and occupation)\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\", \"PB\"]}, {\"description\": \"Deepening the river channel alters aquatic habitat and fish populations, risking biodiversity loss and freshwater ecosystem degradation in the Paraná basin.\", \"affected_sdgs\": [14, 15, 6], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"PB\", \"Animal\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "editorial_alarm",
+      "amount_index": 478000
+    },
     {
       "id": 11356,
       "event_title": "US firm's copper ambitions put Zambian farmers in the path of a major new mine",
@@ -262013,8 +262036,8 @@
       },
       {
         "region": "Latin America",
-        "burn_ratio": 0.036,
-        "events": 28
+        "burn_ratio": 0.034,
+        "events": 29
       },
       {
         "region": "Asia",
@@ -262040,8 +262063,8 @@
       },
       {
         "region": "Latin America",
-        "mint_ratio": 0.964,
-        "events": 28
+        "mint_ratio": 0.966,
+        "events": 29
       },
       {
         "region": "North America",
@@ -262082,25 +262105,25 @@
       },
       {
         "date": "2026-12-29",
-        "net_minted": 38397290,
+        "net_minted": 38445090,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 11294,
-      "event_title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
+      "id": 11298,
+      "event_title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
       "decision": "MINT",
-      "amount_crbn": 667000,
-      "final_score": -7.29,
+      "amount_crbn": 6670000,
+      "final_score": -6.0,
       "confidence": 7,
       "country": "United States",
       "region": "North America",
-      "created_at": "2026-12-28T16:06:28.709551+00:00"
+      "created_at": "2026-12-28T17:04:57.580827+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 15,
-        "negative": 298,
+        "negative": 299,
         "event_ids_positive": [
           11234,
           11214,
@@ -262119,6 +262142,7 @@
           11034
         ],
         "event_ids_negative": [
+          11357,
           11356,
           11355,
           11354,
@@ -262421,7 +262445,7 @@
       },
       "UDHR": {
         "positive": 9,
-        "negative": 263,
+        "negative": 264,
         "event_ids_positive": [
           11214,
           11184,
@@ -262434,6 +262458,7 @@
           11034
         ],
         "event_ids_negative": [
+          11357,
           11356,
           11355,
           11354,
@@ -262701,9 +262726,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 21,
+        "negative": 22,
         "event_ids_positive": [],
         "event_ids_negative": [
+          11357,
           11319,
           11317,
           11294,
@@ -262850,7 +262876,7 @@
       },
       "Animal": {
         "positive": 7,
-        "negative": 26,
+        "negative": 27,
         "event_ids_positive": [
           11234,
           11214,
@@ -262861,6 +262887,7 @@
           11057
         ],
         "event_ids_negative": [
+          11357,
           11304,
           11291,
           11287,
@@ -262891,7 +262918,7 @@
       },
       "PB": {
         "positive": 8,
-        "negative": 78,
+        "negative": 79,
         "event_ids_positive": [
           11214,
           11156,
@@ -262903,6 +262930,7 @@
           11061
         ],
         "event_ids_negative": [
+          11357,
           11356,
           11354,
           11351,
@@ -262988,11 +263016,11 @@
       "niche_pct": 59.5,
       "mainstream_pct": 40.5,
       "total_sources_used": 79,
-      "articles_processed": 327
+      "articles_processed": 328
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 327,
+      "total_events": 328,
       "pct": 4.3
     },
     "active_partners_7d": [],
@@ -263278,6 +263306,29 @@
         ]
       },
       {
+        "name": "Water",
+        "count": 15,
+        "burn_count": 2,
+        "mint_count": 13,
+        "event_ids": [
+          11357,
+          11347,
+          11337,
+          11325,
+          11284,
+          11257,
+          11242,
+          11196,
+          11183,
+          11157,
+          11111,
+          11108,
+          11061,
+          11060,
+          11056
+        ]
+      },
+      {
         "name": "Transport",
         "count": 15,
         "burn_count": 0,
@@ -263298,28 +263349,6 @@
           11071,
           11070,
           11068
-        ]
-      },
-      {
-        "name": "Water",
-        "count": 14,
-        "burn_count": 2,
-        "mint_count": 12,
-        "event_ids": [
-          11347,
-          11337,
-          11325,
-          11284,
-          11257,
-          11242,
-          11196,
-          11183,
-          11157,
-          11111,
-          11108,
-          11061,
-          11060,
-          11056
         ]
       },
       {
@@ -263373,14 +263402,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 312,
+      "total_mint": 313,
       "direct_action": {
         "count": 284,
-        "pct": 91.0
+        "pct": 90.7
       },
       "editorial_alarm": {
-        "count": 14,
-        "pct": 4.5
+        "count": 15,
+        "pct": 4.8
       },
       "untyped": {
         "count": 14,
@@ -263388,13 +263417,13 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9002,
+      "total_mint": 9003,
       "direct_action": {
         "count": 8240,
         "pct": 91.5
       },
       "editorial_alarm": {
-        "count": 640,
+        "count": 641,
         "pct": 7.1
       },
       "untyped": {
@@ -263403,9 +263432,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 77,
+      "citizen": 78,
       "institutional": 250,
-      "citizen_ratio": 0.235,
+      "citizen_ratio": 0.238,
       "daily": [
         {
           "date": "2026-12-23",
@@ -263439,11 +263468,12 @@
         },
         {
           "date": "2026-12-29",
-          "citizen": 13,
+          "citizen": 14,
           "institutional": 29
         }
       ],
       "event_ids_citizen": [
+        11357,
         11356,
         11344,
         11340,
