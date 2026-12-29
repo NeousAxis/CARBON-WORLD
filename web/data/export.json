@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-29T10:05:05.819717+00:00",
-  "total_events": 11343,
+  "generated_at": "2026-12-29T11:05:50.328074+00:00",
+  "total_events": 11345,
   "total_burned": 8235565590,
-  "total_minted": 13156226690,
+  "total_minted": 13156841190,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11345,
+      "event_title": "Fight, submit or rise up? What are Cuba's options after US attack?",
+      "event_url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 73500,
+      "final_score": -2.45,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Cuba severing ties after a US attack escalates conflict and removes diplomatic channels; low confidence given limited article detail. | The evaluated action is Havana's rupture of diplomatic relations following a US attack. The underlying attack is the main source of harm, but the severance reduces diplomatic cha",
+      "tx_hash": "5Prf4de493Rxj4omJFhotdu6Y7R1uw9JLuxwDdY9BGvj9V7y1bGDmG87wp8CGS7UMx3HqgpMjm9VkRQ3vgyBze5f",
+      "created_at": "2026-12-29T11:05:45.429602+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Cuba",
+      "region": "Latin America",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Cuba's stance asserts sovereignty and frames the dispute as one needing respect for national self-determination, which analysts say keeps a negotiated settlement possible.\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Severing diplomatic ties after a US attack removes a formal channel for dialogue and crisis management, raising the risk of further armed escalation that could harm civilians.\", \"affected_sdgs\": [16, 17], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
+    {
+      "id": 11344,
+      "event_title": "'Nobody here surrenders': Cuban president reacts to US strikes",
+      "event_url": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
+      "event_source": "France 24 EN",
+      "decision": "MINT",
+      "amount_crbn": 541000,
+      "final_score": -4.95,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] US military strike on sovereign Cuba breaches the UN Charter's use-of-force rule and threatens civilian life; limited details lower confidence. | The article reports a US strike on Cuba, which is the operative action being judged. A foreign military strike on a sovereign state poses serious risks to life and breaches the UN Charter's prohibition on the use of force. The Cuban rally is a state-backed mobilization with limited ethic",
+      "tx_hash": "vwfcdFpMNfRwGvRrpY6SsUHtkWnXnPQAoSwMoFW2yjDJibHvSFUBjyikrJuZ5cBDKfzEbx85AeknwH3y4HA3g4y",
+      "created_at": "2026-12-29T11:05:43.226396+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "United States",
+      "region": "North America",
+      "administration": "USA-Republican",
+      "positive_aspects_json": "[{\"description\": \"State-organized anti-US rally shows a named public gathering and collective mobilization around national sovereignty.\", \"affected_sdgs\": [16], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"US military strike on Cuba, a sovereign state, threatens civilian lives and undermines the prohibition on the use of force in international relations.\", \"affected_sdgs\": [16, 3], \"violated_rights\": [\"UDHR Article 3\", \"UN Charter Article 2(4)\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Escalation of US-Cuba confrontation risks cascading regional instability, with the article giving no details on casualties, legal basis, or targets.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11343,
       "event_title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
@@ -261646,7 +261692,7 @@
       {
         "country": "United States",
         "count": 78,
-        "total_amount": 97139340
+        "total_amount": 97675560
       },
       {
         "country": "Indonesia",
@@ -261714,8 +261760,8 @@
       },
       {
         "region": "Latin America",
-        "burn_ratio": 0.037,
-        "events": 27
+        "burn_ratio": 0.036,
+        "events": 28
       },
       {
         "region": "Asia",
@@ -261741,8 +261787,8 @@
       },
       {
         "region": "Latin America",
-        "mint_ratio": 0.963,
-        "events": 27
+        "mint_ratio": 0.964,
+        "events": 28
       },
       {
         "region": "North America",
@@ -261783,7 +261829,7 @@
       },
       {
         "date": "2026-12-29",
-        "net_minted": 28291240,
+        "net_minted": 28905740,
         "net_burned": 0
       }
     ],
@@ -261801,7 +261847,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 16,
-        "negative": 291,
+        "negative": 292,
         "event_ids_positive": [
           11234,
           11214,
@@ -261821,6 +261867,8 @@
           11026
         ],
         "event_ids_negative": [
+          11345,
+          11344,
           11343,
           11342,
           11341,
@@ -262110,13 +262158,12 @@
           11028,
           11027,
           11025,
-          11024,
-          11023
+          11024
         ]
       },
       "UDHR": {
         "positive": 10,
-        "negative": 257,
+        "negative": 258,
         "event_ids_positive": [
           11214,
           11184,
@@ -262130,6 +262177,8 @@
           11026
         ],
         "event_ids_negative": [
+          11345,
+          11344,
           11342,
           11341,
           11339,
@@ -262385,8 +262434,7 @@
           11029,
           11028,
           11027,
-          11025,
-          11023
+          11025
         ]
       },
       "ILO": {
@@ -262678,21 +262726,22 @@
       "niche_pct": 61.5,
       "mainstream_pct": 38.5,
       "total_sources_used": 78,
-      "articles_processed": 321
+      "articles_processed": 322
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 321,
-      "pct": 4.4
+      "total_events": 322,
+      "pct": 4.3
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "UN",
-        "count": 8,
+        "count": 9,
         "burn_count": 0,
-        "mint_count": 8,
+        "mint_count": 9,
         "event_ids": [
+          11344,
           11342,
           11341,
           11330,
@@ -262785,10 +262834,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 58,
+        "count": 59,
         "burn_count": 0,
-        "mint_count": 58,
+        "mint_count": 59,
         "event_ids": [
+          11344,
           11343,
           11339,
           11335,
@@ -263055,9 +263105,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 305,
+      "total_mint": 306,
       "direct_action": {
-        "count": 277,
+        "count": 278,
         "pct": 90.8
       },
       "editorial_alarm": {
@@ -263070,9 +263120,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 8989,
+      "total_mint": 8991,
       "direct_action": {
-        "count": 8228,
+        "count": 8230,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -263085,9 +263135,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 77,
+      "citizen": 78,
       "institutional": 244,
-      "citizen_ratio": 0.24,
+      "citizen_ratio": 0.242,
       "daily": [
         {
           "date": "2026-12-23",
@@ -263121,11 +263171,12 @@
         },
         {
           "date": "2026-12-29",
-          "citizen": 11,
-          "institutional": 18
+          "citizen": 12,
+          "institutional": 19
         }
       ],
       "event_ids_citizen": [
+        11344,
         11340,
         11337,
         11334,
@@ -263205,6 +263256,7 @@
         11026
       ],
       "event_ids_institutional": [
+        11345,
         11343,
         11342,
         11341,
@@ -263447,8 +263499,7 @@
         11028,
         11027,
         11025,
-        11024,
-        11023
+        11024
       ]
     }
   }
