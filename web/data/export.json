@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-30T13:04:06.450872+00:00",
-  "total_events": 11400,
+  "generated_at": "2026-12-30T14:06:04.523103+00:00",
+  "total_events": 11401,
   "total_burned": 8236765590,
-  "total_minted": 13217856685,
+  "total_minted": 13223266685,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11401,
+      "event_title": "Ukraine war: Ukrainian strikes kill at least 10 and wound 27 in Russia",
+      "event_url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-des-frappes-ukrainiennes-font-au-moins-10-morts-et-27-blesses-en-russie-a4abf59c-0452-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "event_source": "Ouest-France",
+      "decision": "MINT",
+      "amount_crbn": 5410000,
+      "final_score": -3.35,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Lethal cross-border strikes and a 50-missile barrage outweigh a prisoner exchange and short truce; net negative for civilian protection. | The prisoner exchange and short truce are humanitarian steps with real benefit, but they are small against the lethal cross-border strikes and the large missile barrage that accompanied them. Both sides' actions expose civilians to lethal harm and undermine international humanitarian law. The n",
+      "tx_hash": "5ctNGG6Xc1crwjonDJzPjVjDEgo6DS8AdYZubtdU1h2QtEwH4taFK3TEPz4ndTAhVWosuq7psYn1aWJXHa5K3UEY",
+      "created_at": "2026-12-30T14:05:59.559134+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Ukraine",
+      "region": "Europe",
+      "administration": "Ukraine-Servant of the People",
+      "positive_aspects_json": "[{\"description\": \"Exchange of 350 prisoners between Ukraine and Russia on the same day, a concrete humanitarian step that returns detained people to their families.\", \"affected_sdgs\": [16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"A 48-hour New Year truce takes effect, briefly reducing strikes and civilian exposure to attack.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Ukrainian strikes on Russia's Kursk region kill at least 10 people and wound 27 in the hours before the truce; civilian status is not confirmed in the article.\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 3\", \"UDHR Article 5\", \"Geneva Conventions (IHL) on protection of civilians\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Russia launches more than 50 missiles at Ukraine, escalating the exchange of strikes and putting civilian lives at risk.\", \"affected_sdgs\": [3, 11, 16], \"violated_rights\": [\"UDHR Article 3\", \"Geneva Conventions (IHL) on protection of civilians\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11400,
       "event_title": "Year-end note: The lack of environmental recovery and forest governance reform",
@@ -263015,8 +263038,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.075,
-        "events": 67
+        "burn_ratio": 0.074,
+        "events": 68
       },
       {
         "region": "Latin America",
@@ -263031,14 +263054,14 @@
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 40
+        "events": 39
       }
     ],
     "top_regions_destructive": [
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 40
+        "events": 39
       },
       {
         "region": "MENA",
@@ -263094,7 +263117,7 @@
       },
       {
         "date": "2026-12-30",
-        "net_minted": 33722095,
+        "net_minted": 39132095,
         "net_burned": 0
       }
     ],
@@ -263127,6 +263150,7 @@
           11099
         ],
         "event_ids_negative": [
+          11401,
           11400,
           11399,
           11398,
@@ -263421,8 +263445,7 @@
           11084,
           11083,
           11082,
-          11081,
-          11080
+          11081
         ]
       },
       "UDHR": {
@@ -263438,6 +263461,7 @@
           11106
         ],
         "event_ids_negative": [
+          11401,
           11400,
           11398,
           11397,
@@ -263694,8 +263718,7 @@
           11084,
           11083,
           11082,
-          11081,
-          11080
+          11081
         ]
       },
       "ILO": {
@@ -264093,6 +264116,7 @@
         "burn_count": 0,
         "mint_count": 68,
         "event_ids": [
+          11401,
           11394,
           11391,
           11387,
@@ -264159,8 +264183,7 @@
           11155,
           11147,
           11131,
-          11112,
-          11080
+          11112
         ]
       },
       {
@@ -264221,30 +264244,6 @@
         ]
       },
       {
-        "name": "Tech",
-        "count": 16,
-        "burn_count": 1,
-        "mint_count": 15,
-        "event_ids": [
-          11382,
-          11371,
-          11299,
-          11280,
-          11261,
-          11260,
-          11256,
-          11252,
-          11214,
-          11200,
-          11167,
-          11151,
-          11127,
-          11101,
-          11091,
-          11080
-        ]
-      },
-      {
         "name": "Finance",
         "count": 16,
         "burn_count": 0,
@@ -264266,6 +264265,29 @@
           11113,
           11090,
           11088
+        ]
+      },
+      {
+        "name": "Tech",
+        "count": 15,
+        "burn_count": 1,
+        "mint_count": 14,
+        "event_ids": [
+          11382,
+          11371,
+          11299,
+          11280,
+          11261,
+          11260,
+          11256,
+          11252,
+          11214,
+          11200,
+          11167,
+          11151,
+          11127,
+          11101,
+          11091
         ]
       },
       {
@@ -264292,10 +264314,11 @@
       },
       {
         "name": "Water",
-        "count": 12,
+        "count": 13,
         "burn_count": 1,
-        "mint_count": 11,
+        "mint_count": 12,
         "event_ids": [
+          11401,
           11357,
           11347,
           11337,
@@ -264376,9 +264399,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9045,
+      "total_mint": 9046,
       "direct_action": {
-        "count": 8279,
+        "count": 8280,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -264428,7 +264451,7 @@
         {
           "date": "2026-12-30",
           "citizen": 5,
-          "institutional": 19
+          "institutional": 20
         }
       ],
       "event_ids_citizen": [
@@ -264509,6 +264532,7 @@
         11081
       ],
       "event_ids_institutional": [
+        11401,
         11399,
         11398,
         11397,
@@ -264753,8 +264777,7 @@
         11087,
         11086,
         11085,
-        11082,
-        11080
+        11082
       ]
     }
   }
