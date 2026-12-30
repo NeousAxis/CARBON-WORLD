@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-30T22:06:53.157443+00:00",
-  "total_events": 11416,
+  "generated_at": "2026-12-30T23:04:14.601952+00:00",
+  "total_events": 11417,
   "total_burned": 8236765590,
-  "total_minted": 13228364435,
+  "total_minted": 13228387935,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11417,
+      "event_title": "\"A crisis of rare violence\": Thau lagoon oysters banned from harvest and sale",
+      "event_url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+      "event_source": "Reporterre",
+      "decision": "MINT",
+      "amount_crbn": 23500,
+      "final_score": 1.31,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Protective shellfish ban with health and ecological value, offset by farmer income losses and no fix for root pollution; net score is weak. | The ban is a binding protective measure that safeguards public health and gives visibility to lagoon degradation, which is a net positive in the short term. It carries real",
+      "tx_hash": "4zZW7czvBEDshovKAXm552AP6BA3Hk6vScekDWSC2ZWYL9xW4Xh2kvmMTKY5ju4qGzm7jj4XZQKsVrFYxfVYJoeS",
+      "created_at": "2026-12-30T23:04:09.989683+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "France",
+      "region": "Europe",
+      "administration": "France-Renaissance",
+      "positive_aspects_json": "[{\"description\": \"Prefectoral harvest and sale ban protects consumers from toxic microalgae in shellfish, a binding public-health measure\", \"affected_sdgs\": [3], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Closure signals enforcement against recurring lagoon pollution and creates pressure for water-quality action in the Thau lagoon\", \"affected_sdgs\": [6, 14], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Harvest and sale ban imposes income loss and livelihood insecurity on oyster farmers and related workers\", \"affected_sdgs\": [1, 8], \"violated_rights\": [\"UDHR Article 23\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"The ban is reactive and does not remedy the underlying pollution, so ecosystem degradation of the lagoon continues\", \"affected_sdgs\": [14], \"violated_rights\": [], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "editorial_alarm",
+      "amount_index": 35200
+    },
     {
       "id": 11416,
       "event_title": "What birds teach us about Colombia's dry forest recovery after fire",
@@ -263333,6 +263356,11 @@
         "total_amount": 1694300
       },
       {
+        "country": "France",
+        "count": 9,
+        "total_amount": 1735200
+      },
+      {
         "country": "Japan",
         "count": 9,
         "total_amount": 3358100
@@ -263341,11 +263369,6 @@
         "country": "Israel",
         "count": 9,
         "total_amount": 1393400
-      },
-      {
-        "country": "Germany",
-        "count": 9,
-        "total_amount": 761040
       }
     ],
     "top_countries_burn": [
@@ -263378,8 +263401,8 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.076,
-        "events": 66
+        "burn_ratio": 0.075,
+        "events": 67
       },
       {
         "region": "Africa",
@@ -263462,7 +263485,7 @@
       },
       {
         "date": "2026-12-30",
-        "net_minted": 44229845,
+        "net_minted": 44253345,
         "net_burned": 0
       }
     ],
@@ -263480,7 +263503,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 10,
-        "negative": 292,
+        "negative": 293,
         "event_ids_positive": [
           11358,
           11234,
@@ -263494,6 +263517,7 @@
           11106
         ],
         "event_ids_negative": [
+          11417,
           11416,
           11415,
           11414,
@@ -263790,7 +263814,7 @@
       },
       "UDHR": {
         "positive": 7,
-        "negative": 251,
+        "negative": 252,
         "event_ids_positive": [
           11358,
           11214,
@@ -263801,6 +263825,7 @@
           11106
         ],
         "event_ids_negative": [
+          11417,
           11415,
           11414,
           11413,
@@ -264223,7 +264248,7 @@
       },
       "PB": {
         "positive": 5,
-        "negative": 77,
+        "negative": 78,
         "event_ids_positive": [
           11214,
           11156,
@@ -264232,6 +264257,7 @@
           11106
         ],
         "event_ids_negative": [
+          11417,
           11416,
           11400,
           11395,
@@ -264313,14 +264339,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 55.6,
-      "mainstream_pct": 44.4,
-      "total_sources_used": 72,
-      "articles_processed": 316
+      "niche_pct": 56.2,
+      "mainstream_pct": 43.8,
+      "total_sources_used": 73,
+      "articles_processed": 317
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 316,
+      "total_events": 317,
       "pct": 4.4
     },
     "active_partners_7d": [],
@@ -264662,10 +264688,11 @@
       },
       {
         "name": "Agriculture",
-        "count": 11,
+        "count": 12,
         "burn_count": 0,
-        "mint_count": 11,
+        "mint_count": 12,
         "event_ids": [
+          11417,
           11397,
           11370,
           11356,
@@ -264711,14 +264738,14 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 306,
+      "total_mint": 307,
       "direct_action": {
         "count": 276,
-        "pct": 90.2
+        "pct": 89.9
       },
       "editorial_alarm": {
-        "count": 16,
-        "pct": 5.2
+        "count": 17,
+        "pct": 5.5
       },
       "untyped": {
         "count": 14,
@@ -264726,13 +264753,13 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9061,
+      "total_mint": 9062,
       "direct_action": {
         "count": 8294,
         "pct": 91.5
       },
       "editorial_alarm": {
-        "count": 645,
+        "count": 646,
         "pct": 7.1
       },
       "untyped": {
@@ -264741,9 +264768,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 68,
+      "citizen": 69,
       "institutional": 248,
-      "citizen_ratio": 0.215,
+      "citizen_ratio": 0.218,
       "daily": [
         {
           "date": "2026-12-24",
@@ -264777,11 +264804,12 @@
         },
         {
           "date": "2026-12-30",
-          "citizen": 7,
+          "citizen": 8,
           "institutional": 33
         }
       ],
       "event_ids_citizen": [
+        11417,
         11416,
         11402,
         11400,
