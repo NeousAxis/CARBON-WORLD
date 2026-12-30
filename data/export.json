@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-30T04:05:27.748480+00:00",
-  "total_events": 11388,
+  "generated_at": "2026-12-30T06:03:34.727091+00:00",
+  "total_events": 11389,
   "total_burned": 8236765590,
-  "total_minted": 13203792285,
+  "total_minted": 13203794785,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11389,
+      "event_title": "Hands off Cuba! CLOC-Caribbean region of La Via Campesina calls to unite in solidarity with Cuba",
+      "event_url": "https://viacampesina.org/en/2026/12/hands-off-cuba-cloc-caribbean-region-of-la-via-campesina-calls-to-unite-in-solidarity-with-cuba/",
+      "event_source": "La Via Campesina",
+      "decision": "MINT",
+      "amount_crbn": 2500,
+      "final_score": 0.95,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Valid solidarity declaration, weak evidence. Final 0.95 falls under the <=4 MINT rule, so the literal threshold yields MINT despite mildly positive score. | A named regional peasant network issues a solidarity declaration. The consciousness act is real but thin: it contains no concrete action, measurable particip",
+      "tx_hash": "5gTgPJZ8XCkpmSZmPei33pQBBy3y7hozwrj17dXtBNMS2fawStHAijocCWkfGkU27ZQwyxzApRvMFZRWqTakC6kK",
+      "created_at": "2026-12-30T06:03:30.069553+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Named peasant-movement network (CLOC-Caribbean / La Via Campesina) publishes a public solidarity declaration, supporting cross-border collective action among rural and food-sovereignty organizations.\", \"affected_sdgs\": [2, 16, 17], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The statement is one-sided political denunciation of U.S. policy, with no verifiable detail on the specific 'provocation' cited, which limits its informational value and risks polarizing debate.\", \"affected_sdgs\": [16], \"violated_rights\": [], \"magnitude\": 2, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 2260
+    },
     {
       "id": 11388,
       "event_title": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
@@ -262680,8 +262703,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 86,
-        "total_amount": 105594680
+        "count": 85,
+        "total_amount": 105546880
       },
       {
         "country": "Indonesia",
@@ -262694,14 +262717,14 @@
         "total_amount": 1544750
       },
       {
-        "country": "Switzerland",
-        "count": 10,
-        "total_amount": 1851000
-      },
-      {
         "country": "Japan",
         "count": 9,
         "total_amount": 3769800
+      },
+      {
+        "country": "Germany",
+        "count": 9,
+        "total_amount": 761040
       }
     ],
     "top_countries_burn": [
@@ -262739,18 +262762,18 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.071,
-        "events": 70
+        "burn_ratio": 0.072,
+        "events": 69
       },
       {
         "region": "Latin America",
-        "burn_ratio": 0.036,
-        "events": 28
+        "burn_ratio": 0.037,
+        "events": 27
       },
       {
         "region": "North America",
         "burn_ratio": 0.033,
-        "events": 92
+        "events": 91
       },
       {
         "region": "Asia",
@@ -262777,12 +262800,12 @@
       {
         "region": "North America",
         "mint_ratio": 0.967,
-        "events": 92
+        "events": 91
       },
       {
         "region": "Latin America",
-        "mint_ratio": 0.964,
-        "events": 28
+        "mint_ratio": 0.963,
+        "events": 27
       }
     ],
     "supply_trend_7d": [
@@ -262818,7 +262841,7 @@
       },
       {
         "date": "2026-12-30",
-        "net_minted": 19657695,
+        "net_minted": 19660195,
         "net_burned": 0
       }
     ],
@@ -262835,8 +262858,8 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 13,
-        "negative": 301,
+        "positive": 12,
+        "negative": 299,
         "event_ids_positive": [
           11358,
           11234,
@@ -262849,10 +262872,10 @@
           11111,
           11106,
           11099,
-          11067,
-          11061
+          11067
         ],
         "event_ids_negative": [
+          11389,
           11388,
           11387,
           11386,
@@ -263150,15 +263173,12 @@
           11069,
           11068,
           11066,
-          11065,
-          11064,
-          11063,
-          11062
+          11065
         ]
       },
       "UDHR": {
         "positive": 8,
-        "negative": 263,
+        "negative": 261,
         "event_ids_positive": [
           11358,
           11214,
@@ -263170,6 +263190,7 @@
           11067
         ],
         "event_ids_negative": [
+          11389,
           11387,
           11386,
           11385,
@@ -263429,10 +263450,7 @@
           11069,
           11068,
           11066,
-          11065,
-          11064,
-          11063,
-          11062
+          11065
         ]
       },
       "ILO": {
@@ -263577,7 +263595,7 @@
       },
       "Animal": {
         "positive": 6,
-        "negative": 27,
+        "negative": 26,
         "event_ids_positive": [
           11234,
           11214,
@@ -263612,13 +263630,12 @@
           11100,
           11094,
           11077,
-          11072,
-          11063
+          11072
         ]
       },
       "PB": {
-        "positive": 8,
-        "negative": 79,
+        "positive": 7,
+        "negative": 78,
         "event_ids_positive": [
           11214,
           11156,
@@ -263626,8 +263643,7 @@
           11111,
           11106,
           11099,
-          11067,
-          11061
+          11067
         ],
         "event_ids_negative": [
           11378,
@@ -263707,20 +263723,19 @@
           11077,
           11076,
           11074,
-          11072,
-          11062
+          11072
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 59.0,
-      "mainstream_pct": 41.0,
-      "total_sources_used": 78,
-      "articles_processed": 328
+      "niche_pct": 57.9,
+      "mainstream_pct": 42.1,
+      "total_sources_used": 76,
+      "articles_processed": 325
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 328,
+      "total_events": 325,
       "pct": 4.3
     },
     "active_partners_7d": [],
@@ -263971,31 +263986,6 @@
         ]
       },
       {
-        "name": "Tech",
-        "count": 17,
-        "burn_count": 1,
-        "mint_count": 16,
-        "event_ids": [
-          11382,
-          11371,
-          11299,
-          11280,
-          11261,
-          11260,
-          11256,
-          11252,
-          11214,
-          11200,
-          11167,
-          11151,
-          11127,
-          11101,
-          11091,
-          11080,
-          11062
-        ]
-      },
-      {
         "name": "Finance",
         "count": 17,
         "burn_count": 0,
@@ -264018,6 +264008,30 @@
           11090,
           11088,
           11079
+        ]
+      },
+      {
+        "name": "Tech",
+        "count": 16,
+        "burn_count": 1,
+        "mint_count": 15,
+        "event_ids": [
+          11382,
+          11371,
+          11299,
+          11280,
+          11261,
+          11260,
+          11256,
+          11252,
+          11214,
+          11200,
+          11167,
+          11151,
+          11127,
+          11101,
+          11091,
+          11080
         ]
       },
       {
@@ -264046,8 +264060,8 @@
       },
       {
         "name": "Water",
-        "count": 13,
-        "burn_count": 2,
+        "count": 12,
+        "burn_count": 1,
         "mint_count": 11,
         "event_ids": [
           11357,
@@ -264061,15 +264075,14 @@
           11183,
           11157,
           11111,
-          11108,
-          11061
+          11108
         ]
       },
       {
         "name": "Agriculture",
-        "count": 12,
+        "count": 11,
         "burn_count": 0,
-        "mint_count": 12,
+        "mint_count": 11,
         "event_ids": [
           11370,
           11356,
@@ -264081,20 +264094,19 @@
           11159,
           11154,
           11135,
-          11077,
-          11063
+          11077
         ]
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 13,
+      "total_burn": 12,
       "direct_action": {
         "count": 11,
-        "pct": 84.6
+        "pct": 91.7
       },
       "editorial_consciousness": {
-        "count": 2,
-        "pct": 15.4
+        "count": 1,
+        "pct": 8.3
       },
       "untyped": {
         "count": 0,
@@ -264117,10 +264129,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 315,
+      "total_mint": 313,
       "direct_action": {
-        "count": 284,
-        "pct": 90.2
+        "count": 282,
+        "pct": 90.1
       },
       "editorial_alarm": {
         "count": 17,
@@ -264128,13 +264140,13 @@
       },
       "untyped": {
         "count": 14,
-        "pct": 4.4
+        "pct": 4.5
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9033,
+      "total_mint": 9034,
       "direct_action": {
-        "count": 8268,
+        "count": 8269,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -264148,8 +264160,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 78,
-      "institutional": 250,
-      "citizen_ratio": 0.238,
+      "institutional": 247,
+      "citizen_ratio": 0.24,
       "daily": [
         {
           "date": "2026-12-24",
@@ -264183,11 +264195,12 @@
         },
         {
           "date": "2026-12-30",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 11
         }
       ],
       "event_ids_citizen": [
+        11389,
         11381,
         11376,
         11374,
@@ -264264,8 +264277,7 @@
         11071,
         11070,
         11069,
-        11067,
-        11061
+        11067
       ],
       "event_ids_institutional": [
         11388,
@@ -264514,10 +264526,7 @@
         11073,
         11068,
         11066,
-        11065,
-        11064,
-        11063,
-        11062
+        11065
       ]
     }
   }
