@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-31T19:02:47.567088+00:00",
-  "total_events": 11462,
+  "generated_at": "2026-12-31T20:03:18.819409+00:00",
+  "total_events": 11463,
   "total_burned": 8237565590,
-  "total_minted": 13268614155,
+  "total_minted": 13269029155,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11463,
+      "event_title": "Why Vladimir Putin is sparing Finland after missile fell in its airspace",
+      "event_url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+      "event_source": "Le Monde International",
+      "decision": "MINT",
+      "amount_crbn": 415000,
+      "final_score": -1.8,
+      "confidence": 7,
+      "justification": "[Analyst A judged it not actionable; Analyst B's verdict applied] Mixed diplomacy: a brief apology to Finland is outweighed by denying the Polish drone's origin and reportedly seeking to divide NATO. | The apology is a modest de-escalatory step toward Finland, but it is paired with a denial of responsibility for the Polish drone incident and a reported strategy to fracture NATO cohesion. The net effect is a pattern of selective diplomacy that weakens accountability and regional security. The jud",
+      "tx_hash": "5E92ihDq8imVdaYttGoxe9o3MyCDjqBCXwBVpE96FWdG74eMpaYxFv2pHXtPZtR2XFhni2dXLWpq8QxRG1XEDJHJ",
+      "created_at": "2026-12-31T20:03:14.063523+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Russia",
+      "region": "Europe",
+      "administration": "Russia-United Russia",
+      "positive_aspects_json": "[{\"description\": \"Putin's public apology to Finnish President Stubb for the missile overflight de-escalates a direct bilateral dispute and signals diplomatic channels remain open.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Denial of Russian origin for the drone that crashed in Poland, and the reported aim of dividing NATO members, undermines accountability and erodes trust in collective security among neighbouring states.\", \"affected_sdgs\": [16], \"violated_rights\": [], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 41500
+    },
     {
       "id": 11462,
       "event_title": "Anxiety over the fate of Javan gibbons amid the Gede Pangrango geothermal project",
@@ -264396,14 +264419,14 @@
         "total_amount": 2493100
       },
       {
+        "country": "Russia",
+        "count": 9,
+        "total_amount": 5865750
+      },
+      {
         "country": "Germany",
         "count": 9,
         "total_amount": 812240
-      },
-      {
-        "country": "Switzerland",
-        "count": 9,
-        "total_amount": 1943000
       }
     ],
     "top_countries_burn": [
@@ -264431,8 +264454,8 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.058,
-        "events": 69
+        "burn_ratio": 0.057,
+        "events": 70
       },
       {
         "region": "North America",
@@ -264452,7 +264475,7 @@
       {
         "region": "Africa",
         "burn_ratio": 0.0,
-        "events": 17
+        "events": 16
       }
     ],
     "top_regions_destructive": [
@@ -264469,7 +264492,7 @@
       {
         "region": "Africa",
         "mint_ratio": 1.0,
-        "events": 17
+        "events": 16
       },
       {
         "region": "Latin America",
@@ -264515,7 +264538,7 @@
       },
       {
         "date": "2026-12-31",
-        "net_minted": 40226220,
+        "net_minted": 40641220,
         "net_burned": 800000
       }
     ],
@@ -264546,6 +264569,7 @@
           11148
         ],
         "event_ids_negative": [
+          11463,
           11462,
           11461,
           11460,
@@ -264848,13 +264872,12 @@
           11141,
           11140,
           11139,
-          11138,
-          11137
+          11138
         ]
       },
       "UDHR": {
         "positive": 5,
-        "negative": 268,
+        "negative": 267,
         "event_ids_positive": [
           11442,
           11358,
@@ -265129,8 +265152,7 @@
           11141,
           11140,
           11139,
-          11138,
-          11137
+          11138
         ]
       },
       "ILO": {
@@ -265164,7 +265186,7 @@
       },
       "CRC": {
         "positive": 3,
-        "negative": 46,
+        "negative": 45,
         "event_ids_positive": [
           11358,
           11184,
@@ -265215,13 +265237,12 @@
           11181,
           11145,
           11141,
-          11139,
-          11137
+          11139
         ]
       },
       "UNDRIP": {
         "positive": 1,
-        "negative": 41,
+        "negative": 40,
         "event_ids_positive": [
           11426
         ],
@@ -265265,8 +265286,7 @@
           11173,
           11159,
           11157,
-          11154,
-          11137
+          11154
         ]
       },
       "Animal": {
@@ -265491,10 +265511,11 @@
       },
       {
         "name": "NATO",
-        "count": 3,
+        "count": 4,
         "burn_count": 0,
-        "mint_count": 3,
+        "mint_count": 4,
         "event_ids": [
+          11463,
           11396,
           11354,
           11212
@@ -265533,10 +265554,11 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 72,
+        "count": 73,
         "burn_count": 0,
-        "mint_count": 72,
+        "mint_count": 73,
         "event_ids": [
+          11463,
           11460,
           11452,
           11449,
@@ -265817,9 +265839,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9104,
+      "total_mint": 9105,
       "direct_action": {
-        "count": 8334,
+        "count": 8335,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -265869,7 +265891,7 @@
         {
           "date": "2026-12-31",
           "citizen": 9,
-          "institutional": 36
+          "institutional": 37
         }
       ],
       "event_ids_citizen": [
@@ -265944,6 +265966,7 @@
         11138
       ],
       "event_ids_institutional": [
+        11463,
         11462,
         11461,
         11460,
@@ -266199,8 +266222,7 @@
         11143,
         11142,
         11141,
-        11139,
-        11137
+        11139
       ]
     }
   }
