@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-31T11:03:34.748262+00:00",
-  "total_events": 11442,
+  "generated_at": "2026-12-31T12:03:25.518096+00:00",
+  "total_events": 11443,
   "total_burned": 8237565590,
-  "total_minted": 13246785425,
+  "total_minted": 13252825425,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11443,
+      "event_title": "Guterres praises UN force in Lebanon as its mandate ends",
+      "event_url": "https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends",
+      "event_source": "Al-Monitor (Middle East)",
+      "decision": "MINT",
+      "amount_crbn": 6040000,
+      "final_score": -2.45,
+      "confidence": 7,
+      "justification": "Mandate expiration risks destabilizing a volatile region, outweighing historical contributions. | The praise for UNIFIL's historical contributions underscores its positive impact on peace and security (SDG 16), aligning with human rights frameworks. However, the expiration of its mandate without a clear successor risks destabilizing the region, violating the right to life and security (UDHR Article 3) and undermining long-term peace efforts. The negative aspect outweighs the positive due to the ",
+      "tx_hash": "4pzPnjgRLxVCqmBgsJ25xx5XgeqSChEbXHSRQkwCMXXSzoR2YKhGhoQHPa1PVWjBQixPpzMuB58iH3ANgntCm9HJ",
+      "created_at": "2026-12-31T12:03:20.824212+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"UN Secretary-General praises UNIFIL's 48-year peacekeeping mission in Lebanon, acknowledging its role in saving lives and maintaining stability under dangerous conditions.\", \"affected_sdgs\": [16, 17], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Mandate expiration of UNIFIL without renewal or replacement, potentially leaving a security vacuum in a volatile region and undermining long-term peace efforts.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 8, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 604000
+    },
     {
       "id": 11442,
       "event_title": "Long-Abandoned Mines May Finally Get Cleaned Up Under New EPA Program",
@@ -263927,8 +263950,8 @@
       },
       {
         "country": "Indonesia",
-        "count": 12,
-        "total_amount": 1762300
+        "count": 11,
+        "total_amount": 1612300
       },
       {
         "country": "France",
@@ -263941,9 +263964,9 @@
         "total_amount": 1943000
       },
       {
-        "country": "Germany",
+        "country": "Japan",
         "count": 9,
-        "total_amount": 776040
+        "total_amount": 3188100
       }
     ],
     "top_countries_burn": [
@@ -263976,8 +263999,8 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.09,
-        "events": 67
+        "burn_ratio": 0.077,
+        "events": 65
       },
       {
         "region": "North America",
@@ -263987,7 +264010,7 @@
       {
         "region": "Asia",
         "burn_ratio": 0.0,
-        "events": 41
+        "events": 40
       },
       {
         "region": "Latin America",
@@ -264004,7 +264027,7 @@
       {
         "region": "Asia",
         "mint_ratio": 1.0,
-        "events": 41
+        "events": 40
       },
       {
         "region": "Latin America",
@@ -264060,7 +264083,7 @@
       },
       {
         "date": "2026-12-31",
-        "net_minted": 18397490,
+        "net_minted": 24437490,
         "net_burned": 800000
       }
     ],
@@ -264077,8 +264100,8 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 11,
-        "negative": 297,
+        "positive": 10,
+        "negative": 296,
         "event_ids_positive": [
           11442,
           11430,
@@ -264089,10 +264112,10 @@
           11184,
           11156,
           11148,
-          11125,
-          11122
+          11125
         ],
         "event_ids_negative": [
+          11443,
           11441,
           11440,
           11439,
@@ -264387,23 +264410,21 @@
           11128,
           11127,
           11126,
-          11124,
-          11123,
-          11121
+          11124
         ]
       },
       "UDHR": {
-        "positive": 6,
-        "negative": 260,
+        "positive": 5,
+        "negative": 259,
         "event_ids_positive": [
           11442,
           11358,
           11214,
           11184,
-          11148,
-          11122
+          11148
         ],
         "event_ids_negative": [
+          11443,
           11441,
           11440,
           11439,
@@ -264661,9 +264682,7 @@
           11130,
           11129,
           11127,
-          11124,
-          11123,
-          11121
+          11124
         ]
       },
       "ILO": {
@@ -264754,7 +264773,7 @@
       },
       "UNDRIP": {
         "positive": 1,
-        "negative": 40,
+        "negative": 39,
         "event_ids_positive": [
           11426
         ],
@@ -264797,13 +264816,12 @@
           11159,
           11157,
           11154,
-          11137,
-          11121
+          11137
         ]
       },
       "Animal": {
         "positive": 6,
-        "negative": 25,
+        "negative": 24,
         "event_ids_positive": [
           11442,
           11430,
@@ -264836,13 +264854,12 @@
           11174,
           11166,
           11154,
-          11149,
-          11123
+          11149
         ]
       },
       "PB": {
         "positive": 5,
-        "negative": 78,
+        "negative": 77,
         "event_ids_positive": [
           11442,
           11430,
@@ -264927,30 +264944,30 @@
           11140,
           11130,
           11128,
-          11127,
-          11123
+          11127
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 58.1,
-      "mainstream_pct": 41.9,
-      "total_sources_used": 74,
-      "articles_processed": 322
+      "niche_pct": 57.5,
+      "mainstream_pct": 42.5,
+      "total_sources_used": 73,
+      "articles_processed": 320
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 322,
-      "pct": 4.3
+      "total_events": 320,
+      "pct": 4.4
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "UN",
-        "count": 18,
+        "count": 19,
         "burn_count": 0,
-        "mint_count": 18,
+        "mint_count": 19,
         "event_ids": [
+          11443,
           11418,
           11415,
           11404,
@@ -265137,9 +265154,9 @@
       },
       {
         "name": "Energy",
-        "count": 22,
+        "count": 21,
         "burn_count": 0,
-        "mint_count": 22,
+        "mint_count": 21,
         "event_ids": [
           11393,
           11377,
@@ -265161,8 +265178,7 @@
           11193,
           11180,
           11177,
-          11127,
-          11121
+          11127
         ]
       },
       {
@@ -265298,9 +265314,9 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 11,
+      "total_burn": 10,
       "direct_action": {
-        "count": 11,
+        "count": 10,
         "pct": 100.0
       },
       "editorial_consciousness": {
@@ -265328,10 +265344,10 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 311,
+      "total_mint": 310,
       "direct_action": {
-        "count": 282,
-        "pct": 90.7
+        "count": 281,
+        "pct": 90.6
       },
       "editorial_alarm": {
         "count": 15,
@@ -265343,9 +265359,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9084,
+      "total_mint": 9085,
       "direct_action": {
-        "count": 8316,
+        "count": 8317,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -265358,9 +265374,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 70,
+      "citizen": 68,
       "institutional": 252,
-      "citizen_ratio": 0.217,
+      "citizen_ratio": 0.212,
       "daily": [
         {
           "date": "2026-12-25",
@@ -265395,7 +265411,7 @@
         {
           "date": "2026-12-31",
           "citizen": 5,
-          "institutional": 20
+          "institutional": 21
         }
       ],
       "event_ids_citizen": [
@@ -265466,11 +265482,10 @@
         11138,
         11134,
         11130,
-        11127,
-        11122,
-        11121
+        11127
       ],
       "event_ids_institutional": [
+        11443,
         11441,
         11439,
         11438,
@@ -265721,8 +265736,7 @@
         11128,
         11126,
         11125,
-        11124,
-        11123
+        11124
       ]
     }
   }
