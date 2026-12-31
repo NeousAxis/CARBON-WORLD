@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-31T21:05:37.783282+00:00",
-  "total_events": 11467,
-  "total_burned": 8237565590,
-  "total_minted": 13270369555,
+  "generated_at": "2026-12-31T22:03:25.775315+00:00",
+  "total_events": 11469,
+  "total_burned": 8237715590,
+  "total_minted": 13270519555,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11469,
+      "event_title": "Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation",
+      "event_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "event_source": "Good News Network",
+      "decision": "BURN",
+      "amount_crbn": 150000,
+      "final_score": 3.87,
+      "confidence": 8,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=BURN/B=NEUTRAL -> BURN (human chose this in 89% of 85 past reviews)] Voluntary landowner commitments create protected areas, directly safeguarding biodiversity and ecosystem rights. | The voluntary conservation effort significantly advances biodiversity protection (SDGs 13-15) and community engagement (SDG 17), with high magnitude due to the region's ecological uniqueness. However, the lack of legal safeguards and potential oversight of indige",
+      "tx_hash": "3J2gKZtkFP3PxsHWkcdMA2m7ttpbmKgJFRUbkC7zitpXsMsA1r2kf8DAtzWDnUS6Qmv577TzDSrQTJqitmZQ1SRb",
+      "created_at": "2026-12-31T22:03:20.867209+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "South Africa",
+      "region": "Africa",
+      "administration": "South Africa-ANC",
+      "positive_aspects_json": "[{\"description\": \"Private landowners in South Africa voluntarily commit their properties to conservation, creating new protected areas in a biodiversity hotspot with high endemism (70% of 9,500 plant species unique to the region).\", \"affected_sdgs\": [13, 14, 15], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}, {\"description\": \"Citizen-led conservation action demonstrates community stewardship and raises public awareness about biodiversity protection.\", \"affected_sdgs\": [11, 12, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Voluntary commitments may lack legal enforceability, risking future land-use changes if economic pressures arise.\", \"affected_sdgs\": [15], \"violated_rights\": [], \"magnitude\": 3, \"frameworks\": [\"SDG\"]}, {\"description\": \"Potential exclusion of indigenous communities from land management decisions, despite their historical ties to the region.\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UNDRIP\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UNDRIP\"]}]",
+      "burn_subtype": "direct_action",
+      "mint_subtype": null,
+      "amount_index": 604000
+    },
+    {
+      "id": 11468,
+      "event_title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "event_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "event_source": "Al Jazeera",
+      "decision": "MINT",
+      "amount_crbn": 150000,
+      "final_score": 0.93,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] UN condemnation is positive but lacks enforceable action, risking impunity and undermining long-term protections. | The UN's condemnation of the drone strike aligns with critical human rights frameworks, particularly press freedom and civilian protection, but its reactive and non-binding nature weakens its ethical weight. The lack of enforceable follow-up risks normalizing impu",
+      "tx_hash": "3H5ukt1pqUAALqK8jDkc1dxL1csXBcpTpCpzyFG2uJ7b6nTDnGt6TXqaWkSR37tSBqF9kFXGfRDN5Co6hAHqie1f",
+      "created_at": "2026-12-31T22:03:18.693153+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": null,
+      "region": null,
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"UN publicly condemns the killing of a journalist, reinforcing international norms on press freedom and protection of civilians in conflict zones.\", \"affected_sdgs\": [16], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The condemnation is reactive to an already occurred violation (killing of a journalist), rather than preventive or enforceable action, limiting its immediate impact on protecting future rights.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 19\", \"UDHR Article 3\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"No concrete accountability measures (e.g., sanctions, investigations) are announced, risking impunity for the perpetrators and undermining the deterrent effect of the condemnation.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 8\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 11467,
       "event_title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
@@ -264533,6 +264579,11 @@
         "total_amount": 300000
       },
       {
+        "country": "South Africa",
+        "count": 1,
+        "total_amount": 150000
+      },
+      {
         "country": "Montenegro",
         "count": 1,
         "total_amount": 150000
@@ -264550,6 +264601,11 @@
         "events": 70
       },
       {
+        "region": "Africa",
+        "burn_ratio": 0.056,
+        "events": 18
+      },
+      {
         "region": "North America",
         "burn_ratio": 0.031,
         "events": 98
@@ -264563,11 +264619,6 @@
         "region": "Asia",
         "burn_ratio": 0.0,
         "events": 41
-      },
-      {
-        "region": "Africa",
-        "burn_ratio": 0.0,
-        "events": 17
       }
     ],
     "top_regions_destructive": [
@@ -264582,11 +264633,6 @@
         "events": 41
       },
       {
-        "region": "Africa",
-        "mint_ratio": 1.0,
-        "events": 17
-      },
-      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 6
@@ -264595,6 +264641,11 @@
         "region": "MENA",
         "mint_ratio": 1.0,
         "events": 17
+      },
+      {
+        "region": "North America",
+        "mint_ratio": 0.969,
+        "events": 98
       }
     ],
     "supply_trend_7d": [
@@ -264630,8 +264681,8 @@
       },
       {
         "date": "2026-12-31",
-        "net_minted": 41981620,
-        "net_burned": 800000
+        "net_minted": 42131620,
+        "net_burned": 950000
       }
     ],
     "event_of_the_day": {
@@ -264647,9 +264698,10 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 9,
-        "negative": 308,
+        "positive": 10,
+        "negative": 309,
         "event_ids_positive": [
+          11469,
           11442,
           11430,
           11426,
@@ -264661,6 +264713,7 @@
           11148
         ],
         "event_ids_negative": [
+          11468,
           11467,
           11466,
           11465,
@@ -264973,7 +265026,7 @@
       },
       "UDHR": {
         "positive": 5,
-        "negative": 271,
+        "negative": 272,
         "event_ids_positive": [
           11442,
           11358,
@@ -264982,6 +265035,7 @@
           11148
         ],
         "event_ids_negative": [
+          11468,
           11467,
           11466,
           11465,
@@ -265341,9 +265395,10 @@
         ]
       },
       "UNDRIP": {
-        "positive": 1,
+        "positive": 2,
         "negative": 40,
         "event_ids_positive": [
+          11469,
           11426
         ],
         "event_ids_negative": [
@@ -265390,9 +265445,10 @@
         ]
       },
       "Animal": {
-        "positive": 5,
+        "positive": 6,
         "negative": 28,
         "event_ids_positive": [
+          11469,
           11442,
           11430,
           11234,
@@ -265431,9 +265487,10 @@
         ]
       },
       "PB": {
-        "positive": 4,
+        "positive": 5,
         "negative": 83,
         "event_ids_positive": [
+          11469,
           11442,
           11430,
           11214,
@@ -265530,21 +265587,22 @@
       "niche_pct": 54.9,
       "mainstream_pct": 45.1,
       "total_sources_used": 71,
-      "articles_processed": 330
+      "articles_processed": 332
     },
     "cache_hit_rate_7d": {
       "hits": 13,
-      "total_events": 330,
+      "total_events": 332,
       "pct": 3.9
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
       {
         "name": "UN",
-        "count": 20,
+        "count": 21,
         "burn_count": 0,
-        "mint_count": 20,
+        "mint_count": 21,
         "event_ids": [
+          11468,
           11457,
           11443,
           11418,
@@ -265900,9 +265958,9 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 9,
+      "total_burn": 10,
       "direct_action": {
-        "count": 9,
+        "count": 10,
         "pct": 100.0
       },
       "editorial_consciousness": {
@@ -265915,9 +265973,9 @@
       }
     },
     "burn_composition_all_time": {
-      "total_burn": 2350,
+      "total_burn": 2351,
       "direct_action": {
-        "count": 2094,
+        "count": 2095,
         "pct": 89.1
       },
       "editorial_consciousness": {
@@ -265930,9 +265988,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 321,
+      "total_mint": 322,
       "direct_action": {
-        "count": 292,
+        "count": 293,
         "pct": 91.0
       },
       "editorial_alarm": {
@@ -265945,9 +266003,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9109,
+      "total_mint": 9110,
       "direct_action": {
-        "count": 8339,
+        "count": 8340,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -265960,9 +266018,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 70,
-      "institutional": 260,
-      "citizen_ratio": 0.212,
+      "citizen": 71,
+      "institutional": 261,
+      "citizen_ratio": 0.214,
       "daily": [
         {
           "date": "2026-12-25",
@@ -265996,11 +266054,12 @@
         },
         {
           "date": "2026-12-31",
-          "citizen": 10,
-          "institutional": 40
+          "citizen": 11,
+          "institutional": 41
         }
       ],
       "event_ids_citizen": [
+        11469,
         11466,
         11454,
         11450,
@@ -266073,6 +266132,7 @@
         11138
       ],
       "event_ids_institutional": [
+        11468,
         11467,
         11465,
         11464,
