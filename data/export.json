@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-12-31T06:05:00.272736+00:00",
-  "total_events": 11426,
+  "generated_at": "2026-12-31T07:06:17.210017+00:00",
+  "total_events": 11428,
   "total_burned": 8236915590,
-  "total_minted": 13235041725,
+  "total_minted": 13235258725,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11428,
+      "event_title": "Our Plan for Germany: the Greens face the post-Ampel era",
+      "event_url": "https://www.greeneuropeanjournal.eu/unser-plan-fur-deutschland-les-verts-face-a-lapres-ampel/",
+      "event_source": "Green European Journal",
+      "decision": "MINT",
+      "amount_crbn": 42000,
+      "final_score": 1.05,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Low-confidence platform publication, net score 1.05; by the literal rule (final_score <= 4 maps to MINT) it is MINT, though the substance is only mildly positive. | The article is a political party's policy platform published in an outlet with editorial weight, so it qualifies as a manifesto-type act. It proposes",
+      "tx_hash": "4dgyXnW9XEetNLft55kvrEJrH5TaeGmP3NKjL9cNd16NMc3hQxy32B4DZks2msGavSxU2Nx8oViBrWnzgrCNYW1m",
+      "created_at": "2026-12-31T07:06:12.574555+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Germany",
+      "region": "Europe",
+      "administration": "Germany-CDU",
+      "positive_aspects_json": "[{\"description\": \"Green party publishes a policy plan for state reform and green growth as a platform for post-Ampel Germany, a named-actor manifesto-style proposal.\", \"affected_sdgs\": [9, 13, 16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
+    {
+      "id": 11427,
+      "event_title": "Guy Parmelin defends his position in customs negotiations",
+      "event_url": "https://www.letemps.ch/suisse/guy-parmelin-defend-sa-position-dans-les-negociations-douanieres",
+      "event_source": "Le Temps (CH)",
+      "decision": "MINT",
+      "amount_crbn": 175000,
+      "final_score": -1.48,
+      "confidence": 6,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Institutional transparency flaws outweigh the economic benefits of the tariff negotiation. | The negotiation outcome is a net positive for economic stability and international trade (SDGs 8, 9, 17), but the process was marred by institutional weaknesses and transparency issues. The lack of clarity in the roles of private sector representatives and potential conflicts of interes",
+      "tx_hash": "3E4LAU2PYK8m8yhhBDmpwKDN9oKcZune2tqaaWZkAYVsBVA1cec3rLj4jyeVHJr9kyX3my5fBEvrVah67GUemWU2",
+      "created_at": "2026-12-31T07:06:10.455575+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Switzerland",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Swiss government successfully negotiated a reduced tariff rate of 15% with the U.S., avoiding a higher 39% tariff proposed by the previous U.S. administration.\", \"affected_sdgs\": [8, 9, 17], \"magnitude\": 5, \"frameworks\": [\"SDG\"]}, {\"description\": \"Government assumes responsibility for the negotiations, demonstrating accountability in institutional processes.\", \"affected_sdgs\": [16], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Parliamentary report highlights institutional gaps and unclear roles of economic representatives in the negotiations, potentially undermining transparency and public trust.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Potential conflicts of interest and violations of functional secrecy in the negotiation process, as noted in related reports.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 10\", \"UDHR Article 21\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 424000
+    },
     {
       "id": 11426,
       "event_title": "Demystifying El Niño: Putting Knowledge in the Hands of Farmers and Eaters",
@@ -263568,14 +263614,14 @@
         "total_amount": 3488100
       },
       {
+        "country": "Germany",
+        "count": 9,
+        "total_amount": 776040
+      },
+      {
         "country": "France",
         "count": 9,
         "total_amount": 1735200
-      },
-      {
-        "country": "Israel",
-        "count": 9,
-        "total_amount": 1393400
       }
     ],
     "top_countries_burn": [
@@ -263608,8 +263654,8 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.077,
-        "events": 65
+        "burn_ratio": 0.076,
+        "events": 66
       },
       {
         "region": "North America",
@@ -263692,7 +263738,7 @@
       },
       {
         "date": "2026-12-31",
-        "net_minted": 6653790,
+        "net_minted": 6870790,
         "net_burned": 150000
       }
     ],
@@ -263710,7 +263756,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 9,
-        "negative": 292,
+        "negative": 293,
         "event_ids_positive": [
           11426,
           11358,
@@ -263723,6 +263769,8 @@
           11122
         ],
         "event_ids_negative": [
+          11428,
+          11427,
           11425,
           11424,
           11423,
@@ -264013,8 +264061,7 @@
           11116,
           11115,
           11114,
-          11113,
-          11112
+          11113
         ]
       },
       "UDHR": {
@@ -264028,6 +264075,7 @@
           11122
         ],
         "event_ids_negative": [
+          11427,
           11425,
           11424,
           11423,
@@ -264281,8 +264329,7 @@
           11116,
           11115,
           11114,
-          11113,
-          11112
+          11113
         ]
       },
       "ILO": {
@@ -264451,13 +264498,14 @@
       },
       "PB": {
         "positive": 3,
-        "negative": 77,
+        "negative": 78,
         "event_ids_positive": [
           11214,
           11156,
           11125
         ],
         "event_ids_negative": [
+          11428,
           11425,
           11422,
           11417,
@@ -264539,14 +264587,14 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 56.9,
-      "mainstream_pct": 43.1,
-      "total_sources_used": 72,
-      "articles_processed": 315
+      "niche_pct": 57.5,
+      "mainstream_pct": 42.5,
+      "total_sources_used": 73,
+      "articles_processed": 316
     },
     "cache_hit_rate_7d": {
       "hits": 14,
-      "total_events": 315,
+      "total_events": 316,
       "pct": 4.4
     },
     "active_partners_7d": [],
@@ -264666,9 +264714,9 @@
     "top_sectors_7d": [
       {
         "name": "Defense",
-        "count": 71,
+        "count": 70,
         "burn_count": 0,
-        "mint_count": 71,
+        "mint_count": 70,
         "event_ids": [
           11420,
           11405,
@@ -264739,8 +264787,7 @@
           11186,
           11155,
           11147,
-          11131,
-          11112
+          11131
         ]
       },
       {
@@ -264799,29 +264846,6 @@
         ]
       },
       {
-        "name": "Construction",
-        "count": 15,
-        "burn_count": 1,
-        "mint_count": 14,
-        "event_ids": [
-          11393,
-          11360,
-          11278,
-          11275,
-          11270,
-          11242,
-          11237,
-          11214,
-          11188,
-          11186,
-          11183,
-          11177,
-          11158,
-          11130,
-          11112
-        ]
-      },
-      {
         "name": "Tech",
         "count": 14,
         "burn_count": 2,
@@ -264841,6 +264865,28 @@
           11167,
           11151,
           11127
+        ]
+      },
+      {
+        "name": "Construction",
+        "count": 14,
+        "burn_count": 1,
+        "mint_count": 13,
+        "event_ids": [
+          11393,
+          11360,
+          11278,
+          11275,
+          11270,
+          11242,
+          11237,
+          11214,
+          11188,
+          11186,
+          11183,
+          11177,
+          11158,
+          11130
         ]
       },
       {
@@ -264937,9 +264983,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 306,
+      "total_mint": 307,
       "direct_action": {
-        "count": 276,
+        "count": 277,
         "pct": 90.2
       },
       "editorial_alarm": {
@@ -264952,9 +264998,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9070,
+      "total_mint": 9072,
       "direct_action": {
-        "count": 8302,
+        "count": 8304,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -264968,8 +265014,8 @@
     },
     "citizen_vs_institutional_7d": {
       "citizen": 68,
-      "institutional": 247,
-      "citizen_ratio": 0.216,
+      "institutional": 248,
+      "citizen_ratio": 0.215,
       "daily": [
         {
           "date": "2026-12-25",
@@ -265004,7 +265050,7 @@
         {
           "date": "2026-12-31",
           "citizen": 2,
-          "institutional": 7
+          "institutional": 9
         }
       ],
       "event_ids_citizen": [
@@ -265078,6 +265124,8 @@
         11118
       ],
       "event_ids_institutional": [
+        11428,
+        11427,
         11425,
         11423,
         11422,
@@ -265323,8 +265371,7 @@
         11116,
         11115,
         11114,
-        11113,
-        11112
+        11113
       ]
     }
   }
