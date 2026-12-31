@@ -1,10 +1,33 @@
 {
-  "generated_at": "2026-12-31T18:03:13.851105+00:00",
-  "total_events": 11461,
+  "generated_at": "2026-12-31T19:02:47.567088+00:00",
+  "total_events": 11462,
   "total_burned": 8237565590,
-  "total_minted": 13268560055,
+  "total_minted": 13268614155,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11462,
+      "event_title": "Anxiety over the fate of Javan gibbons amid the Gede Pangrango geothermal project",
+      "event_url": "https://mongabay.co.id/2026/12/31/waswas-nasib-owa-jawa-di-tengah-proyek-panas-bumi-gede-pangrango/",
+      "event_source": "Mongabay Indonesia",
+      "decision": "MINT",
+      "amount_crbn": 54100,
+      "final_score": -1.01,
+      "confidence": 7,
+      "justification": "Geothermal project threatens Javan gibbon habitat outweighing awareness benefits. | While the article positively informs the public about Javan gibbon conservation, the ongoing geothermal project poses a substantial threat to the species and its ecosystem, resulting in a net negative ethical balance.",
+      "tx_hash": "ivzfQJmGCtzYZPmZqVjYiuTxPyY9wHHNFfBAjWBQovwAFpifo2rGsbMPze8dveYYMxgkTmtEiGhzqsDnWfA83xc",
+      "created_at": "2026-12-31T19:02:42.822755+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Indonesia",
+      "region": "Asia",
+      "administration": "Indonesia-Gerindra",
+      "positive_aspects_json": "[{\"description\": \"Mongabay Indonesia article raises public awareness about the endangered Javan gibbon and its threatened habitat.\", \"affected_sdgs\": [4, 13, 15], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"Animal\"]}]",
+      "negative_aspects_json": "[{\"description\": \"The Gede Pangrango geothermal project proceeds within gibbon habitat, risking deforestation and loss of biodiversity.\", \"affected_sdgs\": [13, 15], \"violated_rights\": [\"Animal Rights\"], \"magnitude\": 7, \"frameworks\": [\"SDG\", \"Animal\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 541000
+    },
     {
       "id": 11461,
       "event_title": "Poaching suspicion in Stelvio National Park: 3 arrests",
@@ -264359,18 +264382,18 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 93,
-        "total_amount": 132827100
+        "count": 92,
+        "total_amount": 132349100
+      },
+      {
+        "country": "Indonesia",
+        "count": 12,
+        "total_amount": 1666400
       },
       {
         "country": "France",
         "count": 11,
         "total_amount": 2493100
-      },
-      {
-        "country": "Indonesia",
-        "count": 11,
-        "total_amount": 1612300
       },
       {
         "country": "Germany",
@@ -264408,13 +264431,18 @@
     "top_regions_sustainable": [
       {
         "region": "Europe",
-        "burn_ratio": 0.057,
-        "events": 70
+        "burn_ratio": 0.058,
+        "events": 69
       },
       {
         "region": "North America",
         "burn_ratio": 0.031,
-        "events": 98
+        "events": 97
+      },
+      {
+        "region": "Asia",
+        "burn_ratio": 0.0,
+        "events": 40
       },
       {
         "region": "Oceania",
@@ -264425,15 +264453,15 @@
         "region": "Africa",
         "burn_ratio": 0.0,
         "events": 17
-      },
-      {
-        "region": "Latin America",
-        "burn_ratio": 0.0,
-        "events": 28
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 40
+      },
+      {
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 6
@@ -264447,11 +264475,6 @@
         "region": "Latin America",
         "mint_ratio": 1.0,
         "events": 28
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 39
       },
       {
         "region": "MENA",
@@ -264492,7 +264515,7 @@
       },
       {
         "date": "2026-12-31",
-        "net_minted": 40172120,
+        "net_minted": 40226220,
         "net_burned": 800000
       }
     ],
@@ -264510,7 +264533,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 9,
-        "negative": 306,
+        "negative": 304,
         "event_ids_positive": [
           11442,
           11430,
@@ -264523,6 +264546,7 @@
           11148
         ],
         "event_ids_negative": [
+          11462,
           11461,
           11460,
           11459,
@@ -264825,15 +264849,12 @@
           11140,
           11139,
           11138,
-          11137,
-          11135,
-          11134,
-          11133
+          11137
         ]
       },
       "UDHR": {
         "positive": 5,
-        "negative": 271,
+        "negative": 268,
         "event_ids_positive": [
           11442,
           11358,
@@ -265109,10 +265130,7 @@
           11140,
           11139,
           11138,
-          11137,
-          11135,
-          11134,
-          11133
+          11137
         ]
       },
       "ILO": {
@@ -265253,7 +265271,7 @@
       },
       "Animal": {
         "positive": 5,
-        "negative": 27,
+        "negative": 28,
         "event_ids_positive": [
           11442,
           11430,
@@ -265262,6 +265280,7 @@
           11156
         ],
         "event_ids_negative": [
+          11462,
           11461,
           11454,
           11450,
@@ -265386,15 +265405,15 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 53.5,
-      "mainstream_pct": 46.5,
+      "niche_pct": 54.9,
+      "mainstream_pct": 45.1,
       "total_sources_used": 71,
-      "articles_processed": 329
+      "articles_processed": 326
     },
     "cache_hit_rate_7d": {
-      "hits": 14,
-      "total_events": 329,
-      "pct": 4.3
+      "hits": 13,
+      "total_events": 326,
+      "pct": 4.0
     },
     "active_partners_7d": [],
     "top_institutions_7d": [
@@ -265694,9 +265713,9 @@
       },
       {
         "name": "Agriculture",
-        "count": 13,
+        "count": 12,
         "burn_count": 1,
-        "mint_count": 12,
+        "mint_count": 11,
         "event_ids": [
           11426,
           11417,
@@ -265709,8 +265728,7 @@
           11257,
           11194,
           11159,
-          11154,
-          11135
+          11154
         ]
       },
       {
@@ -265784,24 +265802,24 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 320,
+      "total_mint": 317,
       "direct_action": {
-        "count": 290,
-        "pct": 90.6
+        "count": 288,
+        "pct": 90.9
       },
       "editorial_alarm": {
         "count": 16,
         "pct": 5.0
       },
       "untyped": {
-        "count": 14,
-        "pct": 4.4
+        "count": 13,
+        "pct": 4.1
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9103,
+      "total_mint": 9104,
       "direct_action": {
-        "count": 8333,
+        "count": 8334,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -265814,9 +265832,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 70,
-      "institutional": 259,
-      "citizen_ratio": 0.213,
+      "citizen": 69,
+      "institutional": 257,
+      "citizen_ratio": 0.212,
       "daily": [
         {
           "date": "2026-12-25",
@@ -265851,7 +265869,7 @@
         {
           "date": "2026-12-31",
           "citizen": 9,
-          "institutional": 35
+          "institutional": 36
         }
       ],
       "event_ids_citizen": [
@@ -265923,10 +265941,10 @@
         11156,
         11154,
         11140,
-        11138,
-        11134
+        11138
       ],
       "event_ids_institutional": [
+        11462,
         11461,
         11460,
         11459,
@@ -266182,10 +266200,7 @@
         11142,
         11141,
         11139,
-        11137,
-        11136,
-        11135,
-        11133
+        11137
       ]
     }
   }
