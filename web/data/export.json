@@ -1,10 +1,33 @@
 {
-  "generated_at": "2027-01-01T09:03:23.538490+00:00",
-  "total_events": 11482,
+  "generated_at": "2027-01-01T10:02:32.425240+00:00",
+  "total_events": 11483,
   "total_burned": 8237715590,
-  "total_minted": 13279324155,
+  "total_minted": 13279332755,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11483,
+      "event_title": "Elusive bird Hodgson's frogmouth recorded after 75 years",
+      "event_url": "https://india.mongabay.com/2027/01/elusive-bird-hodgsons-frogmouth-recorded-after-75-years/",
+      "event_source": "Mongabay India",
+      "decision": "MINT",
+      "amount_crbn": 8600,
+      "final_score": 2.47,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Positive rediscovery, but weak net score (2.5) falls below the 4.0 threshold, so the rule-based MINT label is a low-score artifact, not a negative judgment. | A named scientific survey produced a verified record of a rare species in a protected area, a modest positive for biodiversity knowledge and monitoring. Th",
+      "tx_hash": "5rAx71YtWUodBPntcQUA4bn911HaBCi3nX7XSwbeupEzBcNeGw5JFQde4aqqQASxj3QY4URKSL7oVC5HH5qDtcnu",
+      "created_at": "2027-01-01T10:02:27.797738+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "India",
+      "region": "Asia",
+      "administration": "India-BJP",
+      "positive_aspects_json": "[{\"description\": \"Rediscovery of the rare nocturnal Hodgson's frogmouth in Balpakram National Park after 75 years, documented by named researchers and the Wildlife Institute of India.\", \"affected_sdgs\": [15], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}, {\"description\": \"Field survey of small carnivores in a protected area shows active biodiversity monitoring by a recognized national institution.\", \"affected_sdgs\": [15, 17], \"magnitude\": 2, \"frameworks\": [\"SDG\", \"PB\"]}]",
+      "negative_aspects_json": null,
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
     {
       "id": 11482,
       "event_title": "Recycling of textiles and packaging in France: updates as of January 1",
@@ -264886,11 +264909,6 @@
         "country": "Montenegro",
         "count": 1,
         "total_amount": 150000
-      },
-      {
-        "country": "Italy",
-        "count": 1,
-        "total_amount": 213000
       }
     ],
     "top_regions_sustainable": [
@@ -264901,8 +264919,8 @@
       },
       {
         "region": "Europe",
-        "burn_ratio": 0.056,
-        "events": 71
+        "burn_ratio": 0.043,
+        "events": 70
       },
       {
         "region": "North America",
@@ -264910,26 +264928,26 @@
         "events": 94
       },
       {
+        "region": "Asia",
+        "burn_ratio": 0.0,
+        "events": 42
+      },
+      {
         "region": "Latin America",
         "burn_ratio": 0.0,
         "events": 30
-      },
-      {
-        "region": "Asia",
-        "burn_ratio": 0.0,
-        "events": 41
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Asia",
+        "mint_ratio": 1.0,
+        "events": 42
+      },
+      {
         "region": "Latin America",
         "mint_ratio": 1.0,
         "events": 30
-      },
-      {
-        "region": "Asia",
-        "mint_ratio": 1.0,
-        "events": 41
       },
       {
         "region": "Oceania",
@@ -264980,7 +264998,7 @@
       },
       {
         "date": "2027-01-01",
-        "net_minted": 8804600,
+        "net_minted": 8813200,
         "net_burned": 0
       }
     ],
@@ -264997,8 +265015,8 @@
     },
     "framework_activity_7d": {
       "SDG": {
-        "positive": 9,
-        "negative": 305,
+        "positive": 8,
+        "negative": 306,
         "event_ids_positive": [
           11469,
           11442,
@@ -265007,10 +265025,10 @@
           11358,
           11234,
           11214,
-          11184,
-          11156
+          11184
         ],
         "event_ids_negative": [
+          11483,
           11482,
           11481,
           11480,
@@ -265627,12 +265645,11 @@
         ]
       },
       "CRC": {
-        "positive": 3,
+        "positive": 2,
         "negative": 43,
         "event_ids_positive": [
           11358,
-          11184,
-          11156
+          11184
         ],
         "event_ids_negative": [
           11472,
@@ -265732,17 +265749,17 @@
         ]
       },
       "Animal": {
-        "positive": 6,
-        "negative": 27,
+        "positive": 5,
+        "negative": 28,
         "event_ids_positive": [
           11469,
           11442,
           11430,
           11234,
-          11214,
-          11156
+          11214
         ],
         "event_ids_negative": [
+          11483,
           11476,
           11462,
           11461,
@@ -265773,16 +265790,16 @@
         ]
       },
       "PB": {
-        "positive": 5,
-        "negative": 83,
+        "positive": 4,
+        "negative": 84,
         "event_ids_positive": [
           11469,
           11442,
           11430,
-          11214,
-          11156
+          11214
         ],
         "event_ids_negative": [
+          11483,
           11482,
           11479,
           11476,
@@ -265870,9 +265887,9 @@
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 55.7,
-      "mainstream_pct": 44.3,
-      "total_sources_used": 70,
+      "niche_pct": 55.1,
+      "mainstream_pct": 44.9,
+      "total_sources_used": 69,
       "articles_processed": 327
     },
     "cache_hit_rate_7d": {
@@ -266241,9 +266258,9 @@
       }
     ],
     "burn_composition_7d": {
-      "total_burn": 9,
+      "total_burn": 8,
       "direct_action": {
-        "count": 9,
+        "count": 8,
         "pct": 100.0
       },
       "editorial_consciousness": {
@@ -266271,9 +266288,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 318,
+      "total_mint": 319,
       "direct_action": {
-        "count": 289,
+        "count": 290,
         "pct": 90.9
       },
       "editorial_alarm": {
@@ -266286,9 +266303,9 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9123,
+      "total_mint": 9124,
       "direct_action": {
-        "count": 8352,
+        "count": 8353,
         "pct": 91.5
       },
       "editorial_alarm": {
@@ -266337,11 +266354,12 @@
         },
         {
           "date": "2027-01-01",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 12
         }
       ],
       "event_ids_citizen": [
+        11483,
         11479,
         11469,
         11466,
@@ -266409,8 +266427,7 @@
         11184,
         11176,
         11173,
-        11157,
-        11156
+        11157
       ],
       "event_ids_institutional": [
         11482,
