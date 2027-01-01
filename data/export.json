@@ -1,10 +1,33 @@
 {
-  "generated_at": "2027-01-01T10:02:32.425240+00:00",
-  "total_events": 11483,
+  "generated_at": "2027-01-01T11:03:27.711405+00:00",
+  "total_events": 11484,
   "total_burned": 8237715590,
-  "total_minted": 13279332755,
+  "total_minted": 13279392755,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11484,
+      "event_title": "Hunting 2027 in Switzerland: incidents from all cantons",
+      "event_url": "https://wildbeimwild.com/hobby-jagd-2027-schweiz-ticker/",
+      "event_source": "Wild beim Wild",
+      "decision": "MINT",
+      "amount_crbn": 60000,
+      "final_score": 2.35,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] [Analyst A judged it not actionable; Analyst B's verdict applied] Positive transparency act, but the literal decision rule (<=4 gives MINT) conflicts with the positive score; flagged for review. Low confidence, national scope. | The ticker is a transparency and accountability act by an identifiable outlet, addressing a real data gap in Swiss hunting oversight. Its direct effect",
+      "tx_hash": "kXULApB4ybjsXNUNcYZQ5WXDcdhzSPUogsDgLGGKNWVogtdXc5D5grxjqmsdoRS3uEWnCMZ2XbBR5uNRTKpuJSr",
+      "created_at": "2027-01-01T11:03:22.922314+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Switzerland",
+      "region": "Europe",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Independent media ticker compiles hunting accidents, violations, poaching, and rulings from all Swiss cantons, filling a gap left by the absence of official national statistics.\", \"affected_sdgs\": [16, 15], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"Animal\", \"UDHR\"]}, {\"description\": \"Public documentation of poaching and wildlife-law violations can raise awareness and accountability for enforcement of wildlife protection.\", \"affected_sdgs\": [15], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"Animal\", \"PB\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Hunting accidents continue without mandatory federal reporting, so the risk to human life and safety remains poorly measured.\", \"affected_sdgs\": [3, 16], \"violated_rights\": [\"UDHR Article 3\"], \"magnitude\": 3, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 28900
+    },
     {
       "id": 11483,
       "event_title": "Elusive bird Hodgson's frogmouth recorded after 75 years",
@@ -264865,8 +264888,8 @@
     "top_countries_mint": [
       {
         "country": "United States",
-        "count": 91,
-        "total_amount": 137363600
+        "count": 90,
+        "total_amount": 133123600
       },
       {
         "country": "Indonesia",
@@ -264874,14 +264897,14 @@
         "total_amount": 1712450
       },
       {
-        "country": "France",
+        "country": "Switzerland",
         "count": 11,
-        "total_amount": 2353100
+        "total_amount": 2153000
       },
       {
-        "country": "Switzerland",
+        "country": "France",
         "count": 10,
-        "total_amount": 2093000
+        "total_amount": 1812100
       },
       {
         "country": "Germany",
@@ -264920,12 +264943,12 @@
       {
         "region": "Europe",
         "burn_ratio": 0.043,
-        "events": 70
+        "events": 69
       },
       {
         "region": "North America",
-        "burn_ratio": 0.021,
-        "events": 94
+        "burn_ratio": 0.022,
+        "events": 93
       },
       {
         "region": "Asia",
@@ -264961,8 +264984,8 @@
       },
       {
         "region": "North America",
-        "mint_ratio": 0.979,
-        "events": 94
+        "mint_ratio": 0.978,
+        "events": 93
       }
     ],
     "supply_trend_7d": [
@@ -264998,25 +265021,25 @@
       },
       {
         "date": "2027-01-01",
-        "net_minted": 8813200,
+        "net_minted": 8873200,
         "net_burned": 0
       }
     ],
     "event_of_the_day": {
-      "id": 11438,
-      "event_title": "Somaliland Detains Over 110 Journalists",
+      "id": 11474,
+      "event_title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
       "decision": "MINT",
-      "amount_crbn": 532000,
-      "final_score": -5.39,
-      "confidence": 6,
-      "country": "Somaliland",
-      "region": null,
-      "created_at": "2026-12-31T10:05:41.011310+00:00"
+      "amount_crbn": 604000,
+      "final_score": -4.85,
+      "confidence": 7,
+      "country": "United States",
+      "region": "North America",
+      "created_at": "2027-01-01T03:05:20.565054+00:00"
     },
     "framework_activity_7d": {
       "SDG": {
         "positive": 8,
-        "negative": 306,
+        "negative": 304,
         "event_ids_positive": [
           11469,
           11442,
@@ -265028,6 +265051,7 @@
           11184
         ],
         "event_ids_negative": [
+          11484,
           11483,
           11482,
           11481,
@@ -265330,15 +265354,12 @@
           11169,
           11168,
           11167,
-          11166,
-          11159,
-          11158,
-          11157
+          11166
         ]
       },
       "UDHR": {
         "positive": 4,
-        "negative": 266,
+        "negative": 264,
         "event_ids_positive": [
           11442,
           11358,
@@ -265346,6 +265367,7 @@
           11184
         ],
         "event_ids_negative": [
+          11484,
           11481,
           11480,
           11478,
@@ -265608,10 +265630,7 @@
           11170,
           11169,
           11168,
-          11167,
-          11159,
-          11158,
-          11157
+          11167
         ]
       },
       "ILO": {
@@ -265699,7 +265718,7 @@
       },
       "UNDRIP": {
         "positive": 2,
-        "negative": 41,
+        "negative": 39,
         "event_ids_positive": [
           11469,
           11426
@@ -265743,14 +265762,12 @@
           11215,
           11199,
           11190,
-          11173,
-          11159,
-          11157
+          11173
         ]
       },
       "Animal": {
         "positive": 5,
-        "negative": 28,
+        "negative": 29,
         "event_ids_positive": [
           11469,
           11442,
@@ -265759,6 +265776,7 @@
           11214
         ],
         "event_ids_negative": [
+          11484,
           11483,
           11476,
           11462,
@@ -265799,6 +265817,7 @@
           11214
         ],
         "event_ids_negative": [
+          11484,
           11483,
           11482,
           11479,
@@ -265881,20 +265900,19 @@
           11186,
           11177,
           11171,
-          11166,
-          11157
+          11166
         ]
       }
     },
     "source_diversity_7d": {
-      "niche_pct": 55.1,
-      "mainstream_pct": 44.9,
+      "niche_pct": 56.5,
+      "mainstream_pct": 43.5,
       "total_sources_used": 69,
-      "articles_processed": 327
+      "articles_processed": 325
     },
     "cache_hit_rate_7d": {
       "hits": 13,
-      "total_events": 327,
+      "total_events": 325,
       "pct": 4.0
     },
     "active_partners_7d": [],
@@ -266177,9 +266195,9 @@
       },
       {
         "name": "Construction",
-        "count": 15,
+        "count": 14,
         "burn_count": 2,
-        "mint_count": 13,
+        "mint_count": 12,
         "event_ids": [
           11446,
           11430,
@@ -266194,15 +266212,14 @@
           11188,
           11186,
           11183,
-          11177,
-          11158
+          11177
         ]
       },
       {
         "name": "Water",
-        "count": 13,
+        "count": 12,
         "burn_count": 0,
-        "mint_count": 13,
+        "mint_count": 12,
         "event_ids": [
           11473,
           11423,
@@ -266215,15 +266232,14 @@
           11257,
           11242,
           11196,
-          11183,
-          11157
+          11183
         ]
       },
       {
         "name": "Agriculture",
-        "count": 12,
+        "count": 11,
         "burn_count": 1,
-        "mint_count": 11,
+        "mint_count": 10,
         "event_ids": [
           11466,
           11426,
@@ -266235,8 +266251,7 @@
           11285,
           11258,
           11257,
-          11194,
-          11159
+          11194
         ]
       },
       {
@@ -266288,9 +266303,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 319,
+      "total_mint": 317,
       "direct_action": {
-        "count": 290,
+        "count": 288,
         "pct": 90.9
       },
       "editorial_alarm": {
@@ -266303,10 +266318,10 @@
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9124,
+      "total_mint": 9125,
       "direct_action": {
-        "count": 8353,
-        "pct": 91.5
+        "count": 8354,
+        "pct": 91.6
       },
       "editorial_alarm": {
         "count": 649,
@@ -266318,9 +266333,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 69,
-      "institutional": 258,
-      "citizen_ratio": 0.211,
+      "citizen": 68,
+      "institutional": 257,
+      "citizen_ratio": 0.209,
       "daily": [
         {
           "date": "2026-12-26",
@@ -266355,7 +266370,7 @@
         {
           "date": "2027-01-01",
           "citizen": 2,
-          "institutional": 12
+          "institutional": 13
         }
       ],
       "event_ids_citizen": [
@@ -266426,10 +266441,10 @@
         11190,
         11184,
         11176,
-        11173,
-        11157
+        11173
       ],
       "event_ids_institutional": [
+        11484,
         11482,
         11481,
         11480,
@@ -266685,9 +266700,7 @@
         11163,
         11162,
         11161,
-        11160,
-        11159,
-        11158
+        11160
       ]
     }
   }
