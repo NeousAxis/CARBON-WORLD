@@ -1,10 +1,33 @@
 {
-  "generated_at": "2027-01-02T02:08:24.006018+00:00",
-  "total_events": 11504,
+  "generated_at": "2027-01-02T03:04:38.017774+00:00",
+  "total_events": 11505,
   "total_burned": 8237715590,
-  "total_minted": 13301155205,
+  "total_minted": 13301263955,
   "pending_reviews": 7,
   "events": [
+    {
+      "id": 11505,
+      "event_title": "Ecuador Curfew in Flood Zones Targets Crime",
+      "event_url": "https://www.riotimesonline.com/ecuador-el-nino-curfew-89-deaths-2027/",
+      "event_source": "The Rio Times (BR EN)",
+      "decision": "MINT",
+      "amount_crbn": 108750,
+      "final_score": -1.98,
+      "confidence": 7,
+      "justification": "[Auto-resolved by learned corrector: learned-map — A=MINT/B=MINT -> MINT (human chose this in 87% of 272 past reviews)] Curfew restricts civil liberties with unclear crime-reduction benefits, outweighing short-term security gains. | The curfew balances immediate security needs in flood zones against civil liberties, with exemptions for rescue operations mitigating some harm. However, the restriction on movement and risk of discriminatory enforcement outweigh the benefits, as the measure lacks cl",
+      "tx_hash": "5xhn4HUpPxykGyzj8RnuhX4StA667f43cpdpgwiPxPX1ppqyjF7Fprm1qXsgYLCJixkoYiHKYRdwQp9BDyzvRaas",
+      "created_at": "2027-01-02T03:04:33.252974+00:00",
+      "embedding": null,
+      "reused_from_event_id": null,
+      "country": "Ecuador",
+      "region": "Latin America",
+      "administration": null,
+      "positive_aspects_json": "[{\"description\": \"Government implements a temporary curfew to reduce crime in flood-affected areas, potentially protecting vulnerable populations from violence and looting during a crisis.\", \"affected_sdgs\": [1, 11, 16], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Curfew exempts flood rescue routes, ensuring humanitarian aid and emergency services remain operational, supporting disaster response efforts.\", \"affected_sdgs\": [3, 11, 13], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "negative_aspects_json": "[{\"description\": \"Curfew restricts freedom of movement (UDHR Article 13) for residents in six provinces, potentially limiting access to essential services, work, or family outside curfew hours.\", \"affected_sdgs\": [1, 8, 10, 16], \"violated_rights\": [\"UDHR Article 13\"], \"magnitude\": 6, \"frameworks\": [\"SDG\", \"UDHR\"]}, {\"description\": \"Risk of disproportionate enforcement or targeting of marginalized groups (e.g., low-income communities, migrants) under the curfew, violating principles of non-discrimination (UDHR Article 2, ILO).\", \"affected_sdgs\": [10, 16], \"violated_rights\": [\"UDHR Article 2\", \"ILO\"], \"magnitude\": 5, \"frameworks\": [\"SDG\", \"UDHR\", \"ILO\"]}, {\"description\": \"Temporary measure may set precedent for future emergency powers, potentially normalizing restrictions on civil liberties without sufficient oversight.\", \"affected_sdgs\": [16], \"violated_rights\": [\"UDHR Article 21\"], \"magnitude\": 4, \"frameworks\": [\"SDG\", \"UDHR\"]}]",
+      "burn_subtype": null,
+      "mint_subtype": "direct_action",
+      "amount_index": 478000
+    },
     {
       "id": 11504,
       "event_title": "Live: Donald Trump announces massive US bombing of Iran to 'eradicate' Revolutionary Guards; Israel confirms 'joint' operation",
@@ -265411,18 +265434,23 @@
         "events": 96
       },
       {
+        "region": "Latin America",
+        "burn_ratio": 0.0,
+        "events": 31
+      },
+      {
         "region": "Asia",
         "burn_ratio": 0.0,
         "events": 38
-      },
-      {
-        "region": "Oceania",
-        "burn_ratio": 0.0,
-        "events": 7
       }
     ],
     "top_regions_destructive": [
       {
+        "region": "Latin America",
+        "mint_ratio": 1.0,
+        "events": 31
+      },
+      {
         "region": "Asia",
         "mint_ratio": 1.0,
         "events": 38
@@ -265431,11 +265459,6 @@
         "region": "Oceania",
         "mint_ratio": 1.0,
         "events": 7
-      },
-      {
-        "region": "Latin America",
-        "mint_ratio": 1.0,
-        "events": 30
       },
       {
         "region": "MENA",
@@ -265481,7 +265504,7 @@
       },
       {
         "date": "2027-01-02",
-        "net_minted": 14471600,
+        "net_minted": 14580350,
         "net_burned": 0
       }
     ],
@@ -265499,7 +265522,7 @@
     "framework_activity_7d": {
       "SDG": {
         "positive": 7,
-        "negative": 304,
+        "negative": 305,
         "event_ids_positive": [
           11469,
           11442,
@@ -265510,6 +265533,7 @@
           11214
         ],
         "event_ids_negative": [
+          11505,
           11504,
           11503,
           11502,
@@ -265818,13 +265842,14 @@
       },
       "UDHR": {
         "positive": 3,
-        "negative": 263,
+        "negative": 264,
         "event_ids_positive": [
           11442,
           11358,
           11214
         ],
         "event_ids_negative": [
+          11505,
           11504,
           11503,
           11502,
@@ -266092,9 +266117,10 @@
       },
       "ILO": {
         "positive": 0,
-        "negative": 24,
+        "negative": 25,
         "event_ids_positive": [],
         "event_ids_negative": [
+          11505,
           11486,
           11471,
           11453,
@@ -266377,11 +266403,11 @@
       "niche_pct": 58.0,
       "mainstream_pct": 42.0,
       "total_sources_used": 69,
-      "articles_processed": 318
+      "articles_processed": 319
     },
     "cache_hit_rate_7d": {
       "hits": 7,
-      "total_events": 318,
+      "total_events": 319,
       "pct": 2.2
     },
     "active_partners_7d": [],
@@ -266664,6 +266690,27 @@
         ]
       },
       {
+        "name": "Water",
+        "count": 13,
+        "burn_count": 0,
+        "mint_count": 13,
+        "event_ids": [
+          11505,
+          11497,
+          11473,
+          11423,
+          11401,
+          11357,
+          11347,
+          11337,
+          11325,
+          11284,
+          11257,
+          11242,
+          11196
+        ]
+      },
+      {
         "name": "Agriculture",
         "count": 12,
         "burn_count": 1,
@@ -266681,26 +266728,6 @@
           11258,
           11257,
           11194
-        ]
-      },
-      {
-        "name": "Water",
-        "count": 12,
-        "burn_count": 0,
-        "mint_count": 12,
-        "event_ids": [
-          11497,
-          11473,
-          11423,
-          11401,
-          11357,
-          11347,
-          11337,
-          11325,
-          11284,
-          11257,
-          11242,
-          11196
         ]
       },
       {
@@ -266772,9 +266799,9 @@
       }
     },
     "mint_composition_7d": {
-      "total_mint": 311,
+      "total_mint": 312,
       "direct_action": {
-        "count": 288,
+        "count": 289,
         "pct": 92.6
       },
       "editorial_alarm": {
@@ -266783,13 +266810,13 @@
       },
       "untyped": {
         "count": 7,
-        "pct": 2.3
+        "pct": 2.2
       }
     },
     "mint_composition_all_time": {
-      "total_mint": 9145,
+      "total_mint": 9146,
       "direct_action": {
-        "count": 8374,
+        "count": 8375,
         "pct": 91.6
       },
       "editorial_alarm": {
@@ -266802,9 +266829,9 @@
       }
     },
     "citizen_vs_institutional_7d": {
-      "citizen": 67,
+      "citizen": 68,
       "institutional": 251,
-      "citizen_ratio": 0.211,
+      "citizen_ratio": 0.213,
       "daily": [
         {
           "date": "2026-12-27",
@@ -266838,11 +266865,12 @@
         },
         {
           "date": "2027-01-02",
-          "citizen": 1,
+          "citizen": 2,
           "institutional": 5
         }
       ],
       "event_ids_citizen": [
+        11505,
         11499,
         11485,
         11483,
